@@ -79,4 +79,7 @@
   color: #f5c542;
 }
 
-
+.body-section {
+  background: #fff;
+  min-height: 600px;
+}
