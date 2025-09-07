@@ -1,6 +1,6 @@
 import React from "react";
 import "./App.css";
-import Homepage from "./components/Homepage";  
+import Homepage from "./views/Homepage";  
 function App() {
   return (
     <div className="App">
