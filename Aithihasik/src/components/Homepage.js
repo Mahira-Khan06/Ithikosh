@@ -17,6 +17,11 @@ const Homepage = () => {
         <div className="logo">Ithihasik</div>
         <ul>
           <li>Home</li>
+          <li>About Us</li>
+          <li>Destinations</li>
+          <li>Tours</li>
+          <li>Gallery</li>
+          <li>Contact</li>
           <li>Blog</li>
         </ul>
       </nav>
