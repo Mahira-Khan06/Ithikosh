@@ -14,7 +14,7 @@ const Homepage = () => {
       </div>
 
       <nav className="navbar">
-        <div className="logo">Ithihasik</div>
+        <div className="logo">Ithikosh</div>
         <ul>
           <li>Home</li>
           <li>About Us</li>
