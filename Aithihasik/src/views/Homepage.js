@@ -6,7 +6,7 @@ import "./Homepage.css";
 const Homepage = () => {
   return (
     <div className="homepage">
-      {/* Hero Image */}
+
       <img src={bg1} alt="Header" className="header-image" />
 
       {/* Navbar */}
