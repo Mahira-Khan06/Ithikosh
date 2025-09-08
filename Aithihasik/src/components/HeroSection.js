@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import temple1 from "../assets/temple1.png";
 import temple2 from "../assets/temple2.png";
 import temple3 from "../assets/temple3use.png";
-import mandala from "../assets/IthiMandala.png";
+import mandala from "../assets/mandalaA.png";
 import "./HeroSection.css";
 
 export default function HeroParallax() {
@@ -47,17 +47,18 @@ export default function HeroParallax() {
                             src={mandala}
                             alt={`Mandala ${idx + 1}`}
                             className="mandala"
-                            style={{ width: 200, height: 200, opacity: 0.85 }}
+                            style={{ width: 200, height: 200, opacity: 0.5 }} 
                         />
                     </motion.div>
                 ))}
+
 
                 <div
                     className="circle"
                     style={{
                         width: SEMI_SIZE,
                         height: SEMI_SIZE / 2,
-                        transform: "translateX(-400px) translateY(50px)", 
+                        transform: "translateX(-400px) translateY(50px)",
                     }}
                     aria-hidden
                 />
