@@ -1,20 +1,15 @@
 import React from "react";
-import bg1 from "../images/Bg1.jpg";
-import bg2 from "../images/Bg2.png";
+import bg1 from "../images/Bg1.png";
 import "./Homepage.css";
 
 const Homepage = () => {
   return (
     <div className="homepage">
+      {/* Hero Image */}
+      <img src={bg1} alt="Header" className="header-image" />
 
-      <div className="hero">
-        <img src={bg2} alt="bg-left" className="hero-side left" />
-        <img src={bg1} alt="bg-center" className="hero-center" />
-        <img src={bg2} alt="bg-right" className="hero-side right" />
-      </div>
-
+      {/* Navbar */}
       <nav className="navbar">
-        <div className="logo">Ithikosh</div>
         <ul>
           <li>Home</li>
           <li>About Us</li>
@@ -25,8 +20,6 @@ const Homepage = () => {
           <li>Blog</li>
         </ul>
       </nav>
-
-      <div className="body-section"></div>
     </div>
   );
 };
