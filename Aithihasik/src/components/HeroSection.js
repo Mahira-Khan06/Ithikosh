@@ -22,13 +22,13 @@ export default function HeroParallax() {
         y: Math.sin((deg * Math.PI) / 180) * (RADIUS + radiusOffset) * -1 + yOffset,
     });
 
-    const leftPos = degToXY(angleLeft, 0, -330, 250);
-    const centerPos = degToXY(angleCenter, 0, -120, -450);
-    const rightPos = degToXY(angleRight, 0, -52, -320);
+    const leftPos = degToXY(angleLeft, 0, -330, 280);
+    const centerPos = degToXY(angleCenter, 0, -120, -400);
+    const rightPos = degToXY(angleRight, 0, -55, -280);
     const mandalaPositions = [
-        { x: -SEMI_SIZE / 2 + 750, y: -250 },  
-        { x: -SEMI_SIZE / 2 - -200 + 100, y: 0 }, 
-        { x: SEMI_SIZE / 2 - -250, y: -250 },  
+        { x: -SEMI_SIZE / 2 + 750, y: -250 },
+        { x: -SEMI_SIZE / 2 - -200 + 100, y: 0 },
+        { x: SEMI_SIZE / 2 - -250, y: -250 },
         { x: SEMI_SIZE / 2 - (-SEMI_SIZE / 2 - 80 + 100), y: 0 },
     ];
 
@@ -52,16 +52,16 @@ export default function HeroParallax() {
                     </motion.div>
                 ))}
 
-                {/* Semicircle background */}
                 <div
                     className="circle"
                     style={{
                         width: SEMI_SIZE,
                         height: SEMI_SIZE / 2,
-                        transform: "translateX(-400px)",
+                        transform: "translateX(-400px) translateY(50px)", 
                     }}
                     aria-hidden
                 />
+
 
 
                 {/* Arc center → temples */}
@@ -83,7 +83,7 @@ export default function HeroParallax() {
                     </motion.div>
 
                     <motion.div className="temple-wrapper" style={{ x: rightPos.x, y: rightPos.y }}>
-                        <motion.img src={temple3} alt="Temple 3" className="temple3" style={{ rotate: angleRight + 97 }} />
+                        <motion.img src={temple3} alt="Temple 3" className="temple3" style={{ rotate: angleRight + 95 }} />
                     </motion.div>
                 </div>
             </div>

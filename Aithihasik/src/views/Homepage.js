@@ -1,12 +1,11 @@
-
 import React from "react";
-import bg1 from "../images/Bg1.png";
+import bg1 from "../images/Bg1.jpeg";
+import HeroSection from "../components/HeroSection"; 
 import "./Homepage.css";
 
 const Homepage = () => {
   return (
     <div className="homepage">
-
       <img src={bg1} alt="Header" className="header-image" />
 
       {/* Navbar */}
@@ -21,6 +20,9 @@ const Homepage = () => {
           <li>Blog</li>
         </ul>
       </nav>
+
+      {/* Hero Section */}
+      <HeroSection />  
     </div>
   );
 };
