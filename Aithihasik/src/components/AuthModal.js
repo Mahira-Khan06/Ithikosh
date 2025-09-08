@@ -9,6 +9,7 @@ import {
     signInWithPopup
 } from "firebase/auth";
 import "./AuthModal.css";
+import Navbar from "./navbar";
 
 export default function AuthModal({ isOpen, onClose }) {
     const [isLogin, setIsLogin] = useState(true);
@@ -23,8 +24,6 @@ export default function AuthModal({ isOpen, onClose }) {
             if (isLogin) {
                 const userCredential = await signInWithEmailAndPassword(auth, email, password);
                 const user = userCredential.user;
-
-                // refresh user to check latest status
                 await user.reload();
 
                 if (!user.emailVerified) {
@@ -81,6 +80,7 @@ export default function AuthModal({ isOpen, onClose }) {
                         exit={{ opacity: 0 }}
                         onClick={(e) => e.stopPropagation()}
                     >
+                        <Navbar fixed={true} />
                         <button className="close-btn" onClick={onClose}>×</button>
                         <h2>{isLogin ? "Login" : "Create Account"}</h2>
                         {error && <p className="error">{error}</p>}

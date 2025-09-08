@@ -9,7 +9,7 @@ const Homepage = () => {
   return (
     <div className="homepage">
       <img src={bg1} alt="Header" className="header-image" />
-      <Navbar />
+      <Navbar fixed={false} />
       <HeroSection />  
     </div>
   );

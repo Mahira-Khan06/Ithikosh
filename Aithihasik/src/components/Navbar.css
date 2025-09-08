@@ -1,4 +1,3 @@
-/* src/components/Navbar.css */
 
 .navbar {
   position: absolute;
@@ -32,4 +31,29 @@
 
 .navbar li:hover {
   color: #ffd700;
+}
+
+.navbar-item,
+.navbar-item:visited,
+.navbar-item:focus,
+.navbar-item:active {
+  text-decoration: none; 
+  outline: none; 
+  color: white; 
+}
+.navbar-item:hover {
+  color: #ffd700;
+}
+
+.navbar-item.active {
+  color: #ffd700;
+  border-bottom: 2px solid #ffd700; 
+  padding-bottom: 2px;
+}
+.navbar-fixed {
+    position: fixed;
+    top: 3%;
+    left: 50%;
+    width: 100%;
+    z-index: 1000;
 }

@@ -1,30 +1,79 @@
 // src/components/Navbar.js
 import React, { useState } from "react";
+import { NavLink } from "react-router-dom";
 import AuthModal from "./AuthModal";
-import { FaUserCircle } from "react-icons/fa"; 
-import "./Navbar.css"; 
+import { FaUserCircle } from "react-icons/fa";
+import "./Navbar.css";
 
-const Navbar = () => {
+const Navbar = ({ fixed = false }) => {
   const [showAuth, setShowAuth] = useState(false);
 
   return (
     <>
-      <nav className="navbar">
+      <nav className={`navbar ${fixed ? "navbar-fixed" : ""}`}>
         <ul className="navbar-list">
-          <li className="navbar-item">Home</li>
-          <li className="navbar-item">About Us</li>
-          <li className="navbar-item">Destinations</li>
-          <li className="navbar-item">Tours</li>
-          <li className="navbar-item">Gallery</li>
-          <li className="navbar-item">Contact</li>
-          <li className="navbar-item">Blog</li>
+          <li>
+            <NavLink
+              to="/"
+              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+            >
+              Home
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to="/about"
+              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+            >
+              About Us
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to="/destinations"
+              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+            >
+              Destinations
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to="/tours"
+              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+            >
+              Tours
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to="/gallery"
+              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+            >
+              Gallery
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to="/contact"
+              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+            >
+              Contact
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to="/blog"
+              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+            >
+              Blog
+            </NavLink>
+          </li>
           <li className="navbar-item user-icon" onClick={() => setShowAuth(true)}>
             <FaUserCircle size={28} />
           </li>
         </ul>
       </nav>
 
-      {/* Full-page Auth Modal */}
       <AuthModal isOpen={showAuth} onClose={() => setShowAuth(false)} />
     </>
   );
