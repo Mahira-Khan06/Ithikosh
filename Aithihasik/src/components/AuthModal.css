@@ -1,0 +1,99 @@
+/* Full-page rectangle overlay */
+.auth-modal-fullpage {
+    position: fixed;
+    inset: 0;
+    background-color: #f5ede4; /* full-page light color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* Rectangle form (full page) */
+.auth-modal-rectangle {
+    width: 100%;
+    height: 100%;
+    background-color: #f5ede4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 2rem;
+}
+
+/* Inputs */
+.auth-modal-rectangle input {
+    width: 80%;
+    max-width: 400px;
+    padding: 1rem;
+    margin: 0.7rem 0;
+    border: 1px solid #65371F;
+    background-color: #f5ede4;
+    border-radius: 0; /* NO border radius */
+}
+
+/* Button */
+.auth-modal-rectangle button {
+    width: 80%;
+    max-width: 400px;
+    padding: 1rem;
+    margin-top: 1rem;
+    background: #bc430d;
+    border: none;
+    color: #f5ede4;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 0; /* NO border radius */
+}
+
+/* Toggle text */
+.auth-modal-rectangle .toggle {
+    margin-top: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+    color: #65371F;
+}
+
+/* Error */
+.auth-modal-rectangle .error {
+    color: red;
+    margin-bottom: 1rem;
+}
+/* Close button on top-right */
+.auth-modal-rectangle .close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #65371F;
+}
+/* OR text */
+.auth-modal-rectangle .or-text {
+    margin: 1rem 0;
+    font-weight: 500;
+    color: #65371F;
+}
+
+/* Google button */
+.auth-modal-rectangle .google-btn {
+    width: 80%;
+    max-width: 400px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: #4285F4; /* Google blue */
+    color: #fff;
+    border: none;
+    border-radius: 0; /* sharp edges */
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.auth-modal-rectangle .google-btn:hover {
+    opacity: 0.9;
+}
