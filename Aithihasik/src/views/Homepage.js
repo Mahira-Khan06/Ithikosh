@@ -2,7 +2,7 @@ import React from "react";
 import bg1 from "../images/Bg1.jpg";
 import bg2 from "../images/Bg2.png";
 import "./Homepage.css";
-
+import  HeroSection from "../components/HeroSection";
 const Homepage = () => {
   return (
     <div className="homepage">
@@ -25,8 +25,7 @@ const Homepage = () => {
           <li>Blog</li>
         </ul>
       </nav>
-
-      <div className="body-section"></div>
+         <HeroSection />  
     </div>
   );
 };

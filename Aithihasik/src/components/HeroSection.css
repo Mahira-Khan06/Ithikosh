@@ -1,0 +1,65 @@
+.scroll-section {
+  height: 300vh; 
+}
+.hero-wrapper {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: block;
+}
+.circle {
+  position: absolute;
+  left: 50%;
+  top: 40%;         
+  transform: translateX(-50%);
+  background: #854672; 
+  border-radius: 50%;
+  z-index: 1;
+}
+.arc-center {
+  position: absolute;
+  left: 50%;
+  top: 40%; 
+  transform: translate(-50%, -50%); 
+  width: 0;
+  height: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+.temple-wrapper {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  pointer-events: auto; 
+}
+
+/* temple images */
+.temple {
+  display: block;
+  position: relative; 
+  left: 50%;
+  transform: translateX(-50%); 
+  transform-origin: center center;
+  z-index: 3;
+  user-select: none;
+  -webkit-user-drag: none;
+  pointer-events: auto;
+}
+
+.temple-small {
+  width: 120px;
+  height: auto;
+}
+
+.temple-large {
+  width: 170px;
+  height: auto;
+}
+.temple {
+  filter: drop-shadow(0 12px 18px rgba(0,0,0,0.18));
+}
+

@@ -1,6 +1,6 @@
 .homepage {
   font-family: "Georgia", serif;
-  color: #fff;
+  color: #F1DFCF;
   margin: 0;
   padding: 0;
 }
@@ -50,7 +50,6 @@
   width: 98%;
   margin-left: auto;
   margin-right: auto;
-  border-radius: 6px;
   top: -10px;
 }
 
