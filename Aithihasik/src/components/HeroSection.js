@@ -24,7 +24,7 @@ export default function HeroParallax() {
 
     const leftPos = degToXY(angleLeft, 0, -330, 280);
     const centerPos = degToXY(angleCenter, 0, -120, -400);
-    const rightPos = degToXY(angleRight, 0, -55, -280);
+    const rightPos = degToXY(angleRight, 0, -60, -280);
     const mandalaPositions = [
         { x: -SEMI_SIZE / 2 + 750, y: -250 },
         { x: -SEMI_SIZE / 2 - -200 + 100, y: 0 },
