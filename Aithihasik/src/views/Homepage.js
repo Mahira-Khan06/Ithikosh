@@ -3,7 +3,7 @@ import bg1 from "../images/Bg1.jpeg";
 import HeroSection from "../components/HeroSection";
 import Navbar from "../components/navbar";
 import Blog1 from "../images/Blog1.jpg";
-import Blog2 from "../images/Blog2.jpeg";
+import Blog2 from "../images/Blog2.jpg";
 import Blog3 from "../images/Blog3.jpg";
 import "./Homepage.css";
 
