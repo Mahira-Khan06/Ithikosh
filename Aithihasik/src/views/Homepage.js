@@ -1,16 +1,83 @@
-import React from "react";
-import bg1 from "../images/Bg1.jpeg";
-import HeroSection from "../components/HeroSection"; 
+import React, { useRef } from "react";
+import bg1 from "../images/Bg1.jpeg"; 
+import HeroSection from "../components/HeroSection";
 import Navbar from "../components/navbar";
+import Blog1 from "../images/Blog1.jpg";
+import Blog2 from "../images/Blog2.jpeg";
+import Blog3 from "../images/Blog3.jpg";
 import "./Homepage.css";
 
-
 const Homepage = () => {
+  const carouselRef = useRef(null);
+
+  const scroll = (direction) => {
+    if (carouselRef.current) {
+      const scrollAmount = 300;
+      carouselRef.current.scrollBy({
+        left: direction === "left" ? -scrollAmount : scrollAmount,
+        behavior: "smooth",
+      });
+    }
+  };
+
   return (
     <div className="homepage">
+
       <img src={bg1} alt="Header" className="header-image" />
       <Navbar fixed={false} />
-      <HeroSection />  
+      <HeroSection />
+
+      <section className="blogs-showcase">
+        <div className="blogs-left">
+          <h3>Encouraging Tourism & Revenue</h3>
+          <h1>Discover India’s Hidden Heritage</h1>
+          <p>
+            By promoting lesser-known temples and heritage sites, our platform
+            boosts tourism, supports local communities, and motivates
+            authorities like the Archaeological Survey of India (ASI) to
+            preserve these treasures.
+          </p>
+          <button className="explore-btn">Explore →</button>
+        </div>
+
+        <div className="blogs-right-wrapper">
+          <button className="arrow left" onClick={() => scroll("left")}>
+            ‹
+          </button>
+          <div className="blogs-right" ref={carouselRef}>
+            <div className="blog-card">
+              <img src={Blog1} alt="Chausath Yogini Temple" />
+              <h4>Morena</h4>
+              <h3>Chausath Yogini Temple</h3>
+              <p>★★★★☆</p>
+            </div>
+
+            <div className="blog-card">
+              <img src={Blog2} alt="Bhojeshwar Temple" />
+              <h4>Bhojpur</h4>
+              <h3>Bhojeshwar Temple</h3>
+              <p>★★★★★</p>
+            </div>
+
+            <div className="blog-card">
+              <img src={Blog3} alt="Unknown Temple" />
+              <h4>Unknown</h4>
+              <h3>Hidden Temple</h3>
+              <p>★★★☆☆</p>
+            </div>
+
+            <div className="blog-card">
+              <img src={Blog3} alt="Unknown Temple" />
+              <h4>Unknown</h4>
+              <h3>Another Gem</h3>
+              <p>★★★☆☆</p>
+            </div>
+          </div>
+          <button className="arrow right" onClick={() => scroll("right")}>
+            ›
+          </button>
+        </div>
+      </section>
     </div>
   );
 };
