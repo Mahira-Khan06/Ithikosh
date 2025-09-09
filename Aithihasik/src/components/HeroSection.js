@@ -62,10 +62,6 @@ export default function HeroParallax() {
                     }}
                     aria-hidden
                 />
-
-
-
-                {/* Arc center → temples */}
                 <div
                     className="arc-center"
                     style={{
@@ -74,7 +70,6 @@ export default function HeroParallax() {
                     }}
                     aria-hidden
                 >
-                    {/* Temples */}
                     <motion.div className="temple-wrapper" style={{ x: leftPos.x, y: leftPos.y }}>
                         <motion.img src={temple1} alt="Temple 1" className="temple1" style={{ rotate: angleLeft + 90 }} />
                     </motion.div>
