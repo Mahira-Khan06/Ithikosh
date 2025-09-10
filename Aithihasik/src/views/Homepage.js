@@ -8,10 +8,11 @@ import Blog3 from "../images/Blog3.jpg";
 import Footer from "../components/Footer";  
 import "./Homepage.css";
 import IndiaMap from "../components/Map";
-
+import { useNavigate } from "react-router-dom";
 
 const Homepage = () => {
   const carouselRef = useRef(null);
+  const navigate = useNavigate();
 
   const scroll = (direction) => {
     if (carouselRef.current) {
@@ -48,39 +49,70 @@ const Homepage = () => {
             ‹
           </button>
           <div className="blogs-right" ref={carouselRef}>
+            
+            {/* Card 1 */}
             <div className="blog-card">
               <img src={Blog1} alt="Chausath Yogini Temple" />
               <h4>Morena</h4>
               <h3>Chausath Yogini Temple</h3>
               <p>★★★★☆</p>
+              <button 
+                className="read-more-btn"
+                onClick={() => navigate("/chausath-yogini")}
+              >
+                Read More
+              </button>
             </div>
 
+            {/* Card 2 */}
             <div className="blog-card">
               <img src={Blog2} alt="Bhojeshwar Temple" />
               <h4>Bhojpur</h4>
               <h3>Bhojeshwar Temple</h3>
               <p>★★★★★</p>
+              <button 
+                className="read-more-btn"
+                onClick={() => navigate("/bhojeshwar")}
+              >
+                Read More
+              </button>
             </div>
 
+            {/* Card 3 */}
             <div className="blog-card">
-              <img src={Blog3} alt="Unknown Temple" />
+              <img src={Blog3} alt="Hidden Temple" />
               <h4>Unknown</h4>
               <h3>Hidden Temple</h3>
               <p>★★★☆☆</p>
+              <button 
+                className="read-more-btn"
+                onClick={() => navigate("/hidden-temple")}
+              >
+                Read More
+              </button>
             </div>
 
+            {/* Card 4 */}
             <div className="blog-card">
-              <img src={Blog3} alt="Unknown Temple" />
+              <img src={Blog3} alt="Another Gem" />
               <h4>Unknown</h4>
               <h3>Another Gem</h3>
               <p>★★★☆☆</p>
+              <button 
+                className="read-more-btn"
+                onClick={() => navigate("/another-gem")}
+              >
+                Read More
+              </button>
             </div>
+
           </div>
           <button className="arrow right" onClick={() => scroll("right")}>
             ›
           </button>
         </div>
       </section>  
+
       <IndiaMap/>
       <Footer/>
     </div>
@@ -88,3 +120,4 @@ const Homepage = () => {
 };
 
 export default Homepage;
+
