@@ -9,16 +9,16 @@
 
 .footer-arch {
   position: absolute;
-  top: -335px; 
+  top: 0; 
   left: 50%;
   transform: translateX(-50%);
-  max-width: 600px; 
-  height: auto;
+  width: 600px; 
+  z-index: 2;
 }
 
 .footer-inner {
   padding: 30px 20px; 
-  
+ 
 }
 
 .footer-title {
