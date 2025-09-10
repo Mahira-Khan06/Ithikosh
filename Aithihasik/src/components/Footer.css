@@ -3,21 +3,22 @@
   color: #fff;
   text-align: center;
   position: relative;
-  top:100%;
-  padding-top: 60px; 
+  padding-top: 60px; /* heading ke liye thoda kam */ 
+  margin-top: 335px; 
 }
 
 .footer-arch {
   position: absolute;
-  top: -335px; 
+  top: 0; 
   left: 50%;
   transform: translateX(-50%);
-  max-width: 600px; 
-  height: auto;
+  width: 600px; 
+  z-index: 2;
 }
 
 .footer-inner {
   padding: 30px 20px; 
+ 
 }
 
 .footer-title {

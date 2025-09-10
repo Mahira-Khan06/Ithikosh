@@ -111,6 +111,9 @@ export default function IndiaMap() {
             url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
             attribution='&copy; <a href="https://www.openstreetmap.org/">OpenStreetMap</a>'
           />
+          <div id="mapCard" class="map-overlay-card">
+          Click pins to explore
+          </div>
           {markers.map((Place, idx) => (
             <Marker key={idx} position={Place.position} icon={redPin}>
               <Popup>
