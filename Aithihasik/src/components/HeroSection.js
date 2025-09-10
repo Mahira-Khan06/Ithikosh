@@ -29,13 +29,13 @@ export default function HeroParallax() {
   const centerPos = degToXY(angleCenter, 0, -150, -150);
   const rightPos = degToXY(angleRight, 0, -87, -120);
 
-  const MANDALA_SIZE = 400;
+  const MANDALA_SIZE = 300;
 
   const mandalaPositions = [
     { x: -SEMI_SIZE / 2 + 20, y: -250 },
-    { x: -SEMI_SIZE / 2 - 200, y: 100 },
+    { x: -SEMI_SIZE / 2 - 300, y: 100 },
     { x: SEMI_SIZE / 2 - 100, y: -250 },
-    { x: SEMI_SIZE / 2 - -160, y: 100 },
+    { x: SEMI_SIZE / 2 - -260, y: 100 },
   ];
 
   useEffect(() => {
