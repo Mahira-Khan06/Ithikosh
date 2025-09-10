@@ -3,8 +3,8 @@
   color: #fff;
   text-align: center;
   position: relative;
-  top:100%;
-  padding-top: 60px; 
+  padding-top: 60px; /* heading ke liye thoda kam */ 
+  margin-top: 335px; 
 }
 
 .footer-arch {
@@ -18,6 +18,7 @@
 
 .footer-inner {
   padding: 30px 20px; 
+  
 }
 
 .footer-title {
