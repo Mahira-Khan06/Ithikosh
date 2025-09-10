@@ -1,12 +1,31 @@
-// src/components/Navbar.js
-import React, { useState } from "react";
-import { NavLink } from "react-router-dom";
+// src/components/Navbar.jsx
+import React, { useState, useEffect } from "react";
+import { NavLink, useNavigate } from "react-router-dom";
 import AuthModal from "./AuthModal";
 import { FaUserCircle } from "react-icons/fa";
+import { auth } from "../firebase";
+import { signOut } from "firebase/auth";
 import "./Navbar.css";
 
 const Navbar = ({ fixed = false }) => {
   const [showAuth, setShowAuth] = useState(false);
+  const [userDropdown, setUserDropdown] = useState(false);
+  const [user, setUser] = useState(null);
+
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    const unsubscribe = auth.onAuthStateChanged((u) => {
+      setUser(u);
+    });
+    return () => unsubscribe();
+  }, []);
+
+  const handleLogout = async () => {
+    await signOut(auth);
+    setUserDropdown(false);
+    navigate("/");
+  };
 
   return (
     <>
@@ -15,7 +34,9 @@ const Navbar = ({ fixed = false }) => {
           <li>
             <NavLink
               to="/"
-              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+              className={({ isActive }) =>
+                isActive ? "navbar-item active" : "navbar-item"
+              }
             >
               Home
             </NavLink>
@@ -23,7 +44,9 @@ const Navbar = ({ fixed = false }) => {
           <li>
             <NavLink
               to="/about"
-              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+              className={({ isActive }) =>
+                isActive ? "navbar-item active" : "navbar-item"
+              }
             >
               About Us
             </NavLink>
@@ -31,7 +54,9 @@ const Navbar = ({ fixed = false }) => {
           <li>
             <NavLink
               to="/destinations"
-              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+              className={({ isActive }) =>
+                isActive ? "navbar-item active" : "navbar-item"
+              }
             >
               Destinations
             </NavLink>
@@ -39,7 +64,9 @@ const Navbar = ({ fixed = false }) => {
           <li>
             <NavLink
               to="/tours"
-              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+              className={({ isActive }) =>
+                isActive ? "navbar-item active" : "navbar-item"
+              }
             >
               Tours
             </NavLink>
@@ -47,7 +74,9 @@ const Navbar = ({ fixed = false }) => {
           <li>
             <NavLink
               to="/gallery"
-              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+              className={({ isActive }) =>
+                isActive ? "navbar-item active" : "navbar-item"
+              }
             >
               Gallery
             </NavLink>
@@ -55,7 +84,9 @@ const Navbar = ({ fixed = false }) => {
           <li>
             <NavLink
               to="/contact"
-              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+              className={({ isActive }) =>
+                isActive ? "navbar-item active" : "navbar-item"
+              }
             >
               Contact
             </NavLink>
@@ -63,18 +94,35 @@ const Navbar = ({ fixed = false }) => {
           <li>
             <NavLink
               to="/blog"
-              className={({ isActive }) => (isActive ? "navbar-item active" : "navbar-item")}
+              className={({ isActive }) =>
+                isActive ? "navbar-item active" : "navbar-item"
+              }
             >
               Blog
             </NavLink>
           </li>
-          <li className="navbar-item user-icon" onClick={() => setShowAuth(true)}>
+
+          {/* User Icon / Auth */}
+          <li
+            className="navbar-item user-icon"
+            onClick={() =>
+              user ? setUserDropdown(!userDropdown) : setShowAuth(true)
+            }
+          >
             <FaUserCircle size={28} />
+            {user && userDropdown && (
+              <div className="user-dropdown">
+                <button onClick={() => { setUserDropdown(false); navigate("/profile"); }}>
+                  My Profile
+                </button>
+                <button onClick={handleLogout}>Logout</button>
+              </div>
+            )}
           </li>
         </ul>
       </nav>
 
-      <AuthModal isOpen={showAuth} onClose={() => setShowAuth(false)} />
+      {!user && <AuthModal isOpen={showAuth} onClose={() => setShowAuth(false)} />}
     </>
   );
 };

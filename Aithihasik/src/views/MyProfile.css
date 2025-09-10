@@ -1,0 +1,230 @@
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Yatra+One&family=Inter:wght@400;500;600&display=swap');
+.profile-wrapper {
+  position: relative;
+  margin: 2rem auto;
+  max-width: 1300px;
+}
+
+/* Borders */
+.border {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Top */
+.border.top {
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 40px; 
+}
+
+/* Bottom */
+.border.bottom {
+  bottom:0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 40px;
+}
+
+/* Left */
+.border.left {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 100%;
+}
+
+/* Right */
+.border.right {
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 40px;
+  height: 100%;
+}
+
+/* Overall container */
+.profile-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background: linear-gradient(160deg, #fffaf3, #f3ece0);
+    padding: 2.5rem;
+    max-width: 1200px;
+    margin: 3rem auto;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    font-family: 'Inter', sans-serif; 
+    color: #2c1f0d;
+    border-radius: 0;
+}
+/* Left & Right */
+.profile-left, .profile-right {
+    flex: 1;
+    min-width: 320px;
+}
+
+/* Profile photo */
+.profile-photo-container {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border: 2px solid #4a2f15;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.profile-photo:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Upload label */
+.upload-label {
+    display: inline-block;
+    margin-top: 0.6rem;
+    cursor: pointer;
+    color: #7a451f;
+    font-weight: 500;
+    font-size: 0.95rem;
+    font-family: 'Inter', sans-serif;
+}
+.upload-label input {
+    display: none;
+}
+
+/* User info */
+.profile-left h2 {
+    font-family: 'Yatra One', cursive; /* heading font */
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 0.3rem;
+}
+.profile-left p {
+    font-size: 0.95rem;
+    text-align: center;
+    color: #5c4731;
+    margin-bottom: 1.5rem;
+}
+
+/* Preferences section */
+.preferences-section h3 {
+    font-family: 'Yatra One', cursive; /* heading font */
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #3b2616;
+    border-bottom: 1px solid #8a4b1c;
+    padding-bottom: 0.4rem;
+}
+.preference-group {
+    margin-bottom: 1rem;
+}
+.preference-group label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+}
+.preference-group select {
+    width: 100%;
+    padding: 0.55rem;
+    font-family: 'Inter', sans-serif; /* changed */
+    font-size: 0.95rem;
+    border: 1px solid #bda489;
+    background-color: #fffaf3;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+.preference-group select:hover {
+    border-color: #8a4b1c;
+}
+
+/* Right-side cards */
+.card {
+    background-color: #fffaf3;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1.8rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    font-family: 'Inter', sans-serif; /* all card text */
+}
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 0.6rem;
+    border: 1px solid #bda489;
+    font-family: 'Inter', sans-serif; /* changed */
+    font-size: 0.95rem;
+    resize: none;
+}
+
+/* Grids */
+.site-grid, .badge-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.5rem;
+}
+.site-card, .badge-card {
+    padding: 0.5rem 0.9rem;
+    background-color: #4a2f15;
+    color: #fffaf3;
+    font-size: 0.9rem;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif; /* changed */
+    transition: transform 0.2s, background 0.2s;
+}
+.site-card:hover, .badge-card:hover {
+    background-color: #8a4b1c;
+    transform: translateY(-1px);
+}
+
+/* Buttons */
+.add-site-btn, .add-badge-btn, .save-btn {
+    margin-top: 0.6rem;
+    background-color: #4a2f15;
+    color: #fffaf3;
+    padding: 0.45rem 0.9rem;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif; /* changed */
+    font-size: 0.95rem;
+    transition: transform 0.2s, background 0.2s;
+}
+.add-site-btn:hover, .add-badge-btn:hover, .save-btn:hover {
+    background-color: #8a4b1c;
+    transform: translateY(-1px);
+}
+
+/* Full width save */
+.save-btn {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .profile-card {
+        flex-direction: column;
+        padding: 1.5rem;
+    }
+    .profile-left, .profile-right {
+        flex: 1 1 100%;
+    }
+}

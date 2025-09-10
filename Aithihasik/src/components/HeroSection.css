@@ -1,5 +1,5 @@
 .scroll-section {
-    height: 300vh;
+    height: 100vh;
 }
 
 .hero-wrapper {
@@ -34,8 +34,6 @@
     z-index: 2;
     pointer-events: none;
 }
-
-/* Temple wrappers (positioned absolutely relative to arc-center) */
 .temple-wrapper-left,
 .temple-wrapper-center,
 .temple-wrapper-right {

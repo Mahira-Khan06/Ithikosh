@@ -98,3 +98,27 @@
   color: #bc430d;
   cursor: pointer;
 }
+.kathakali-gif {
+  width: 620px;         
+  height: 620px;        
+  display: block;        
+  margin: 0 auto 15px;   
+  border-radius: 12px; 
+  object-fit: contain;
+  pointer-events: none;  
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .kathakali-gif {
+    width: 90px;
+    margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .kathakali-gif {
+    width: 70px;
+    margin-bottom: 10px;
+  }
+}
