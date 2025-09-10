@@ -80,8 +80,7 @@ const Homepage = () => {
             ›
           </button>
         </div>
-      </section>
-      <HeroSection />  
+      </section>  
       <IndiaMap/>
       <Footer />
     </div>
