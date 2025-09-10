@@ -7,6 +7,8 @@ import Blog2 from "../images/Blog2.jpg";
 import Blog3 from "../images/Blog3.jpg";
 import Footer from "../components/Footer";  
 import "./Homepage.css";
+import IndiaMap from "../components/Map";
+
 
 const Homepage = () => {
   const carouselRef = useRef(null);
@@ -80,9 +82,7 @@ const Homepage = () => {
         </div>
       </section>
       <HeroSection />  
-  
-
-      <Footer />
+      <IndiaMap/>
     </div>
   );
 };
