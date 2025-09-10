@@ -83,6 +83,7 @@ const Homepage = () => {
       </section>
       <HeroSection />  
       <IndiaMap/>
+      <Footer />
     </div>
   );
 };

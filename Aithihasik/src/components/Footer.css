@@ -3,7 +3,8 @@
   color: #fff;
   text-align: center;
   position: relative;
-  padding-top: 60px; /* heading ke liye thoda kam */
+  top:100%;
+  padding-top: 60px; 
 }
 
 .footer-arch {
@@ -20,10 +21,10 @@
 }
 
 .footer-title {
-  font-size: 80px; /* heading bada */
+  font-size: 80px;
   font-weight: bold;
   margin-bottom: 50px;
-  margin-top: -100px; /* heading upar kheenchne ke liye */
+  margin-top: -100px; 
   color: #ffdd99;
 }
 
@@ -31,7 +32,7 @@
   display: flex;
   justify-content: space-around;
   flex-wrap: wrap;
-  font-size: 50px; /* text size thoda bada */
+  font-size: 50px; 
 }
 
 .footer-section {
@@ -40,7 +41,7 @@
 
 .footer-section h3 {
   margin-bottom: 10px;
-  font-size: 40px; /* section headings bhi bade */
+  font-size: 40px; 
   color: #ffdd99;
 }
 
@@ -51,7 +52,7 @@
 
 .footer-section ul li {
   margin: 10px 0;
-  font-size: 25px; /* list text bada */
+  font-size: 25px;
   font-weight: bold;
   color: #ffdd99;
   cursor: pointer;
@@ -59,7 +60,7 @@
 
 .footer-section p {
   margin: 6px 0;
-  font-size: 25px; /* paragraph text bhi bada */
+  font-size: 25px; 
   color: #ffdd99;
   cursor: pointer;
 }
@@ -74,32 +75,32 @@
 
 .footer-left-img {
   position: absolute;
-  top: -190px;   /* thoda adjust karke Ram ji jaisa */
-  left: 50px;    /* bilkul left chipkana */
+  top: -190px;   
+  left: 50px;   
   max-width: 80px;
   height: auto;
 }
 .footer-p3 {
   position: absolute;
-  top: -190px;     /* same height jaisa left wali image ka */
-  left: 120px;     /* left se thoda aage (footer-left-img ke baad) */
-  max-width: 190px; /* size same rakhne ke liye */
+  top: -190px;    
+  left: 120px;     
+  max-width: 190px; 
   margin-left: 60px;
   height: auto;
 }
-.footer-f2 {   /* f2.png ke liye naya class */
+.footer-f2 {   
   position: absolute;
-  top: -185px;  /* same height as p1/p3 */
-  left: calc(120px + 190px + 20px); /* p3 ke baad gap = 20px */
-  max-width: 190px; /* size adjust kar sakte ho */
+  top: -185px;  
+  left: calc(120px + 190px + 20px);
+  max-width: 190px; 
   margin-left: 50px;
   height: auto;
 }
 .footer-p2 {
   position: absolute;
-  top: -180px;        /* height same as left images */
-  right: 100px;       /* right se distance */
-  max-width: 190px;   /* size adjust */
+  top: -180px;        
+  right: 100px;       
+  max-width: 190px;  
   margin-right: 100px;
   height: auto;
 }
@@ -107,14 +108,14 @@
 .footer-f3 {
   position: absolute;
   top: -180px;
-  right: 0px;        /* edge ke bilkul paas */
+  right: 0px;    
   max-width: 180px;
   height: auto;
 }
 .footer-f4 {
   position: absolute;
   top: -170px;
-  right: 380px;        /* edge ke paas */
+  right: 380px;      
   max-width: 200px;    
   height: auto;
 }
