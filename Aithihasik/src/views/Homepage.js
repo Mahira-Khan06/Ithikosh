@@ -82,7 +82,7 @@ const Homepage = () => {
         </div>
       </section>  
       <IndiaMap/>
-      <Footer />
+      <Footer/>
     </div>
   );
 };
