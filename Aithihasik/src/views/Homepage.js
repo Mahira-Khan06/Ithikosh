@@ -5,6 +5,7 @@ import Navbar from "../components/navbar";
 import Blog1 from "../images/Blog1.jpg";
 import Blog2 from "../images/Blog2.jpg";
 import Blog3 from "../images/Blog3.jpg";
+import Footer from "../components/Footer";  
 import "./Homepage.css";
 
 const Homepage = () => {
@@ -78,6 +79,10 @@ const Homepage = () => {
           </button>
         </div>
       </section>
+      <HeroSection />  
+  
+
+      <Footer />
     </div>
   );
 };
