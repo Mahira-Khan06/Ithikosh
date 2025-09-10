@@ -80,13 +80,13 @@ const Homepage = () => {
 
             {/* Card 3 */}
             <div className="blog-card">
-              <img src={Blog3} alt="Hidden Temple" />
-              <h4>Unknown</h4>
-              <h3>Hidden Temple</h3>
+              <img src={Blog3} alt="Hoysaleswara" />
+              <h4>Karnataka</h4>
+              <h3>Hoysaleswara Temple</h3>
               <p>★★★☆☆</p>
               <button 
                 className="read-more-btn"
-                onClick={() => navigate("/hidden-temple")}
+                onClick={() => navigate("/Hoysaleswara")}
               >
                 Read More
               </button>
