@@ -1,77 +1,83 @@
 .footer {
-  background-color: #653714;
+  background: linear-gradient(to bottom, #653714 0%, #80411e 50%, #a0522d 100%);
   color: #fff;
   text-align: center;
   position: relative;
-  padding-top: 60px; /* heading ke liye thoda kam */ 
+  padding-top: 60px; 
   margin-top: 335px; 
 }
 
 .footer-arch {
   position: absolute;
-  top: 0; 
+  top: -48%;
   left: 50%;
   transform: translateX(-50%);
-  width: 600px; 
+  width: 1000px; 
   z-index: 2;
 }
 
 .footer-inner {
   padding: 30px 20px; 
- 
 }
 
 .footer-title {
+  font-family: 'Barlow Semi Condensed', sans-serif;
   font-size: 80px;
-  font-weight: bold;
+  font-weight: 700;
   margin-bottom: 50px;
-  margin-top: -100px; 
+  margin-top: -80px; 
   color: #ffdd99;
+  z-index: 3; 
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
 }
 
 .footer-content {
   display: flex;
   justify-content: space-around;
   flex-wrap: wrap;
+  z-index: 3; 
   font-size: 50px; 
 }
 
 .footer-section {
   margin: 10px 20px;
+  z-index: 3;
 }
 
 .footer-section h3 {
+  font-family: 'Marcellus', serif;
   margin-bottom: 10px;
   font-size: 40px; 
   color: #ffdd99;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
 }
 
 .footer-section ul {
   list-style: none;
   padding: 0;
+  z-index: 3;
 }
 
 .footer-section ul li {
+  font-family: 'Jost', sans-serif;
   margin: 10px 0;
   font-size: 25px;
-  font-weight: bold;
+  font-weight: 500;
   color: #ffdd99;
   cursor: pointer;
+  position: relative;
+  z-index: 3;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
 }
 
 .footer-section p {
+  font-family: 'Jost', sans-serif;
   margin: 6px 0;
   font-size: 25px; 
   color: #ffdd99;
   cursor: pointer;
-}
-.footer-arch {
-  position: absolute;
-  top: -335px; 
-  left: 50%;
-  transform: translateX(-50%);
-  max-width: 600px;
-  height: auto;
+  z-index: 3;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
 }
 
 .footer-left-img {
@@ -81,6 +87,7 @@
   max-width: 80px;
   height: auto;
 }
+
 .footer-p3 {
   position: absolute;
   top: -190px;    
@@ -89,6 +96,7 @@
   margin-left: 60px;
   height: auto;
 }
+
 .footer-f2 {   
   position: absolute;
   top: -185px;  
@@ -97,6 +105,7 @@
   margin-left: 50px;
   height: auto;
 }
+
 .footer-p2 {
   position: absolute;
   top: -180px;        
@@ -113,10 +122,30 @@
   max-width: 180px;
   height: auto;
 }
+
 .footer-f4 {
   position: absolute;
-  top: -170px;
+  top: -160px;
   right: 380px;      
   max-width: 200px;    
   height: auto;
+}
+
+.mandala {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 420px;
+  opacity: 0.4;
+  pointer-events: none; 
+  z-index: 1; 
+  filter: blur(0.5px) brightness(1.2);
+}
+
+.mandala-left {
+  left: 0;
+}
+
+.mandala-right {
+  right: 0;
 }

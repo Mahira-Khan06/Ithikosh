@@ -8,6 +8,7 @@ import f2 from "../assets/f2.png"; // left image
 import p2 from "../assets/p2.png"; // right image
 import f3 from "../assets/f3.png"; // right image
 import f4 from "../assets/f4.png"; // new right image
+import mandalaA from "../assets/mandalaA.png"; // ✅ new mandala
 
 const Footer = () => {
   return (
@@ -24,6 +25,10 @@ const Footer = () => {
       <img src={p2} alt="P2 design" className="footer-p2" />
       <img src={f3} alt="F3 design" className="footer-f3" />
       <img src={f4} alt="F4 design" className="footer-f4" />
+
+      {/* ✅ Mandalas on both sides */}
+      <img src={mandalaA} alt="Mandala Left" className="mandala mandala-left" />
+      <img src={mandalaA} alt="Mandala Right" className="mandala mandala-right" />
 
       <div className="footer-inner">
         {/* Title */}
@@ -72,8 +77,3 @@ const Footer = () => {
 };
 
 export default Footer;
-
-
-
-
-
