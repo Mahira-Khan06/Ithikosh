@@ -1,0 +1,135 @@
+.temple-page {
+  font-family: "Segoe UI", sans-serif;
+  color: #2d2d2d;
+  line-height: 1.7;
+}
+
+.temple-custom-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  background: linear-gradient(to right, #241705, #bc430d);
+  color: white;
+  gap: 40px;
+}
+
+.temple-hero-left {
+  flex: 1;
+}
+
+.temple-hero-left h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.temple-subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.temple-hero-right {
+  flex: 1;
+  text-align: right;
+}
+
+.temple-hero-right img {
+  width: 90%;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.gradient-btn {
+  background: linear-gradient(to right, #241705, #bc430d);
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gradient-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(188, 67, 13, 0.4);
+}
+
+.gradient-btn a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.temple-about {
+  padding: 60px 10%;
+  background: #faf7f3;
+}
+
+.temple-about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #bc430d;
+}
+
+.temple-history {
+  display: flex;
+  align-items: center;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+.temple-history-img {
+  flex: 1;
+}
+
+.temple-history-img img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.temple-history-content {
+  flex: 1;
+}
+
+.temple-history-content h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #bc430d;
+}
+
+.temple-blogs {
+  padding: 60px 10%;
+  background: #faf7f3;
+}
+
+.temple-blogs h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #bc430d;
+}
+
+.temple-blogs ul {
+  list-style: none;
+  padding: 0;
+}
+
+.temple-blogs ul li {
+  margin-bottom: 12px;
+}
+
+.temple-blogs ul li a {
+  color: #241705;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.temple-blogs ul li a:hover {
+  color: #bc430d;
+}
+
+.temple-back {
+  text-align: center;
+  margin: 50px 0;
+}
