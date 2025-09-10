@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import "./App.css";
 import Homepage from "./views/Homepage";
 import MyProfilePage from "./views/MyProfile"; 
+import ChausathYogini from "./components/ChausathYogini";
 
 function App() {
   return (
@@ -11,7 +12,9 @@ function App() {
       <div className="App">
         <Routes>
           <Route path="/" element={<Homepage />} />
-          <Route path="/profile" element={<MyProfilePage />} /> 
+          <Route path="/profile" element={<MyProfilePage />} />
+          <Route path="/chausath-yogini" element={<ChausathYogini />} /> 
+  
         </Routes>
       </div>
     </BrowserRouter>
