@@ -111,7 +111,71 @@ const Homepage = () => {
             ›
           </button>
         </div>
-      </section>  
+      </section>
+
+      <section className="homepage-blog-section">
+       <h2>Explore Blogs</h2>
+       <div className="blog-preview-grid">
+        {/* Blog 1 */}
+        <div className="blog-preview-card">
+         <img src={require("../images/Img1.jpeg")} alt="Temple 1" />
+         <div className="blog-preview-content">
+          <h3>The Forgotten Glory of Temple X</h3>
+          <p>
+           Temple X, hidden deep in the forests of southern India, has been a silent witness
+           to centuries of history. Its carvings tell stories of kings, warriors, and devotion...
+          </p>
+          <a href="/blogs" className="blog-preview-readmore">Read More →</a>
+          <div className="blog-preview-meta">
+            <span>By Ananya Sharma</span>
+            <span>Sep 2025</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Blog 2 */}
+      <div className="blog-preview-card">
+        <img src={require("../images/Img2.jpeg")} alt="Temple 2" />
+        <div className="blog-preview-content">
+          <h3>Rediscovering the Sun Temple</h3>
+          <p>
+            Once a grand center of learning and worship, the Sun Temple remains an architectural
+            marvel. Its alignment with the rising sun still amazes archaeologists today...
+          </p>
+          <a href="/blogs" className="blog-preview-readmore">Read More →</a>
+          <div className="blog-preview-meta">
+            <span>By Deepak</span>
+            <span>Aug 2025</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Blog 3 */}
+      <div className="blog-preview-card">
+        <img src={require("../images/Img1.jpeg")} alt="Temple 3" />
+        <div className="blog-preview-content">
+          <h3>Echoes of Halebidu</h3>
+          <p>
+            The Hoysala capital, Halebidu, is home to the Hoysaleswara Temple, a masterpiece
+            of soapstone craftsmanship. Its walls are a canvas of deities, animals, and mythology...
+          </p>
+          <a href="/blogs" className="blog-preview-readmore">Read More →</a>
+            <div className="blog-preview-meta">
+            <span>By Kavya Nair</span>
+            <span>Jul 2025</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style={{ textAlign: "center", marginTop: "30px" }}>
+      <button
+        className="explore-btn"
+        onClick={() => navigate("/blogs")}
+      >
+        Explore All Blogs →
+      </button>
+    </div>
+  </section>        
 
       <IndiaMap/>
       <Footer/>
