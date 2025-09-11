@@ -35,3 +35,9 @@ body,
   pointer-events: none; /* So map is still clickable underneath */
 }
 #map { position: relative; } /* Ensure your map container uses relative positioning */
+.h1{
+  font-family:"Barlow Semi Condensed",sans-serif;
+}
+.subheading{
+  font-family: 'Marcellus', serif;
+}
