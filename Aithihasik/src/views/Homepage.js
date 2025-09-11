@@ -2,7 +2,8 @@ import React, { useRef } from "react";
 import bg1 from "../images/Bg1.jpeg"; 
 import HeroSection from "../components/HeroSection";
 import Navbar from "../components/navbar";
-import Mission from "../components/Mission"; // <-- added Mission
+import Mission from "../components/Mission";
+import CTA from "../components/CTA"; // <-- CTA import
 import Blog1 from "../images/Blog1.jpg";
 import Blog2 from "../images/Blog3.jpg";
 import Blog3 from "../images/Blog2.jpg";
@@ -28,10 +29,12 @@ const Homepage = () => {
   return (
     <div className="homepage">
 
+      {/* --- Header Image & Navbar --- */}
       <img src={bg1} alt="Header" className="header-image" />
       <Navbar fixed={false} />
       <HeroSection />
 
+      {/* --- Blogs Showcase --- */}
       <section className="blogs-showcase">
         <div className="blogs-left">
           <h3>Encouraging Tourism & Revenue</h3>
@@ -51,7 +54,7 @@ const Homepage = () => {
           </button>
           <div className="blogs-right" ref={carouselRef}>
             
-            {/* Card 1 */}
+            {/* Blog Card 1 */}
             <div className="blog-card">
               <img src={Blog1} alt="Chausath Yogini Temple" />
               <h4>Morena</h4>
@@ -65,7 +68,7 @@ const Homepage = () => {
               </button>
             </div>
 
-            {/* Card 2 */}
+            {/* Blog Card 2 */}
             <div className="blog-card">
               <img src={Blog2} alt="Bhojeshwar Temple" />
               <h4>Bhojpur</h4>
@@ -79,7 +82,7 @@ const Homepage = () => {
               </button>
             </div>
 
-            {/* Card 3 */}
+            {/* Blog Card 3 */}
             <div className="blog-card">
               <img src={Blog3} alt="Hoysaleswara" />
               <h4>Karnataka</h4>
@@ -93,7 +96,7 @@ const Homepage = () => {
               </button>
             </div>
 
-            {/* Card 4 */}
+            {/* Blog Card 4 */}
             <div className="blog-card">
               <img src={Blog3} alt="Another Gem" />
               <h4>Unknown</h4>
@@ -118,7 +121,8 @@ const Homepage = () => {
       <section className="homepage-blog-section">
        <h2>Explore Blogs</h2>
        <div className="blog-preview-grid">
-        {/* Blog 1 */}
+        
+        {/* Blog Preview 1 */}
         <div className="blog-preview-card">
          <img src={require("../images/Img1.jpeg")} alt="Temple 1" />
          <div className="blog-preview-content">
@@ -135,7 +139,7 @@ const Homepage = () => {
         </div>
       </div>
 
-      {/* Blog 2 */}
+      {/* Blog Preview 2 */}
       <div className="blog-preview-card">
         <img src={require("../images/Img2.jpeg")} alt="Temple 2" />
         <div className="blog-preview-content">
@@ -152,7 +156,7 @@ const Homepage = () => {
         </div>
       </div>
 
-      {/* Blog 3 */}
+      {/* Blog Preview 3 */}
       <div className="blog-preview-card">
         <img src={require("../images/Img1.jpeg")} alt="Temple 3" />
         <div className="blog-preview-content">
@@ -162,12 +166,13 @@ const Homepage = () => {
             of soapstone craftsmanship. Its walls are a canvas of deities, animals, and mythology...
           </p>
           <a href="/blogs" className="blog-preview-readmore">Read More →</a>
-            <div className="blog-preview-meta">
+          <div className="blog-preview-meta">
             <span>By Kavya Nair</span>
             <span>Jul 2025</span>
           </div>
         </div>
       </div>
+
     </div>
     <div style={{ textAlign: "center", marginTop: "30px" }}>
       <button
@@ -183,7 +188,10 @@ const Homepage = () => {
       <IndiaMap/>
 
       {/* --- Mission Section --- */}
-      <Mission />  {/* <-- Mission added just before Footer */}
+      <Mission />
+
+      {/* --- CTA Section (Contributor) --- */}
+      <CTA />  
 
       {/* --- Footer --- */}
       <Footer/>
@@ -192,7 +200,6 @@ const Homepage = () => {
 };
 
 export default Homepage;
-
 
 
 
