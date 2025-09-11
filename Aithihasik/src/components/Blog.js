@@ -4,11 +4,6 @@ import "./Blog.css";
 import Img1 from "../images/Img1.jpeg";
 import Img2 from "../images/Img2.jpeg";
 
-/*
-  NOTE:
-  - Ensure Img1.jpeg and Img2.jpeg exist in src/images/.
-  - If they live in public/, use '/images/Img1.jpeg' instead and remove the imports.
-*/
 
 const initialBlogs = [
   {
@@ -87,8 +82,8 @@ const initialBlogs = [
 
 export default function Blog() {
   const [blogs, setBlogs] = useState(initialBlogs);
-  const [heroPanelOpen, setHeroPanelOpen] = useState(false); // not used but for toggles if needed
-  const [activeModal, setActiveModal] = useState(null); // blog id or 'upload'
+  const [heroPanelOpen, setHeroPanelOpen] = useState(false); 
+  const [activeModal, setActiveModal] = useState(null); 
   const [uploadPreview, setUploadPreview] = useState({
     temple: null,
     authorThumb: null,
@@ -181,7 +176,7 @@ export default function Blog() {
                 <button
                   className="panel-btn ghost"
                   onClick={() => {
-                    // optional: open filters area
+                    
                     document.getElementById("filter-list")?.scrollIntoView({ behavior: "smooth" });
                   }}
                 >
@@ -363,3 +358,4 @@ export default function Blog() {
     </div>
   );
 }
+
