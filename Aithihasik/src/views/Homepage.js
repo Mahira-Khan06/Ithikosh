@@ -2,6 +2,7 @@ import React, { useRef } from "react";
 import bg1 from "../images/Bg1.jpeg"; 
 import HeroSection from "../components/HeroSection";
 import Navbar from "../components/navbar";
+import Mission from "../components/Mission"; // <-- added Mission
 import Blog1 from "../images/Blog1.jpg";
 import Blog2 from "../images/Blog3.jpg";
 import Blog3 from "../images/Blog2.jpg";
@@ -178,12 +179,20 @@ const Homepage = () => {
     </div>
   </section>
 
-
+      {/* --- India Map Section --- */}
       <IndiaMap/>
+
+      {/* --- Mission Section --- */}
+      <Mission />  {/* <-- Mission added just before Footer */}
+
+      {/* --- Footer --- */}
       <Footer/>
     </div>
   );
 };
 
 export default Homepage;
+
+
+
 
