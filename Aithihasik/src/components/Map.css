@@ -20,7 +20,7 @@ body,
   width: 100%;
 }
 .outer_box {
-    padding: 50px;
+    padding: 20px;
 }
 .map-overlay-card {
   position: absolute;
@@ -36,7 +36,7 @@ body,
 }
 #map { position: relative; } /* Ensure your map container uses relative positioning */
 .h1{
-  font-family:"Barlow Semi Condensed",sans-serif;
+  font-family:"Story Script";
 }
 .subheading{
   font-family: 'Marcellus', serif;
