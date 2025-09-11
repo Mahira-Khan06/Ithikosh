@@ -7,6 +7,7 @@ import MyProfilePage from "./views/MyProfile";
 import ChausathYogini from "./components/ChausathYogini";
 import Bhojeshwar from "./components/Bhojeshwar"; 
 import Hoysaleswara from "./components/Hoysaleswara";
+import Blog from "./components/Blog";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           <Route path="/chausath-yogini" element={<ChausathYogini />} /> 
           <Route path="/bhojeshwar" element={<Bhojeshwar />} />
           <Route path="/hoysaleswara" element={<Hoysaleswara />} />
+          <Route path="/blogs" element={<Blog />} />
           
         </Routes>
       </div>
