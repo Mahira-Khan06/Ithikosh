@@ -1,0 +1,174 @@
+/* CTA Section */
+.cta-section {
+  padding: 0px 50px;
+  text-align: center;
+}
+
+.cta-heading-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 150px;
+  margin-bottom: 10px;
+}
+
+.cta-heading {
+  font-size: 70px;
+  font-weight: bold;
+}
+
+.cta-image-left,
+.cta-image-right {
+  max-width: 300px;
+  height: auto;
+}
+
+.cta-tagline {
+  font-size: 21px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-main-btn,
+.cta-secondary-btn {
+  padding: 12px 25px;
+  font-size: 20px;
+  background-color: #653714;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* Form Styles */
+.contributor-form-container {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contributor-form {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 40px 50px;
+  border-radius: 12px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+  text-align: left;
+  position: relative;
+}
+
+.contributor-form h3 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+.contributor-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.contributor-form input,
+.contributor-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.contributor-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.contributor-form button[type="submit"] {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background-color: #653714;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.form-back-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  background: #ccc;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .cta-heading-wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .cta-heading {
+    font-size: 40px;
+  }
+
+  .cta-tagline {
+    font-size: 20px;
+  }
+
+  .cta-image-left,
+  .cta-image-right {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cta-section {
+    padding: 40px 20px;
+  }
+
+  .cta-main-btn,
+  .cta-secondary-btn {
+    font-size: 18px;
+    padding: 10px 20px;
+  }
+
+  .contributor-form {
+    padding: 20px;
+  }
+
+  .contributor-form h3 {
+    font-size: 28px;
+  }
+
+  .contributor-form label {
+    font-size: 16px;
+  }
+
+  .contributor-form input,
+  .contributor-form textarea {
+    font-size: 14px;
+  }
+
+  .form-back-btn {
+    font-size: 16px;
+    padding: 10px;
+  }
+}
