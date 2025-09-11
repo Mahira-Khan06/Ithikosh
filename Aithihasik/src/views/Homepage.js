@@ -3,8 +3,8 @@ import bg1 from "../images/Bg1.jpeg";
 import HeroSection from "../components/HeroSection";
 import Navbar from "../components/navbar";
 import Blog1 from "../images/Blog1.jpg";
-import Blog2 from "../images/Blog2.jpg";
-import Blog3 from "../images/Blog3.jpg";
+import Blog2 from "../images/Blog3.jpg";
+import Blog3 from "../images/Blog2.jpg";
 import Footer from "../components/Footer";  
 import "./Homepage.css";
 import IndiaMap from "../components/Map";
@@ -111,8 +111,9 @@ const Homepage = () => {
             ›
           </button>
         </div>
-      </section>
+      </section>  
 
+      {/* --- Explore Blogs Section --- */}
       <section className="homepage-blog-section">
        <h2>Explore Blogs</h2>
        <div className="blog-preview-grid">
@@ -175,7 +176,8 @@ const Homepage = () => {
         Explore All Blogs →
       </button>
     </div>
-  </section>        
+  </section>
+
 
       <IndiaMap/>
       <Footer/>
