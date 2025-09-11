@@ -1,0 +1,131 @@
+/* Mission Section */
+.mission-section {
+  background-color: #f9f5f0;
+  padding: 60px 20px;
+  text-align: center;
+  border-top: 3px solid #d4a373;
+}
+
+/* Heading Section */
+.mission-heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 30px;
+}
+
+.mission-heading h2 {
+  font-size: 5.5rem;
+  font-weight: 800;
+  color: #4b2e19;
+}
+
+.mission-icon {
+  width: 200px;
+  height: auto;
+}
+
+/* Mission Statement */
+.mission-statement {
+  max-width: 850px;
+  margin: 0 auto 40px;
+  font-size: 1.25rem;
+  color: #333;
+  line-height: 1.8;
+}
+
+/* What-is Section */
+.what-is h3 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  color: #653714;
+}
+
+.what-is p {
+  max-width: 750px;
+  margin: 0 auto 45px;
+  font-size: 1.4rem;
+  color: #444;
+  line-height: 1.7;
+}
+
+/* USP List as 2-column grid */
+.usp-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* exactly 2 items per row */
+  gap: 40px 30px; /* row-gap and column-gap */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* USP Item */
+.usp-item {
+  background: #f9f5f0;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  text-align: center; /* text centered */
+}
+
+.usp-item h4 {
+  font-size: 1.8rem;
+  color: #4b2e19;
+  margin-bottom: 12px;
+}
+
+.usp-item p {
+  font-size: 1.3rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Images below text */
+.usp-item img {
+  display: block;
+  margin: 0 auto;
+  width: 400px; /* adjust as needed */
+  height: 400px;
+}
+
+/* Hover effect */
+.usp-item:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .mission-heading {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .mission-heading h2 {
+    font-size: 3rem;
+  }
+
+  .mission-icon {
+    width: 120px;
+  }
+
+  .mission-statement, 
+  .what-is p,
+  .usp-item h4,
+  .usp-item p {
+    font-size: 1rem;
+  }
+
+  .usp-list {
+    grid-template-columns: 1fr; /* 1 column on mobile */
+    gap: 30px;
+  }
+
+  .usp-item img {
+    width: 250%;
+  }
+}
+
+
+
+
