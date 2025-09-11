@@ -70,8 +70,8 @@ export default function IndiaMap() {
   return (
 
     <div class="outer_box">
-      <h1>Interactive Heritage Map</h1>
-      <p>Explore India's magnificient temples, monuments and heritage sites</p>
+      <h1 class="h1">Interactive Heritage Map</h1>
+      <p class="subheading">Explore India's magnificient temples, monuments and heritage sites</p>
       <div style={{ display: "flex", gap: "20px" }}>
         <input type="text" placeholder="Search by site name or state..." style={{ width: "700px", breath: "10px", padding: "7px" }} />
         <form >
