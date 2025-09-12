@@ -9,6 +9,7 @@ import Blog2 from "../images/Blog3.jpg";
 import Blog3 from "../images/Blog2.jpg";
 import Footer from "../components/Footer";  
 import "./Homepage.css";
+import Arts from "../components/Arts";
 import IndiaMap from "../components/Map";
 import { useNavigate } from "react-router-dom";
 
