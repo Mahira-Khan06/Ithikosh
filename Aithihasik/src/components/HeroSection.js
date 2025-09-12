@@ -8,6 +8,12 @@ import mandala from "../assets/IthiMandala.png";
 import textImg from "../images/sihtext.png";
 import "./HeroSection.css";
 
+import gateLeft from "../assets/g10.png";
+import gateRight from "../assets/g11.png";
+import dancerLeft from "../assets/q1.png";
+import dancerRight from "../assets/q2.png";
+
+
 export default function HeroParallax() {
   const sectionRef = useRef(null);
   const controls = useAnimation();
@@ -32,11 +38,12 @@ export default function HeroParallax() {
   const MANDALA_SIZE = 300;
 
   const mandalaPositions = [
-    { x: -SEMI_SIZE / 2 + 20, y: -250 },
-    { x: -SEMI_SIZE / 2 - 300, y: 100 },
-    { x: SEMI_SIZE / 2 - 100, y: -250 },
-    { x: SEMI_SIZE / 2 - -260, y: 100 },
-  ];
+  { x: -SEMI_SIZE / 2 - -100, y: -350 }, // 1st mandala: left & up
+  { x: -SEMI_SIZE / 2 - 200, y: 150 },  // 2nd mandala: left & up
+  { x: SEMI_SIZE / 2 - 200, y: 150 }, // 3rd mandala: a little down
+
+];
+
 
   useEffect(() => {
     const handleScroll = () => {
@@ -73,20 +80,24 @@ export default function HeroParallax() {
               position: "absolute", 
             }}
           >
-            <motion.img
-              src={mandala}
-              alt={`Mandala ${idx + 1}`}
-              style={{
-                width: MANDALA_SIZE,
-                height: MANDALA_SIZE,
-                opacity: 0.7,
-                position: "absolute",
-                left: "50%",
-                top: "50%",
-                transform: "translate(-50%, -50%)",
-                pointerEvents: "none",
-              }}
-            />
+           <motion.img
+  src={mandala}
+  alt={`Mandala ${idx + 1}`}
+  style={{
+    width: MANDALA_SIZE,
+    height: MANDALA_SIZE,
+    opacity: 0.7,
+    position: "absolute",
+    left: "50%",
+    top: "50%",
+    transform: "translate(-50%, -50%)",
+    pointerEvents: "none",
+  }}
+  animate={{ rotate: 360 }}   // Add this line
+  transition={{ repeat: Infinity, duration: 20, ease: "linear" }} // Add this line
+/>
+
+              
           </motion.div>
         ))}
 
@@ -128,6 +139,38 @@ export default function HeroParallax() {
             <motion.img src={temple3} alt="Temple 3" style={{ rotate: angleRight + 95, width: 520, height: "auto" }} />
           </motion.div>
         </div>
+        {/* LEFT GATE + DANCER */}
+<motion.div
+  className="gate-left"
+  animate={{ y: [0, -10, 0, 10, 0] }}
+  transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
+>
+  <img src={gateLeft} alt="Gate Left" className="gate-img" />
+  <motion.img
+    src={dancerLeft}
+    alt="Dancer Left"
+    className="dancer-img"
+    animate={{ rotate: [0, 3, 0, -3, 0] }}
+    transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
+  />
+</motion.div>
+
+{/* RIGHT GATE + DANCER */}
+<motion.div
+  className="gate-right"
+  animate={{ y: [0, -10, 0, 10, 0] }}
+  transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
+>
+  <img src={gateRight} alt="Gate Right" className="gate-img" />
+  <motion.img
+    src={dancerRight}
+    alt="Dancer Right"
+    className="dancer-img"
+    animate={{ rotate: [0, -3, 0, 3, 0] }}
+    transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
+  />
+</motion.div>
+
       </div>
     </section>
   );
