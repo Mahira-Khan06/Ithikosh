@@ -14,8 +14,6 @@ import borderTop from "../assets/borderTop.png";
 import borderBottom from "../assets/borderBottom.png";
 import borderLeft from "../assets/borderLeft.png";
 import borderRight from "../assets/borderRight.png";
-
-
 import "./MyProfile.css";
 
 export default function MyProfilePage() {
@@ -30,8 +28,10 @@ export default function MyProfilePage() {
         states: [],
         cities: [],
         trips: [],
-        festivals: []
+        festivals: [],
+        currentLocation: null
     });
+    const [currentLocation, setCurrentLocation] = useState(null);
     const [loading, setLoading] = useState(false);
 
     const navigate = useNavigate();
@@ -60,8 +60,10 @@ export default function MyProfilePage() {
                     states: [],
                     cities: [],
                     trips: [],
-                    festivals: []
+                    festivals: [],
+                    currentLocation: null
                 });
+                setCurrentLocation(data.preferences?.currentLocation || null);
             }
         });
         return () => unsubscribe();
@@ -89,6 +91,37 @@ export default function MyProfilePage() {
         } finally {
             setLoading(false);
         }
+    };
+
+    const handleGetLocation = () => {
+        if (!navigator.geolocation) {
+            alert("Geolocation is not supported by your browser.");
+            return;
+        }
+
+        navigator.geolocation.getCurrentPosition(
+            async (position) => {
+                const { latitude, longitude } = position.coords;
+                let locationName = `Lat: ${latitude.toFixed(4)}, Lng: ${longitude.toFixed(4)}`;
+
+                try {
+                    const res = await fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${latitude}&lon=${longitude}`);
+                    const data = await res.json();
+                    if (data.display_name) locationName = data.display_name;
+                } catch (err) {
+                    console.error("Reverse geocoding failed:", err);
+                }
+
+                const newLocation = { lat: latitude, lng: longitude, place: locationName };
+                setCurrentLocation(newLocation);
+                setPreferences({ ...preferences, currentLocation: newLocation });
+                alert(`📍 Location Captured: ${locationName}`);
+            },
+            (error) => {
+                alert("Unable to fetch location. Please allow location access.");
+                console.error(error);
+            }
+        );
     };
 
     const handleSave = async () => {
@@ -122,6 +155,7 @@ export default function MyProfilePage() {
     const handlePreferenceChange = (field, value) => {
         setPreferences({ ...preferences, [field]: value });
     };
+
     return (
         <div className="profile-wrapper">
             {/* Borders */}
@@ -129,7 +163,6 @@ export default function MyProfilePage() {
             <img src={borderBottom} alt="" className="border bottom" />
             <img src={borderLeft} alt="" className="border left" />
             <img src={borderRight} alt="" className="border right" />
-
 
             <div className="profile-card">
                 <Navbar fixed={true} />
@@ -149,121 +182,106 @@ export default function MyProfilePage() {
                     <h2>{user?.displayName || "Heritage Explorer"}</h2>
                     <p>{user?.email}</p>
 
-
                     <div className="preferences-section">
                         <h3>
-                            <GiEarthAsiaOceania style={{ marginRight: "0.3rem" }} /> Travelling
-                            Preferences
+                            <GiEarthAsiaOceania style={{ marginRight: "0.3rem" }} /> Travelling Preferences
                         </h3>
 
+                        {/* Current Location Button */}
                         <div className="preference-group">
                             <label>
-                                <FaMapMarkerAlt style={{ marginRight: "0.3rem" }} /> Favorite
-                                Locations:
+                                <FaMapMarkerAlt style={{ marginRight: "0.3rem" }} /> Current Location:
                             </label>
+                            <button className="get-location-btn" onClick={handleGetLocation}>
+                                Get Current Location
+                            </button>
+                            {currentLocation && (
+                                <p className="location-text">📍 {currentLocation.place}</p>
+                            )}
+                        </div>
+
+                        {/* Other Preferences */}
+                        <div className="preference-group">
+                            <label><FaMapMarkerAlt style={{ marginRight: "0.3rem" }} /> Favorite Locations:</label>
                             <select
                                 multiple
                                 value={preferences.favoriteLocations}
                                 onChange={(e) =>
-                                    handlePreferenceChange(
-                                        "favoriteLocations",
+                                    handlePreferenceChange("favoriteLocations",
                                         Array.from(e.target.selectedOptions, (option) => option.value)
                                     )
                                 }
                             >
                                 {locationOptions.map((loc, idx) => (
-                                    <option key={idx} value={loc}>
-                                        {loc}
-                                    </option>
+                                    <option key={idx} value={loc}>{loc}</option>
                                 ))}
                             </select>
                         </div>
 
                         <div className="preference-group">
-                            <label>
-                                <GiEarthAsiaOceania style={{ marginRight: "0.3rem" }} /> Visited
-                                States:
-                            </label>
+                            <label><GiEarthAsiaOceania style={{ marginRight: "0.3rem" }} /> Visited States:</label>
                             <select
                                 multiple
                                 value={preferences.states}
                                 onChange={(e) =>
-                                    handlePreferenceChange(
-                                        "states",
+                                    handlePreferenceChange("states",
                                         Array.from(e.target.selectedOptions, (option) => option.value)
                                     )
                                 }
                             >
                                 {stateOptions.map((state, idx) => (
-                                    <option key={idx} value={state}>
-                                        {state}
-                                    </option>
+                                    <option key={idx} value={state}>{state}</option>
                                 ))}
                             </select>
                         </div>
 
                         <div className="preference-group">
-                            <label>
-                                <FaCity style={{ marginRight: "0.3rem" }} /> Visited Cities:
-                            </label>
+                            <label><FaCity style={{ marginRight: "0.3rem" }} /> Visited Cities:</label>
                             <select
                                 multiple
                                 value={preferences.cities}
                                 onChange={(e) =>
-                                    handlePreferenceChange(
-                                        "cities",
+                                    handlePreferenceChange("cities",
                                         Array.from(e.target.selectedOptions, (option) => option.value)
                                     )
                                 }
                             >
                                 {cityOptions.map((city, idx) => (
-                                    <option key={idx} value={city}>
-                                        {city}
-                                    </option>
+                                    <option key={idx} value={city}>{city}</option>
                                 ))}
                             </select>
                         </div>
 
                         <div className="preference-group">
-                            <label>
-                                <MdDirectionsWalk style={{ marginRight: "0.3rem" }} /> Trips:
-                            </label>
+                            <label><MdDirectionsWalk style={{ marginRight: "0.3rem" }} /> Trips:</label>
                             <select
                                 multiple
                                 value={preferences.trips}
                                 onChange={(e) =>
-                                    handlePreferenceChange(
-                                        "trips",
+                                    handlePreferenceChange("trips",
                                         Array.from(e.target.selectedOptions, (option) => option.value)
                                     )
                                 }
                             >
                                 {tripOptions.map((trip, idx) => (
-                                    <option key={idx} value={trip}>
-                                        {trip}
-                                    </option>
+                                    <option key={idx} value={trip}>{trip}</option>
                                 ))}
                             </select>
                         </div>
 
                         <div className="preference-group">
-                            <label>
-                                <FaStar style={{ marginRight: "0.3rem" }} /> Festivals:
-                            </label>
+                            <label><FaStar style={{ marginRight: "0.3rem" }} /> Festivals:</label>
                             <select
                                 multiple
                                 value={preferences.festivals}
                                 onChange={(e) =>
-                                    handlePreferenceChange(
-                                        "festivals",
+                                    handlePreferenceChange("festivals",
                                         Array.from(e.target.selectedOptions, (option) => option.value)
                                     )
                                 }
                             >
                                 {festivalOptions.map((fest, idx) => (
-                                    <option key={idx} value={fest}>
-                                        {fest}
-                                    </option>
+                                    <option key={idx} value={fest}>{fest}</option>
                                 ))}
                             </select>
                         </div>
@@ -273,10 +291,7 @@ export default function MyProfilePage() {
                 {/* Right Side: Achievements, Visited Sites & Badges */}
                 <div className="profile-right">
                     <div className="card achievement-card">
-                        <h3>
-                            <GiLaurelsTrophy style={{ marginRight: "0.3rem" }} /> Heritage
-                            Journey
-                        </h3>
+                        <h3><GiLaurelsTrophy style={{ marginRight: "0.3rem" }} /> Heritage Journey</h3>
                         <textarea
                             placeholder="Write about your heritage journey / achievements"
                             value={achievements}
@@ -285,15 +300,10 @@ export default function MyProfilePage() {
                     </div>
 
                     <div className="card visited-card">
-                        <h3>
-                            <FaLandmark style={{ marginRight: "0.3rem" }} /> Visited Heritage
-                            Sites
-                        </h3>
+                        <h3><FaLandmark style={{ marginRight: "0.3rem" }} /> Visited Heritage Sites</h3>
                         <div className="site-grid">
                             {visitedSites.map((site, idx) => (
-                                <div key={idx} className="site-card">
-                                    {site}
-                                </div>
+                                <div key={idx} className="site-card">{site}</div>
                             ))}
                             <button className="add-site-btn" onClick={handleAddVisitedSite}>
                                 <FaMapMarkerAlt /> Add Site
@@ -302,15 +312,11 @@ export default function MyProfilePage() {
                     </div>
 
                     <div className="card badges-card">
-                        <h3>
-                            <GiMedal style={{ marginRight: "0.3rem" }} /> Badges Earned
-                        </h3>
+                        <h3><GiMedal style={{ marginRight: "0.3rem" }} /> Badges Earned</h3>
                         <div className="badge-grid">
                             {badges.length > 0 ? (
                                 badges.map((badge, idx) => (
-                                    <div key={idx} className="badge-card">
-                                        {badge}
-                                    </div>
+                                    <div key={idx} className="badge-card">{badge}</div>
                                 ))
                             ) : (
                                 <p>No badges yet. Start exploring heritage sites!</p>

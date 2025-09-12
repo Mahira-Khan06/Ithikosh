@@ -228,3 +228,33 @@ textarea {
         flex: 1 1 100%;
     }
 }
+/* Get Location Button */
+.get-location-btn {
+    margin-top: 0.6rem;
+    background-color: #3b2616; 
+    color: #fffaf3;
+    padding: 0.45rem 0.9rem;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.get-location-btn:hover {
+    background-color: #6a3d1c; 
+    transform: translateY(-1px);
+}
+
+.location-text {
+    margin-top: 0.4rem;
+    font-size: 0.9rem;
+    color: #5c4731;
+    font-style: italic;
+}
+
