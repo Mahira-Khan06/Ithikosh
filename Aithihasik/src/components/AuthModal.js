@@ -7,6 +7,7 @@ import {
     sendEmailVerification,
     GoogleAuthProvider,
     signInWithPopup,
+    signOut
 } from "firebase/auth";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../firebase";
@@ -40,28 +41,28 @@ export default function AuthModal({ isOpen, onClose }) {
     const handleEmailAuth = async (e) => {
         e.preventDefault();
         setError("");
+
         try {
             if (isLogin) {
+                // Login
                 const userCredential = await signInWithEmailAndPassword(auth, email, password);
                 const user = userCredential.user;
-                await user.reload();
+                await user.reload(); // refresh user info
 
                 if (!user.emailVerified) {
-                    
-                    await auth.signOut();
-
                     await sendEmailVerification(user, {
                         url: window.location.origin,
                         handleCodeInApp: true,
                     });
 
-                    alert("Your email is not verified! We have sent you a verification mail again.");
-                    return; 
+                    await signOut(auth); // force logout if not verified
+                    alert("Please verify your email before logging in. A new link has been sent.");
+                    return; // stop navigation
                 }
             } else {
+                // Signup
                 const userCredential = await createUserWithEmailAndPassword(auth, email, password);
                 const user = userCredential.user;
-
                 await createUserProfile(user.uid, user.email);
 
                 await sendEmailVerification(user, {
@@ -69,10 +70,10 @@ export default function AuthModal({ isOpen, onClose }) {
                     handleCodeInApp: true,
                 });
 
-                alert("Verification email sent! Please verify before logging in.");
-                return; 
+                await signOut(auth); // log them out until verified
+                alert("Verification email sent! Please check your inbox before logging in.");
+                return;
             }
-
 
             onClose();
             navigate("/");
@@ -90,7 +91,7 @@ export default function AuthModal({ isOpen, onClose }) {
             await createUserProfile(user.uid, user.email);
 
             onClose();
-            navigate("/"); // Redirect to homepage
+            navigate("/");
         } catch (err) {
             setError(err.message);
         }
