@@ -1,4 +1,3 @@
-// src/views/MyProfilePage.jsx
 import React, { useState, useEffect } from "react";
 import { auth } from "../firebase";
 import { doc, setDoc, getDoc } from "firebase/firestore";

@@ -47,14 +47,17 @@ export default function AuthModal({ isOpen, onClose }) {
                 await user.reload();
 
                 if (!user.emailVerified) {
+                    
+                    await auth.signOut();
+
                     await sendEmailVerification(user, {
                         url: window.location.origin,
                         handleCodeInApp: true,
                     });
-                    alert("Please verify your email first! Verification mail sent again.");
-                    return;
-                }
 
+                    alert("Your email is not verified! We have sent you a verification mail again.");
+                    return; 
+                }
             } else {
                 const userCredential = await createUserWithEmailAndPassword(auth, email, password);
                 const user = userCredential.user;
@@ -66,8 +69,10 @@ export default function AuthModal({ isOpen, onClose }) {
                     handleCodeInApp: true,
                 });
 
-                alert("Verification email sent! Please check your inbox before logging in.");
+                alert("Verification email sent! Please verify before logging in.");
+                return; 
             }
+
 
             onClose();
             navigate("/");
