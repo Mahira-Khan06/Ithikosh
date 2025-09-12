@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import "./Blog.css";
 import Img1 from "../images/Img1.jpeg";
 import Img2 from "../images/Img2.jpeg";
+import Img3 from "../images/Img3.jpeg";
 import Navbar from "./navbar.js";
 
 
