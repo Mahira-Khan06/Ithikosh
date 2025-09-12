@@ -8,6 +8,12 @@ import ChausathYogini from "./components/ChausathYogini";
 import Bhojeshwar from "./components/Bhojeshwar"; 
 import Hoysaleswara from "./components/Hoysaleswara";
 import Blog from "./components/Blog";
+import Arts from "./components/Arts";
+import Madhubani from "./components/Madhubani";
+import Mojarto from "./components/Mojarto";
+import WarliPainting from "./components/WarliPainting";
+import StoneCarvings from "./components/StoneCarvings";
+
 
 function App() {
   return (
@@ -20,6 +26,11 @@ function App() {
           <Route path="/bhojeshwar" element={<Bhojeshwar />} />
           <Route path="/hoysaleswara" element={<Hoysaleswara />} />
           <Route path="/blogs" element={<Blog />} />
+          <Route path="/arts" element={<Arts />} />
+          <Route path="/arts/madhubani" element={<Madhubani />} />
+          <Route path="/arts/mojarto" element={<Mojarto />} />
+          <Route path="/arts/warli" element={<WarliPainting />} />
+          <Route path="/arts/stone-carvings" element={<StoneCarvings />} />
           
         </Routes>
       </div>
