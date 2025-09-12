@@ -70,29 +70,36 @@ export default function IndiaMap() {
   return (
 
     <div class="outer_box">
-      <h1 class="h1">Interactive Heritage Map</h1>
-      <p class="subheading">Explore India's magnificient temples, monuments and heritage sites</p>
-      <div style={{ display: "flex",gap:"10px", paddingLeft:"53px" }}>
-        <input type="text" placeholder="Search by site name or state..." style={{ width: "700px", padding: "8px" , radius:"50%"}} />
-        <form >
-          <select id="category" name="category" style={{ width: "300px", padding: "7px", breadth: "10px" }}>
-            <option value="" disabled selected >Choose a category</option>
+      <h1 className="h1">Interactive Heritage Map</h1>
+      <p className="subheading">Explore India's magnificent temples, monuments, and heritage sites</p>
+
+      <div className="form-row">
+        <input
+          type="text"
+          className="search-input"
+          placeholder="Search by site name or state..."
+        />
+
+        <form>
+          <select className="dropdown">
+            <option value="" disabled selected>Choose a category</option>
             <option value="temples">Temples</option>
             <option value="monuments">Monuments</option>
             <option value="heritage">Heritage Sites</option>
           </select>
         </form>
-        <form >
-          <select id="category" name="category" style={{ width: "300px", padding: "7px", breadth: "10px" }}>
-            <option value="" disabled selected >Select a place</option>
-            <option value="temples">Madhya pradesh</option>
+
+        <form>
+          <select className="dropdown">
+            <option value="" disabled selected>Select a place</option>
+            <option value="temples">Madhya Pradesh</option>
             <option value="monuments">Maharashtra</option>
             <option value="heritage">Tamil Nadu</option>
             <option value="heritage">Gujarat</option>
             <option value="heritage">Kerala</option>
           </select>
         </form>
-      </div>
+      </div> 
       <br />
       <div style={{
         height: "700px", // smaller height
