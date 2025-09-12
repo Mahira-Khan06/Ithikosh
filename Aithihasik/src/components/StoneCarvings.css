@@ -1,0 +1,109 @@
+.stonecarvings-page {
+  font-family: "Georgia", serif;
+  color: #222;
+  line-height: 1.7;
+  padding: 20px;
+  background: #fafafa;
+}
+
+/* Hero Section */
+.stonecarvings-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #e9e5df;
+  padding: 40px;
+  border-radius: 16px;
+  margin-bottom: 40px;
+}
+
+.stonecarvings-hero .hero-text {
+  max-width: 60%;
+}
+
+.stonecarvings-hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  color: #4a2c1a;
+}
+
+.stonecarvings-hero p {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.stonecarvings-hero .hero-img {
+  max-width: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* TOC */
+.toc {
+  background: #fff;
+  padding: 20px;
+  border-left: 4px solid #4a2c1a;
+  margin-bottom: 40px;
+}
+
+.toc h2 {
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+  color: #4a2c1a;
+}
+
+.toc ul {
+  padding-left: 20px;
+  list-style-type: decimal;
+}
+
+/* Content Blocks */
+.content-block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.content-block.reverse {
+  flex-direction: row-reverse;
+}
+
+.content-text {
+  flex: 1;
+  padding: 20px;
+}
+
+.content-text h2 {
+  color: #4a2c1a;
+  margin-bottom: 15px;
+}
+
+.content-text p {
+  font-size: 1rem;
+  color: #333;
+}
+
+.content-img {
+  flex: 0 0 180px;
+  text-align: center;
+}
+
+.content-img img {
+  max-width: 150px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Closing */
+.closing {
+  background: #f3eee9;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 60px;
+}
+
+.closing h2 {
+  color: #4a2c1a;
+  margin-bottom: 15px;
+}
