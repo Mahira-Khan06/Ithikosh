@@ -38,7 +38,7 @@ const initialBlogs = [
       "Uncovering the engineering choices at Bhojpur — unfinished plans, massive masonry and a hint of imperial ambition.",
     content:
       "Bhojeshwar is fascinating because of its scale and the visible traces of planning and abandonment. This post examines the temple's plan, the surviving shikhara fragments, and what they tell us about medieval engineering and political ambition.",
-    image: Img1,
+    image: Img3,
     author: "L. S.",
     date: "2025-08-30",
     category: "Architecture",
@@ -360,4 +360,5 @@ export default function Blog() {
     </div>
   );
 }
+
 
