@@ -184,6 +184,9 @@ const Homepage = () => {
     </div>
   </section>
 
+  {/* New Arts & Culture Section */}
+        <Arts />
+
       {/* --- India Map Section --- */}
       <IndiaMap/>
 
