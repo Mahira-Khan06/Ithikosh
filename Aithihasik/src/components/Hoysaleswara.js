@@ -11,10 +11,9 @@ const Hoysaleswara = () => {
 
   return (
     <>
-    <div className ="banner">
-    </div>
+    
     <div className="temple-page">
-      <Navbar />
+      <Navbar fixed={true} />
       <section className="temple-custom-hero">
         <div className="temple-hero-left">
           <h1>Hoysaleswara Temple</h1>

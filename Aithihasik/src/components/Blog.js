@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import "./Blog.css";
 import Img1 from "../images/Img1.jpeg";
 import Img2 from "../images/Img2.jpeg";
+import Navbar from "./navbar.js";
 
 
 const initialBlogs = [
@@ -159,6 +160,7 @@ export default function Blog() {
 
   return (
     <div className="student-blog-page">
+      <Navbar fixed={true} />
       {/* HERO */}
       <header className="hero">
         <div className="hero-image-wrap">

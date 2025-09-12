@@ -17,6 +17,7 @@
   background: var(--bg);
   color: #222;
   min-height: 100vh;
+  margin-top: 50px;
 }
 
 .hero{
