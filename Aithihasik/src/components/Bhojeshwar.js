@@ -4,12 +4,17 @@ import Footer from "./Footer";
 import B1 from "../images/B1.jpeg";     
 import B2 from "../images/B2.jpeg";     
 import "./Bhojeshwar.css";
+import Navbar from "./navbar.js";
 
 const Bhojeshwar = () => {
   const navigate = useNavigate();
 
   return (
+  <>
+    <div className ="banner">
+    </div>
     <div className="temple-page">
+      <Navbar />
 
       <section className="temple-custom-hero">
         <div className="temple-hero-left">
@@ -92,6 +97,7 @@ const Bhojeshwar = () => {
 
       <Footer />
     </div>
+    </>
   );
 };
 
