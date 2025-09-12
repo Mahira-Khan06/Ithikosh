@@ -1,75 +1,88 @@
 /* CTA Section */
 .cta-section {
-  padding: 0px 50px;
+  padding: 60px 50px;
   text-align: center;
+  background-color: #fff8f0; 
 }
 
 .cta-heading-wrapper {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 150px;
-  margin-bottom: 10px;
+  gap: 120px;
+  margin-bottom: 20px;
 }
+@import url('https://fonts.googleapis.com/css2?family=Gloock&display=swap');
 
+/* Example usage */
 .cta-heading {
+  font-family: 'Gloock', serif;
   font-size: 70px;
-  font-weight: bold;
+  font-weight: 400;
+  color: #6a3d0f;
 }
-
 .cta-image-left,
 .cta-image-right {
-  max-width: 300px;
+  max-width: 250px;
   height: auto;
 }
 
 .cta-tagline {
-  font-size: 21px;
-  margin-bottom: 20px;
-  line-height: 1.5;
+  font-size: 20px;
+  margin-bottom: 30px;
+  line-height: 1.6;
   max-width: 900px;
   margin-left: auto;
   margin-right: auto;
+  color: #4b2d13;
 }
 
+/* Buttons */
 .cta-main-btn,
 .cta-secondary-btn {
-  padding: 12px 25px;
-  font-size: 20px;
-  background-color: #653714;
-  color: white;
+  padding: 14px 28px;
+  font-size: 18px;
+  background-color: #6a3d0f;
+  color: #fff;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
   margin-top: 20px;
+  transition: background 0.3s ease;
 }
 
-/* Form Styles */
+.cta-main-btn:hover,
+.cta-secondary-btn:hover {
+  background-color: #8c5220;
+}
+
+/* Contributor Form */
 .contributor-form-container {
   min-height: 100vh;
-  background-size: cover;
-  background-position: center;
   padding: 60px 20px;
   display: flex;
   justify-content: center;
   align-items: center;
+  background-color: #fff8f0;
 }
 
 .contributor-form {
-  background-color: rgba(255, 255, 255, 0.95);
-  padding: 40px 50px;
-  border-radius: 12px;
-  max-width: 700px;
+  background-color: #fffaf2;
+  padding: 50px 40px;
+  border-radius: 15px;
+  max-width: 600px;
   width: 100%;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
   text-align: left;
   position: relative;
+  border: 2px solid #e6d3c4;
 }
 
 .contributor-form h3 {
   text-align: center;
-  margin-bottom: 40px;
+  margin-bottom: 35px;
   font-size: 32px;
+  color: #6a3d0f;
 }
 
 .contributor-form label {
@@ -77,45 +90,58 @@
   margin-top: 15px;
   font-weight: bold;
   font-size: 18px;
+  color: #4b2d13;
 }
 
 .contributor-form input,
 .contributor-form textarea {
   width: 100%;
   padding: 12px;
-  margin-top: 5px;
-  border-radius: 6px;
-  border: 1px solid #ccc;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #d8c0a8;
   font-size: 16px;
   font-family: inherit;
+  background-color: #fff;
 }
 
 .contributor-form textarea {
   resize: vertical;
-  min-height: 80px;
+  min-height: 100px;
 }
 
 .contributor-form button[type="submit"] {
   width: 100%;
   margin-top: 20px;
   padding: 14px;
-  background-color: #653714;
-  color: white;
+  background-color: #6a3d0f;
+  color: #fff;
   border: none;
-  border-radius: 6px;
-  font-size: 20px;
+  border-radius: 8px;
+  font-size: 18px;
   cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contributor-form button[type="submit"]:hover {
+  background-color: #8c5220;
 }
 
 .form-back-btn {
   margin-top: 10px;
   width: 100%;
   padding: 12px;
-  background: #ccc;
+  background: #dcd0c0;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
   font-size: 18px;
+  color: #6a3d0f;
+  font-weight: bold;
+}
+
+.form-back-btn:hover {
+  background: #c9b59b;
 }
 
 /* Responsive Styles */
@@ -126,16 +152,16 @@
   }
 
   .cta-heading {
-    font-size: 40px;
+    font-size: 50px;
   }
 
   .cta-tagline {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .cta-image-left,
   .cta-image-right {
-    max-width: 200px;
+    max-width: 180px;
   }
 }
 
@@ -146,16 +172,16 @@
 
   .cta-main-btn,
   .cta-secondary-btn {
-    font-size: 18px;
+    font-size: 16px;
     padding: 10px 20px;
   }
 
   .contributor-form {
-    padding: 20px;
+    padding: 30px 20px;
   }
 
   .contributor-form h3 {
-    font-size: 28px;
+    font-size: 26px;
   }
 
   .contributor-form label {

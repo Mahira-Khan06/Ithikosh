@@ -1,6 +1,7 @@
 import React from "react";
 import "./WarliPainting.css";
-
+import Navbar from "./navbar";
+import Footer from "./Footer";
 import A1 from "../images/A1.jpg";
 import A2 from "../images/A2.jpg";
 import A3 from "../images/A3.jpg";
@@ -12,7 +13,7 @@ import A7 from "../images/A7.jpeg";
 const WarliPainting = () => {
   return (
     <div className="warli-page">
-
+      <Navbar fixed={true} />
       {/* Hero Section */}
       <section className="warli-hero">
         <div className="hero-text">
@@ -123,7 +124,7 @@ const WarliPainting = () => {
           enduring tribal bond with ecology, community, and spirituality.
         </p>
       </section>
-
+    <Footer />
     </div>
   );
 };

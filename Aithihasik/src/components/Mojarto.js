@@ -1,10 +1,13 @@
 import React from "react";
 import "./Mojarto.css";
-import A2 from "../images/A2.jpg"; // sample Mojarto-related image
+import A2 from "../images/A2.jpg"; 
+import Navbar from "./navbar";
+import Footer from "./Footer";
 
 const Mojarto = () => {
   return (
     <div className="mojarto-page">
+      <Navbar fixed={true} />
       {/* Hero Section */}
       <section className="mojarto-hero">
         <div className="hero-text">
@@ -149,6 +152,7 @@ const Mojarto = () => {
           preservation.
         </p>
       </section>
+      <Footer />
     </div>
   );
 };

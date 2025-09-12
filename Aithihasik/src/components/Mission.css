@@ -6,6 +6,9 @@
   border-top: 3px solid #d4a373;
 }
 
+/* Import Gloock font */
+@import url('https://fonts.googleapis.com/css2?family=Gloock&display=swap');
+
 /* Heading Section */
 .mission-heading {
   display: flex;
@@ -13,13 +16,21 @@
   align-items: center;
   gap: 50px;
   margin-bottom: 30px;
+  font-family: 'Gloock', serif;
+  font-size: 48px;
+  color: #6a3d0f;
 }
+@import url('https://fonts.googleapis.com/css2?family=Gloock&display=swap');
 
 .mission-heading h2 {
-  font-size: 5.5rem;
+  font-family: 'Gloock', serif;
+  font-size: 5.5rem; 
   font-weight: 800;
-  color: #4b2e19;
+  color: #4b2e19; 
+  margin: 0;
+  line-height: 1.1;
 }
+
 
 .mission-icon {
   width: 200px;
@@ -36,10 +47,14 @@
 }
 
 /* What-is Section */
+@import url('https://fonts.googleapis.com/css2?family=Gloock&display=swap');
+
 .what-is h3 {
+  font-family: 'Gloock', serif;
   font-size: 2.8rem;
   margin-bottom: 15px;
   color: #653714;
+  font-weight: 700; 
 }
 
 .what-is p {
@@ -53,8 +68,10 @@
 /* USP List as 2-column grid */
 .usp-list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr); /* exactly 2 items per row */
-  gap: 40px 30px; /* row-gap and column-gap */
+  grid-template-columns: repeat(2, 1fr);
+  /* exactly 2 items per row */
+  gap: 40px 30px;
+  /* row-gap and column-gap */
   max-width: 1200px;
   margin: 0 auto;
 }
@@ -64,8 +81,9 @@
   background: #f9f5f0;
   padding: 20px;
   border-radius: 12px;
-  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
-  text-align: center; /* text centered */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  /* text centered */
 }
 
 .usp-item h4 {
@@ -84,7 +102,8 @@
 .usp-item img {
   display: block;
   margin: 0 auto;
-  width: 400px; /* adjust as needed */
+  width: 400px;
+  /* adjust as needed */
   height: 400px;
 }
 
@@ -109,7 +128,7 @@
     width: 120px;
   }
 
-  .mission-statement, 
+  .mission-statement,
   .what-is p,
   .usp-item h4,
   .usp-item p {
@@ -117,7 +136,8 @@
   }
 
   .usp-list {
-    grid-template-columns: 1fr; /* 1 column on mobile */
+    grid-template-columns: 1fr;
+    /* 1 column on mobile */
     gap: 30px;
   }
 
@@ -125,7 +145,3 @@
     width: 250%;
   }
 }
-
-
-
-

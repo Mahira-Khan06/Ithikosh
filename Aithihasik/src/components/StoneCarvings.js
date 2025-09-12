@@ -1,10 +1,13 @@
 import React from "react";
 import "./StoneCarvings.css";
-import A4 from "../images/A4.jpg"; // Replace with a stone carving image
+import A4 from "../images/A4.jpg"; 
+import Navbar from "./navbar";
+import Footer from "./Footer";
 
 const StoneCarvings = () => {
   return (
     <div className="stonecarvings-page">
+      <Navbar fixed={true} />
       {/* Hero Section */}
       <section className="stonecarvings-hero">
         <div className="hero-text">
@@ -134,6 +137,7 @@ const StoneCarvings = () => {
           generations to explore the timeless beauty of India’s sacred stones.
         </p>
       </section>
+      <Footer/>
     </div>
   );
 };

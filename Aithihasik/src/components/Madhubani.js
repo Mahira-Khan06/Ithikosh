@@ -1,10 +1,13 @@
 import React from "react";
 import "./Madhubani.css";
-import A1 from "../images/A1.jpg"; // sample Madhubani image
+import A1 from "../images/A1.jpg";
+import Navbar from "./navbar";
+import Footer from "./Footer";
 
 const Madhubani = () => {
   return (
     <div className="madhubani-page">
+      <Navbar fixed={true} />
       {/* Hero Section */}
       <section className="madhubani-hero">
         <div className="hero-text">
@@ -194,6 +197,7 @@ const Madhubani = () => {
           enduring connection with the divine and natural world.
         </p>
       </section>
+      <Footer />
     </div>
   );
 };

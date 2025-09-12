@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import g7 from "../assets/g7.png";
 import g8 from "../assets/g8.png";
-import g9 from "../assets/g9.png"; // background for form section
 import "./CTA.css";
 
 const CTA = () => {
@@ -22,20 +21,14 @@ const CTA = () => {
             Your contributions will help inspire tourism, awareness, and conservation efforts.
             Become a part of a growing community dedicated to preserving India’s rich history today.
           </p>
-          <button
-            className="cta-main-btn"
-            onClick={() => setShowForm(true)}
-          >
+          <button className="cta-main-btn" onClick={() => setShowForm(true)}>
             Join as a Contributor
           </button>
         </div>
       ) : (
-        <div
-          className="contributor-form-container"
-          style={{ backgroundImage: `url(${g9})` }}
-        >
+        <div className="contributor-form-container">
           <form className="contributor-form">
-            <h3>Contributor Form</h3>
+            <h3 className="form-title">Contributor Form</h3>
 
             <label>Name</label>
             <input type="text" placeholder="Your Full Name" required />
@@ -53,16 +46,20 @@ const CTA = () => {
             <input type="text" placeholder="E.g. History, Photography..." />
 
             <label>Why do you want to contribute?</label>
-            <textarea placeholder="Your message..." rows="5" />
+            <textarea placeholder="Your message..." rows="4" />
 
-            <button type="submit">Submit</button>
-            <button
-              type="button"
-              className="form-back-btn"
-              onClick={() => setShowForm(false)}
-            >
-              ← Back
-            </button>
+            <div className="form-actions">
+              <button type="submit" className="submit-btn">
+                Submit
+              </button>
+              <button
+                type="button"
+                className="form-back-btn"
+                onClick={() => setShowForm(false)}
+              >
+                ← Back
+              </button>
+            </div>
           </form>
         </div>
       )}

@@ -5,7 +5,7 @@ import Img1 from "../images/Img1.jpeg";
 import Img2 from "../images/Img2.jpeg";
 import Img3 from "../images/Img3.jpeg";
 import Navbar from "./navbar.js";
-
+import Footer from "./Footer.js";
 
 const initialBlogs = [
   {
@@ -266,7 +266,7 @@ export default function Blog() {
           ))}
         </section>
       </main>
-
+<Footer/>
       {/* VIEW MODAL */}
       {activeModal?.type === "view" && (
         <div className="modal-overlay" onClick={closeModal}>
