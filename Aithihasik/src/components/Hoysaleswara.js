@@ -4,13 +4,17 @@ import Footer from "./Footer";
 import H1 from "../images/H1.jpeg";     
 import H2 from "../images/H2.jpeg";     
 import "./Hoysaleswara.css";
+import Navbar from "./navbar.js";
 
 const Hoysaleswara = () => {
   const navigate = useNavigate();
 
   return (
+    <>
+    <div className ="banner">
+    </div>
     <div className="temple-page">
-
+      <Navbar />
       <section className="temple-custom-hero">
         <div className="temple-hero-left">
           <h1>Hoysaleswara Temple</h1>
@@ -141,6 +145,7 @@ It serves as a living example of medieval South Indian temple architecture, illu
 
       <Footer />
     </div>
+    </>
   );
 };
 

@@ -4,13 +4,18 @@ import Footer from "./Footer";
 import C1 from "../images/C1.jpeg";     
 import C2 from "../images/C2.png";     
 import "./ChausathYogini.css";
+import Navbar from "./navbar.js";
+
 
 const ChausathYogini = () => {
   const navigate = useNavigate();
 
-  return (
+  return ( 
+    <> 
+    <div className ="banner">
+    </div>
     <div className="temple-page">
-
+      <Navbar />
       <section className="temple-custom-hero">
         <div className="temple-hero-left">
           <h1>Chausath Yogini Temple</h1>
@@ -100,6 +105,7 @@ const ChausathYogini = () => {
 
       <Footer />
     </div>
+    </> 
   );
 };
 

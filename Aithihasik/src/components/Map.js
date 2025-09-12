@@ -73,7 +73,7 @@ export default function IndiaMap() {
       <h1 class="h1">Interactive Heritage Map</h1>
       <p class="subheading">Explore India's magnificient temples, monuments and heritage sites</p>
       <div style={{ display: "flex",gap:"10px", paddingLeft:"53px" }}>
-        <input type="text" placeholder="Search by site name or state..." style={{ width: "700px", padding: "8px"}} />
+        <input type="text" placeholder="Search by site name or state..." style={{ width: "700px", padding: "8px" , radius:"50%"}} />
         <form >
           <select id="category" name="category" style={{ width: "300px", padding: "7px", breadth: "10px" }}>
             <option value="" disabled selected >Choose a category</option>
