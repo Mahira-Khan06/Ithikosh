@@ -159,7 +159,7 @@ const Homepage = () => {
 
       {/* Blog Preview 3 */}
       <div className="blog-preview-card">
-        <img src={require("../images/Img1.jpeg")} alt="Temple 3" />
+        <img src={require("../images/Img3.jpeg")} alt="Temple 3" />
         <div className="blog-preview-content">
           <h3>Echoes of Halebidu</h3>
           <p>
