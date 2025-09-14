@@ -13,6 +13,7 @@ const redPin = new L.Icon({
   shadowSize: [41, 41],
 });
 
+
 // Example place markers
 const markers = [
   {
