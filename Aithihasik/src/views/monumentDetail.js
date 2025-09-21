@@ -16,18 +16,17 @@ const MonumentDetailPage = () => {
   const [voice, setVoice] = useState(null);
   const [lang, setLang] = useState("en"); 
 
-  // Fetch monument data
-  useEffect(() => {
-    fetch(`http://localhost:5001/api/monuments/${siteId}`, {
-      method: "GET",
-      headers: { "Content-Type": "application/json" },
-      credentials: "include",
-    })
-      .then(res => res.json())
-      .then(data => setMonumentData(data))
-      .catch(err => console.error("Fetch error:", err));
-  }, [siteId]);
-
+ // Fetch monument data
+useEffect(() => {
+  fetch(`https://ithikosh-production.up.railway.app/api/monuments/${siteId}`, {
+    method: "GET",
+    headers: { "Content-Type": "application/json" },
+    credentials: "include",
+  })
+    .then(res => res.json())
+    .then(data => setMonumentData(data))
+    .catch(err => console.error("Fetch error:", err));
+}, [siteId]);
   // Load female voice
   useEffect(() => {
     const loadVoices = () => {
