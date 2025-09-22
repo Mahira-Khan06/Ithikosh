@@ -86,8 +86,8 @@ This recognition also brings international attention to India's preservation pra
         spots: [
             {
                 name: "Qutub Minar Main Tower",
-                lat: 28.525227,
-                lng: 77.186554,
+                lat: 28.524504,
+                lng: 77.185575,
                 description: {
                     en: "You are standing near the Qutub Minar, built in 1193 AD by Qutb-ud-din Aibak. This five-storey tower features intricate carvings and inscriptions. On your left is the Iron Pillar, and on your right is the Quwwat-ul-Islam Mosque. The surrounding garden is perfect for a leisurely walk.",
                     hi: "आप क़ुतुब मीनार के पास खड़े हैं, जो 1193 ईस्वी में कुतुब-उद-दीन ऐबक द्वारा बनाया गया था। यह पाँच मंजिलों वाली मीनार सुंदर नक्काशी और शिलालेखों से सुसज्जित है। आपके बाएँ लोहे का स्तंभ है और दाएँ कुव्वत-उल-इस्लाम मस्जिद। आसपास का बगीचा घूमने के लिए आदर्श है।"
