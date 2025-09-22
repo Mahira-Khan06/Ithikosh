@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import "./monumentDetail.css";
 
-const PROXIMITY_THRESHOLD = 0.0005;
+const PROXIMITY_THRESHOLD = 0.000005;
 
 const MonumentDetailPage = () => {
   const { siteId } = useParams();
