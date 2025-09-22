@@ -86,8 +86,8 @@ This recognition also brings international attention to India's preservation pra
         spots: [
             {
                 name: "Qutub Minar Main Tower",
-                lat: 28.643184,
-                lng: 77.411431,
+                lat: 28.525227,
+                lng: 77.186554,
                 description: {
                     en: "You are standing near the Qutub Minar, built in 1193 AD by Qutb-ud-din Aibak. This five-storey tower features intricate carvings and inscriptions. On your left is the Iron Pillar, and on your right is the Quwwat-ul-Islam Mosque. The surrounding garden is perfect for a leisurely walk.",
                     hi: "आप क़ुतुब मीनार के पास खड़े हैं, जो 1193 ईस्वी में कुतुब-उद-दीन ऐबक द्वारा बनाया गया था। यह पाँच मंजिलों वाली मीनार सुंदर नक्काशी और शिलालेखों से सुसज्जित है। आपके बाएँ लोहे का स्तंभ है और दाएँ कुव्वत-उल-इस्लाम मस्जिद। आसपास का बगीचा घूमने के लिए आदर्श है।"
@@ -95,8 +95,8 @@ This recognition also brings international attention to India's preservation pra
             },
             {
                 name: "Iron Pillar",
-                lat: 28.643182 ,
-                lng: 77.411435,
+                lat: 28.524765 ,
+                lng: 77.184992,
                 description: {
                     en: "You are near the famous Iron Pillar, known for its rust-resistant composition dating back to the Gupta period. Notice its precise craftsmanship and historical significance.",
                     hi: "आप लोहे के प्रसिद्ध स्तंभ के पास हैं, जो गुप्त काल (~4वीं सदी) का जंग-रहित धातु स्तंभ है। इसके शानदार निर्माण और ऐतिहासिक महत्व को ध्यान से देखें।"
@@ -113,8 +113,8 @@ This recognition also brings international attention to India's preservation pra
             },
             {
                 name: "Alai Darwaza",
-                lat: 28.524917,
-                lng: 77.186389,
+                lat: 28.525227,
+                lng: 77.186554,
                 description: {
                     en: "You are standing in front of Alai Darwaza, an impressive gateway built by Alauddin Khilji in 1311. Its arches showcase refined Islamic architecture, perfect for photography.",
                     hi: "आप अलै दरवाज़ा के सामने खड़े हैं, जो 1311 में अलाउद्दीन खिलजी द्वारा बनवाया गया था। इसके चापदार दरवाज़े इस्लामी वास्तुकला का उत्कृष्ट उदाहरण हैं।"
