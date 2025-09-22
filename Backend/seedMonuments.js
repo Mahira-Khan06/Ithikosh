@@ -95,8 +95,8 @@ This recognition also brings international attention to India's preservation pra
             },
             {
                 name: "Iron Pillar",
-                lat: 28.524765 ,
-                lng: 77.184992,
+                lat: 28.524695 ,
+                lng: 77.185057,
                 description: {
                     en: "You are near the famous Iron Pillar, known for its rust-resistant composition dating back to the Gupta period. Notice its precise craftsmanship and historical significance.",
                     hi: "आप लोहे के प्रसिद्ध स्तंभ के पास हैं, जो गुप्त काल (~4वीं सदी) का जंग-रहित धातु स्तंभ है। इसके शानदार निर्माण और ऐतिहासिक महत्व को ध्यान से देखें।"
