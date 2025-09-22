@@ -120,33 +120,7 @@ This recognition also brings international attention to India's preservation pra
                     hi: "आप अलै दरवाज़ा के सामने खड़े हैं, जो 1311 में अलाउद्दीन खिलजी द्वारा बनवाया गया था। इसके चापदार दरवाज़े इस्लामी वास्तुकला का उत्कृष्ट उदाहरण हैं।"
                 }
             },
-            {
-                name: "Alai Minar (unfinished)",
-                lat: 28.523889,
-                lng: 77.185278,
-                description: {
-                    en: "You are at the unfinished Alai Minar, an ambitious project by Alauddin Khilji intended to surpass Qutub Minar. Notice the massive base which gives a sense of the planned height.",
-                    hi: "आप अधूरी अलै मीनार के पास हैं, जिसे अलाउद्दीन खिलजी ने क़ुतुब मीनार से भी ऊँची बनाने का प्रयास किया था। इसके विशाल आधार से इसकी योजना की गई ऊँचाई का अंदाज़ा मिलता है।"
-                }
-            },
-            {
-                name: "Iron Pillar Surrounding Area",
-                lat: 28.524600,
-                lng: 77.185400,
-                description: {
-                    en: "You are walking around the Iron Pillar. The pillar is famous for resisting corrosion for over a thousand years. Look around to spot inscriptions and ancient stonework.",
-                    hi: "आप लोहे के स्तंभ के आसपास घूम रहे हैं। यह स्तंभ हजारों वर्षों से जंग-रहित है। आसपास की नक्काशी और प्राचीन पत्थरों को देखें।"
-                }
-            },
-            {
-                name: "Mehrauli Archaeological Park Entrance",
-                lat: 28.525833,
-                lng: 77.186667,
-                description: {
-                    en: "You are near the entrance to Mehrauli Archaeological Park, which houses several ancient monuments and ruins dating back centuries. Consider exploring the pathways for historical insights.",
-                    hi: "आप मेहरौली पुरातात्त्विक पार्क के प्रवेश द्वार के पास हैं, जहाँ कई प्राचीन स्मारक और खंडहर सैकड़ों वर्षों पुराने हैं। ऐतिहासिक जानकारी के लिए रास्तों का अन्वेषण करें।"
-                }
-            }
+            
         ]
 
     }
