@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { IconArrowNarrowLeft, IconArrowNarrowRight } from "@tabler/icons-react";
+import { Link } from "react-router-dom"; 
 import "./BlogsCarousel.css";
 
 const AUTOPLAY_INTERVAL = 3500;
@@ -48,6 +49,17 @@ const BlogsCarousel = ({ items }) => {
         return () => window.removeEventListener("resize", checkScrollability);
     }, []);
 
+    // Function to get route based on category
+    const getRoute = (item) => {
+        const id = item.siteId || item.title.toLowerCase().replace(/\s+/g, "-");
+        switch (item.category.toLowerCase()) {
+            case "temple": return `/temples/${id}`;
+            case "monument": return `/monuments/${id}`;
+            case "museum": return `/museums/${id}`;
+            default: return "/";
+        }
+    };
+
     return (
         <div className="blogs-carousel-wrapper">
             <div className="blogs-carousel" ref={carouselRef} onScroll={checkScrollability}>
@@ -63,10 +75,8 @@ const BlogsCarousel = ({ items }) => {
                             const rect = card.getBoundingClientRect();
                             const x = e.clientX - rect.left;
                             const y = e.clientY - rect.top;
-
                             const rotateX = ((y / rect.height) - 0.5) * 20;
                             const rotateY = ((x / rect.width) - 0.5) * 20;
-
                             card.style.transform = `rotateX(${-rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
                         }}
                         onMouseLeave={(e) => {
@@ -78,10 +88,11 @@ const BlogsCarousel = ({ items }) => {
                             <p className="blogs-carousel-category">{item.category}</p>
                             <p className="blogs-carousel-title">{item.title}</p>
                         </div>
-                        <button className="blogs-carousel-explore-btn">Explore</button>
+                        <Link to={getRoute(item)}>
+                            <button className="blogs-carousel-explore-btn">Explore</button>
+                        </Link>
                     </motion.div>
                 ))}
-
             </div>
 
             <div className="blogs-carousel-controls">
