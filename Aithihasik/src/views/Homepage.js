@@ -25,6 +25,12 @@ const Homepage = () => {
     { category: "Heritage", title: "Qutub Minar", content: "Delhi’s iconic minar built in 1193 AD.", src: Blog1 },
     { category: "Culture", title: "Lodhi Garden", content: "Beautiful Mughal-era gardens in Delhi.", src: Blog2 },
     { category: "Nature", title: "Humayun's Tomb", content: "A UNESCO World Heritage site.", src: Blog3 },
+    { category: "Temple", title: "Brihadeeswarar Temple", content: "Chola-era temple in Thanjavur dedicated to Lord Shiva.", src: Blog4 },
+    { category: "Temple", title: "Gangaikonda Cholapuram Temple", content: "Built by Rajendra Chola I, a masterpiece of Chola architecture.", src: Blog5 },
+    { category: "Temple", title: "Airavatesvara Temple", content: "A UNESCO World Heritage site known for intricate sculptures.", src: Blog6 },
+    { category: "Heritage", title: "Mahabalipuram Monuments", content: "Rock-cut temples and sculptures from the Pallava dynasty.", src: Blog7 },
+    { category: "Temple", title: "Madurai Meenakshi Amman Temple", content: "Historic Dravidian temple dedicated to Goddess Meenakshi.", src: Blog8 },
+    { category: "Temple", title: "Ramanathaswamy Temple", content: "One of the twelve Jyotirlinga temples, located in Rameswaram.", src: Blog9 },
   ];
 
   return (
