@@ -4,6 +4,11 @@ import "./monumentDetail.css";
 
 const PROXIMITY_THRESHOLD = 0.0005;
 
+const API_BASE_URL =
+  process.env.NODE_ENV === "development"
+    ? "http://localhost:5001/api"
+    : "https://ithikosh-production.up.railway.app/api";
+
 const MonumentDetailPage = () => {
   const { siteId } = useParams();
   const [monumentData, setMonumentData] = useState(null);
@@ -14,20 +19,21 @@ const MonumentDetailPage = () => {
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [tourActive, setTourActive] = useState(false);
   const [voice, setVoice] = useState(null);
-  const [lang, setLang] = useState("en"); 
+  const [lang, setLang] = useState("en");
 
- // Fetch monument data
-useEffect(() => {
-  fetch(`https://ithikosh-production.up.railway.app/api/monuments/${siteId}`, {
-    method: "GET",
-    headers: { "Content-Type": "application/json" },
-    credentials: "include",
-  })
-    .then(res => res.json())
-    .then(data => setMonumentData(data))
-    .catch(err => console.error("Fetch error:", err));
-}, [siteId]);
-  // Load female voice
+  // Fetch monument data
+  useEffect(() => {
+    fetch(`${API_BASE_URL}/monuments/${siteId}`, {
+      method: "GET",
+      headers: { "Content-Type": "application/json" },
+      credentials: "include",
+    })
+      .then(res => res.json())
+      .then(data => setMonumentData(data))
+      .catch(err => console.error("Fetch error:", err));
+  }, [siteId]);
+
+  // Load voices for TTS
   useEffect(() => {
     const loadVoices = () => {
       const voices = window.speechSynthesis.getVoices();
@@ -70,7 +76,7 @@ useEffect(() => {
   }, [userLocation, monumentData, currentSpot, tourActive]);
 
   // Text-to-Speech
-  const handleSpeak = (text) => {
+  const handleSpeak = text => {
     if (!window.speechSynthesis) return;
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(text);
@@ -90,6 +96,8 @@ useEffect(() => {
   return (
     <div className="monument-page">
       <h1>{monumentData.name}</h1>
+      <p className="site-id">🆔 Site ID: {siteId}</p>
+
       {monumentData.imageUrl && (
         <img src={monumentData.imageUrl} alt={monumentData.name} className="hero-img" />
       )}
