@@ -9,6 +9,9 @@ import Madhubani from "./components/Madhubani";
 import Mojarto from "./components/Mojarto";
 import WarliPainting from "./components/WarliPainting";
 import StoneCarvings from "./components/StoneCarvings";
+import TempleDetailPage from "./views/TempleDetailPage";
+import MuseumDetailPage from "./views/MuseumDetailPage";
+import FortDetailPage from "./views/FortDetailPage";
 
 import MonumentDetailPage from "./views/monumentDetail";
 
@@ -28,6 +31,9 @@ function App() {
           {/* --- Add Monument Detail Page Route --- */}
 
           <Route path="/monuments/:siteId" element={<MonumentDetailPage />} />
+          <Route path="/temples/:siteId" element={<TempleDetailPage />} />
+          <Route path="/museums/:siteId" element={<MuseumDetailPage />} />
+          <Route path="/forts/:siteId" element={<FortDetailPage />} />
         </Routes>
       </div>
     </BrowserRouter>
@@ -35,3 +41,4 @@ function App() {
 }
 
 export default App;
+
