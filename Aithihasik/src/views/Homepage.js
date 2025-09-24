@@ -2,6 +2,7 @@ import React from "react";
 import bg1 from "../images/Bg1.jpeg";
 import HeroSection from "../components/HeroSection";
 import Navbar from "../components/HomeNavbar";
+import ItinerarySection from "../components/ItinerarySection";
 import Mission from "../components/Mission";
 import CTA from "../components/CTA";
 import Footer from "../components/Footer";
@@ -54,6 +55,9 @@ const Homepage = () => {
 
       {/* --- Blogs Carousel --- */}
       <BlogsCarousel items={blogItems} />
+
+      {/* --- Itenaries ---*/}
+      <ItinerarySection />
 
       {/* --- Mission Section --- */}
       <Mission />

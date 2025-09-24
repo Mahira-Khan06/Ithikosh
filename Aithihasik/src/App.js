@@ -9,11 +9,12 @@ import Madhubani from "./components/Madhubani";
 import Mojarto from "./components/Mojarto";
 import WarliPainting from "./components/WarliPainting";
 import StoneCarvings from "./components/StoneCarvings";
-import TempleDetailPage from "./views/TempleDetailPage";
-import MuseumDetailPage from "./views/MuseumDetailPage";
-import FortDetailPage from "./views/FortDetailPage";
 
 import MonumentDetailPage from "./views/monumentDetail";
+import GujaratPage from "./components/GujaratPage";
+import TamilNaduPage from "./components/TamilNaduPage";
+import AssamPage from "./components/AssamPage";
+import UttarakhandPage from "./components/UttarakhandPage";
 
 function App() {
   return (
@@ -27,6 +28,10 @@ function App() {
           <Route path="/arts/mojarto" element={<Mojarto />} />
           <Route path="/arts/warli" element={<WarliPainting />} />
           <Route path="/arts/stone-carvings" element={<StoneCarvings />} />
+          <Route path="/gujarat" element={<GujaratPage />} />
+          <Route path="/tamilnadu" element={<TamilNaduPage />} /> 
+          <Route path="/assam" element={<AssamPage />} />
+          <Route path="/uttarakhand" element={<UttarakhandPage />} />
 
           {/* --- Add Monument Detail Page Route --- */}
 
