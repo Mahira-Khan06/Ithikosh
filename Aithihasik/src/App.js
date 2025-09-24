@@ -6,9 +6,13 @@ import Homepage from "./views/Homepage";
 import MyProfilePage from "./views/MyProfile";
 import Arts from "./components/Arts";
 import Madhubani from "./components/Madhubani";
+
 import Mojarto from "./components/Mojarto";
 import WarliPainting from "./components/WarliPainting";
 import StoneCarvings from "./components/StoneCarvings";
+import TempleDetailPage from "./views/TempleDetailPage";
+import MuseumDetailPage from "./views/MuseumDetailPage";
+import FortDetailPage from "./views/FortDetailPage";
 
 import MonumentDetailPage from "./views/monumentDetail";
 import GujaratPage from "./components/GujaratPage";
