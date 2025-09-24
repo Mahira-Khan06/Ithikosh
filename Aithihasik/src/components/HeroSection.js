@@ -1,161 +1,73 @@
-// src/components/HeroParallax.jsx
-import React, { useRef, useEffect, useState } from "react";
-import { motion, useAnimation } from "framer-motion";
-import temple1 from "../assets/temple1.png";
-import temple2 from "../assets/temple2.png";
-import temple3 from "../assets/temple3use.png";
-import mandala from "../assets/IthiMandala.png";
-import textImg from "../images/sihtext.png";
+"use client";
+import React, {useState} from "react";
+import {motion, AnimatePresence} from "framer-motion";
 import "./HeroSection.css";
-import dancerLeft from "../assets/q1.png";
-import dancerRight from "../assets/q2.png";
+
+import video1 from "../assets/video1.mp4";
+import video2 from "../assets/video2.mp4";
+import video3 from "../assets/video3.mp4";
+import video4 from "../assets/video4.mp4";
+import video5 from "../assets/video5.mp4";
+const videos = [video1, video2, video3, video4,video5];
 
 
-export default function HeroParallax() {
-  const sectionRef = useRef(null);
-  const controls = useAnimation();
-  const [textVisible, setTextVisible] = useState(true);
+export default function HeroVideoCarousel() {
+  const [index, setIndex] = useState(0);
 
-  const SEMI_SIZE = 600;
-  const RADIUS = SEMI_SIZE / 2 - 150;
-
-  const angleLeft = 210;
-  const angleCenter = 270;
-  const angleRight = 330;
-
-  const degToXY = (deg, radiusOffset = 0, xOffset = 0, yOffset = 0) => ({
-    x: Math.cos((deg * Math.PI) / 180) * (RADIUS + radiusOffset) + xOffset,
-    y: Math.sin((deg * Math.PI) / 180) * (RADIUS + radiusOffset) * -1 + yOffset,
-  });
-
-  const leftPos = degToXY(angleLeft, 0, -340, 420);
-  const centerPos = degToXY(angleCenter, 0, -150, -150);
-  const rightPos = degToXY(angleRight, 0, -87, -120);
-
-  const MANDALA_SIZE = 300;
-
-  const mandalaPositions = [
-    { x: -SEMI_SIZE / 2 - -110, y: -465 },
-    { x: -SEMI_SIZE / 2 - 220, y: -80 },
-    { x: SEMI_SIZE / 2 - 100, y: -80 },
-
-  ];
-
-
-  useEffect(() => {
-    const handleScroll = () => {
-      if (!sectionRef.current) return;
-      const rect = sectionRef.current.getBoundingClientRect();
-      const windowHeight = window.innerHeight;
-
-      let progress = Math.min(Math.max(-rect.top / windowHeight, 0), 1);
-
-      if (progress <= 1) {
-        controls.start({
-          scale: 0.4 + 0.8 * progress,
-          transition: { type: "tween", ease: "easeOut", duration: 0.1 },
-        });
-      } else {
-        setTextVisible(false);
-      }
-    };
-
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [controls]);
+  const nextSlide = () => setIndex((prev) => (prev + 1) % videos.length);
+  const prevSlide = () => setIndex((prev) => (prev - 1 + videos.length) % videos.length);
 
   return (
-    <section className="scroll-section" ref={sectionRef}>
-      <div className="hero-wrapper">
-        {mandalaPositions.map((pos, idx) => (
-          <motion.div
-            key={idx}
-            className="mandala-wrapper"
-            style={{
-              x: pos.x,
-              y: pos.y,
-              position: "absolute",
-            }}
-          >
-            <motion.img
-              src={mandala}
-              alt={`Mandala ${idx + 1}`}
-              style={{
-                width: MANDALA_SIZE,
-                height: MANDALA_SIZE,
-                opacity: 0.7,
-                position: "absolute",
-                left: "50%",
-                top: "50%",
-                transform: "translate(-50%, -50%)",
-                pointerEvents: "none",
-              }}
-              animate={{ rotate: 360 }}
-              transition={{ repeat: Infinity, duration: 20, ease: "linear" }}
-            />
+    <div className="hero-video-carousel">
+      <div className="carousel-track">
+        {videos.map((video, i) => {
+          const position = (i - index + videos.length) % videos.length;
 
+          let scale = 0.6;
+          let zIndex = 0;
+          let x = "0%";
+          let opacity = 0.6;
 
-          </motion.div>
-        ))}
+          if (position === 0) { // Center
+            scale = 1;
+            zIndex = 3;
+            x = "0%";
+            opacity = 1;
+          } else if (position === 1) { // Right
+            x = "40%";
+            zIndex = 2;
+          } else if (position === videos.length - 1) { // Left
+            x = "-40%";
+            zIndex = 2;
+          } else {
+            opacity = 0;
+          }
 
-        {/* Circle / Semicircle */}
-        <div
-          className="circle"
-          style={{
-            width: SEMI_SIZE,
-            height: SEMI_SIZE / 2,
-            transform: "translateX(-50px) translateY(50px)",
-          }}
-          aria-hidden
-        />
-
-        {/* SIH TEXT */}
-        <motion.img
-          src={textImg}
-          alt="SIH Text"
-          initial={{ scale: 0.4 }}
-          animate={controls}
-          style={{
-            position: "absolute",
-            left: "16%",
-            top: "50%",
-            transform: "translate(-50%, -50%)",
-            zIndex: 5,
-          }}
-        />
-
-        {/* Temples */}
-        <div className="arc-center" style={{ bottom: "100%", transform: "translate(-50%, 50%)" }}>
-          <motion.div className="temple-wrapper" style={{ x: leftPos.x, y: leftPos.y }}>
-            <motion.img src={temple1} alt="Temple 1" style={{ rotate: angleLeft + 90, width: 220, height: "auto" }} />
-          </motion.div>
-          <motion.div className="temple-wrapper" style={{ x: centerPos.x, y: centerPos.y }}>
-            <motion.img src={temple2} alt="Temple 2" style={{ rotate: angleCenter + 90, width: 220, height: "auto" }} />
-          </motion.div>
-          <motion.div className="temple-wrapper" style={{ x: rightPos.x, y: rightPos.y }}>
-            <motion.img src={temple3} alt="Temple 3" style={{ rotate: angleRight + 95, width: 520, height: "auto" }} />
-          </motion.div>
-        </div>
-        {/* LEFT DANCER ONLY */}
-        <motion.img
-          src={dancerLeft}
-          alt="Dancer Left"
-          className="dancer-img dancer-left"
-          animate={{ rotate: [0, 3, 0, -3, 0] }}
-          transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
-        />
-
-        {/* RIGHT DANCER ONLY */}
-        <motion.img
-          src={dancerRight}
-          alt="Dancer Right"
-          className="dancer-img dancer-right"
-          animate={{ rotate: [0, -3, 0, 3, 0] }}
-          transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
-        />
-
-
+          return (
+            <motion.div
+              key={i}
+              className="carousel-slide"
+              animate={{scale, x, opacity}}
+              transition={{duration: 0.7, ease: "easeInOut"}}
+              style={{zIndex}}
+            >
+              <video
+                src={video}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="carousel-video"
+              />
+            </motion.div>
+          );
+        })}
       </div>
-    </section>
+
+      <div className="carousel-arrows">
+        <button className="arrow-btn" onClick={prevSlide}>‹</button>
+        <button className="arrow-btn" onClick={nextSlide}>›</button>
+      </div>
+    </div>
   );
 }

@@ -1,87 +1,60 @@
-
-.hero-wrapper {
-    position: relative;
-    top: 0;
-    height: 100vh;
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    z-index: 0;
+.hero-video-carousel {
+  width: 100%;
+  height: 85vh;
+  background: linear-gradient(135deg, #fef9f5 0%, #f1dfcf 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
 }
 
-/* Semicircle background */
-.circle {
-    position: relative;
-    top: 5%;
-    width: 800px;
-    height: 400px;
-    background: #65371F;
-    border-radius: 400px 400px 0 0;
-    z-index: 5;
+.carousel-track {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  perspective: 1200px;
 }
 
-.arc-center {
-    position: absolute;
-    left: 50%;
-    bottom: 0;
-    transform: translate(-50%, 0);
-    width: 0;
-    height: 0;
-    z-index: 2;
-    pointer-events: none;
-}
-.temple-wrapper-left,
-.temple-wrapper-center,
-.temple-wrapper-right {
-    position: absolute;
-    transform: translate(-50%, -50%);
-    pointer-events: auto;
-}
-.temple1 {
-    width: 50px;
-    height: auto;
-    display: block;
-    user-select: none;
-    -webkit-user-drag: none;
-    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.18));
-}
-
-.temple2 {
-    width: 420px;
-    height: 700px;
-    display: block;
-    user-select: none;
-    -webkit-user-drag: none;
-    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.18));
-}
-
-.temple3 {
-    width: 600px;
-    height: auto;
-    display: block;
-    user-select: none;
-    -webkit-user-drag: none;
-    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.18));
-}
-
-.mandala {
-    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6));
-}
-.dancer-img {
+.carousel-slide {
   position: absolute;
-  bottom: 0;
-  width: 280px;
-  height: auto;
-  pointer-events: none;
-  z-index: 80;
+  width: 75%;
+  height: 70%;
+  max-width: 900px;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
 }
 
-.dancer-left {
-  left: 3%;
+.carousel-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-.dancer-right {
-  right: 3%; 
+.carousel-arrows {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.arrow-btn {
+  background: #281119;
+  color: #fef9f5;
+  font-size: 2rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.arrow-btn:hover {
+  background: #854627;
+  transform: scale(1.15);
 }
