@@ -33,45 +33,6 @@ const Mission = () => {
           Ithikosh is a digital platform that maps ancient temples, monuments, and cultural gems across India. It empowers travelers with authentic information, smart recommendations, and immersive experiences while supporting communities and preserving history.
         </p>
       </div>
-
-      {/* USP Section */}
-      <div className="usp-list">
-        <div className="usp-item">
-          <h4>Discover Hidden Gems</h4>
-          <p>Explore lesser-known temples and heritage sites beyond mainstream tourism.</p>
-          <img src={g1} alt="Discover Hidden Gems" />
-        </div>
-
-        <div className="usp-item">
-          <h4>Smart Recommendations</h4>
-          <p>AI-powered suggestions based on your preferences and travel history.</p>
-          <img src={g2} alt="Smart Recommendations" />
-        </div>
-
-        <div className="usp-item">
-          <h4>Authentic Content</h4>
-          <p>Curated blogs, expert research, and verified cultural insights.</p>
-          <img src={g3} alt="Authentic Content" />
-        </div>
-
-        <div className="usp-item">
-          <h4>Interactive Experience</h4>
-          <p>Immersive maps, curated trails, and engaging travel guides.</p>
-          <img src={g4} alt="Interactive Experience" />
-        </div>
-
-        <div className="usp-item">
-          <h4>Community & Preservation</h4>
-          <p>Encourage local participation and raise awareness for cultural conservation.</p>
-          <img src={g5} alt="Community & Preservation" />
-        </div>
-
-        <div className="usp-item">
-          <h4>Cultural Events</h4>
-          <p>Stay updated with local festivals, exhibitions, and heritage events.</p>
-          <img src={g6} alt="Cultural Events" />
-        </div>
-      </div>
     </section>
   );
 };
