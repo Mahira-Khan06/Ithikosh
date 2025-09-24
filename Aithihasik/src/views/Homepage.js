@@ -11,6 +11,13 @@ import BlogsCarousel from "../components/BlogsCarousel";
 import Blog1 from "../images/Blog1.jpg";
 import Blog2 from "../images/Blog3.jpg";
 import Blog3 from "../images/Blog2.jpg";
+import Blog4 from "../images/Blog4.jpeg";
+import Blog5 from "../images/Blog6.jpeg";
+import Blog6 from "../images/Blog5.jpeg";
+import Blog7 from "../images/Blog7.jpeg";
+import Blog8 from "../images/Blog8.jpeg";
+import Blog9 from "../images/Blog9.jpeg";
+
 import "./Homepage.css";
 
 const Homepage = () => {
