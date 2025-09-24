@@ -1,0 +1,239 @@
+.itinerary-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 20px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+.itinerary-container::-webkit-scrollbar {
+  display: none; /* hide scrollbar */
+}
+
+.card {
+  width:380px ;
+  height:425px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;   /* ensures image fills with rounded edges */
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;         /* ❌ remove padding from card */
+}
+
+.card img {
+  width: 100%;
+  height: 200px;      /* adjust height */
+  object-fit: cover;  /* makes it crop instead of squeeze */
+  display: block;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #555;
+}
+
+.price {
+  font-weight: bold;
+  color: #007bff;
+}
+
+h3 {
+  margin: 8px 12px;
+  font-size: 22px;
+  color: #65371f;
+  font-family: Playfair Display;
+
+}
+
+.route {
+  margin: 0 12px;
+  font-size: 14px;
+  color: #555;
+  font-family: Merriweather;
+}
+
+.desc {
+  margin: 6px 12px;
+  font-size: 13px;
+  color: #777;
+  font-family: Merriweather;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px 12px;
+  font-family: Merriweather;
+}
+
+.tag {
+  background: #eef3ff;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  font-family:  Lora;
+}
+
+button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family:  Lora;
+
+}
+
+button.view {
+  background: linear-gradient(90deg, #241705, #bc430d);
+  color: white;
+  font-family: 'Lora', serif;
+  padding: 10px 22px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.customize {
+  background: white;
+  font-family: 'Lora', serif;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  /* Gradient border with background-clip trick */
+  background: linear-gradient(white, white) padding-box,
+              linear-gradient(90deg, #241705, #bc430d) border-box;
+  border: 2px solid transparent;
+  color: #bc430d;
+ 
+}
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #2d1c1c;
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10; /* ✅ ensure above cards */
+  font-size: 20px;
+  opacity: 0.8;
+  transition: 0.3s ease;
+}
+
+.scroll-btn:hover {
+  opacity: 1;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.scroll-btn.left {
+  left: 10px;   /* ✅ keep inside wrapper */
+}
+
+.scroll-btn.right {
+  right: 10px;  /* ✅ keep inside wrapper */
+}
+.carousel-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-region{
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #bc430d;
+  background-color: white;
+  padding: 10px;
+  gap: 10px;
+  font-family:  Lora;
+
+}
+.filter-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 20px 0;
+  flex-wrap: wrap;
+  font-family:  Lora;
+}
+
+.filter-buttons button {
+  padding: 10px 20px;
+  border: 3px solid  linear-gradient(90deg, #241705, #bc430d); 
+  background: white;
+  color: #bc430d;  font-size: 16px;
+  font-weight: 500;
+  border-radius: 25px; /* pill shape */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+  font-family:  Lora;
+}
+
+.filter-buttons button:hover {
+  background: white;
+  color: #bc430d;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  font-family:  Lora;
+}
+
+.filter-buttons button.btn-region {
+  background: white;
+  font-family: 'Lora', serif;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  /* Gradient border with background-clip trick */
+  background: linear-gradient(white, white) padding-box,
+              linear-gradient(90deg, #241705, #bc430d) border-box;
+  border: 2px solid transparent;
+  color: #bc430d;
+}
+h1 {
+  font-family: 'Spectral SC', serif;
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: #854627;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+  font-size: 80px;
+}
+
+p {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  text-align: center;
+  color: #4a2c1a;
+  font-style: italic;
+  margin-bottom: 30px;
+  font-size: 30px;
+}
