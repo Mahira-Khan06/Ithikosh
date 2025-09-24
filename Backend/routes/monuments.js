@@ -37,3 +37,4 @@ router.get("/:siteId", async (req, res) => {
 });
 
 export default router;
+
