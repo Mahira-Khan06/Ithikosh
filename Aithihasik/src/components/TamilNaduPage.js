@@ -9,7 +9,7 @@ const TamilNaduPage = () => {
     <div className="itinerary-page">
     <Navbar fixed={true} />
       {/* Hero Section */}
-      <section className="hero" style={{ backgroundImage: "url('/temple images/tm.jpg')" }}>
+      <section className="hero" style={{ backgroundImage: "url('/temple images/Brihadeeswarar_temple.jpg')" }}>
         <div className="hero-overlay">
           <h1>Tamil Nadu Temple Trail</h1>
           <p className="route">Chennai → Mahabalipuram → Thanjavur → Madurai</p>
