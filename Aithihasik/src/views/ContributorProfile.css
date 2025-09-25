@@ -1,0 +1,127 @@
+/* Wrapper */
+.contrib-profile-wrapper {
+  max-width: 800px;
+  margin: 100px auto 40px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  font-family: "Inter", sans-serif;
+  color: #333;
+}
+
+/* Heading & Email */
+.contrib-profile-heading {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1a237e;
+}
+
+.contrib-profile-email {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #555;
+}
+
+/* Sections & Labels */
+.contrib-profile-section {
+  margin-bottom: 20px;
+}
+
+.contrib-profile-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+/* Inputs & Textarea */
+.contrib-profile-textarea,
+.contrib-profile-input {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 20px;
+  resize: none;
+}
+
+.contrib-profile-textarea:focus,
+.contrib-profile-input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 6px rgba(26,115,232,0.3);
+}
+
+/* Subheadings & Blog list */
+.contrib-profile-subheading {
+  margin-top: 25px;
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+  color: #3d448b;
+}
+
+.contrib-profile-blog-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.contrib-profile-blog-list li {
+  background: #f5f7fa;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+.contrib-profile-blog-list li:hover {
+  background: #e3f2fd;
+}
+
+/* Buttons */
+.contrib-profile-save-btn,
+.contrib-profile-logout-btn {
+  padding: 12px 20px;
+  margin-right: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contrib-profile-save-btn {
+  background: #1a73e8;
+  color: white;
+}
+
+.contrib-profile-save-btn:hover {
+  background: #155ab6;
+}
+
+.contrib-profile-logout-btn {
+  background: #e53935;
+  color: white;
+}
+
+.contrib-profile-logout-btn:hover {
+  background: #b71c1c;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .contrib-profile-wrapper {
+    margin: 80px 15px 30px;
+    padding: 20px;
+  }
+
+  .contrib-profile-heading {
+    font-size: 1.6rem;
+  }
+}

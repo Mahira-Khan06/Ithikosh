@@ -57,9 +57,10 @@ export default function MyProfilePage() {
             if (!u) return navigate("/");
             setUser(u);
 
-            const userDoc = await getDoc(doc(db, "users", u.uid));
-            if (userDoc.exists()) {
-                const data = userDoc.data();
+            const profileRef = doc(db, "users", u.uid, "roles", "explorer");
+            const profileSnap = await getDoc(profileRef);
+            if (profileSnap.exists()) {
+                const data = profileSnap.data();
                 setPhotoURL(data.photoURL || "");
                 setInterests(data.interests || "");
                 setVisitedSites(data.visitedSites || []);
@@ -89,33 +90,28 @@ export default function MyProfilePage() {
 
                 try {
                     const res = await fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${latitude}&lon=${longitude}`);
-                    const data = await res.json();
-                    if (data.display_name) locationName = data.display_name;
+                    if (res.ok) {
+                        const data = await res.json();
+                        if (data.display_name) locationName = data.display_name;
+                    } else {
+                        console.warn("Reverse geocoding blocked or failed:", res.status);
+                    }
                 } catch (err) {
-                    console.error("Reverse geocoding failed:", err);
+                    console.warn("Reverse geocoding failed:", err);
                 }
 
                 const newLocation = { lat: latitude, lng: longitude, place: locationName };
                 setCurrentLocation(newLocation);
                 setPreferences(prev => ({ ...prev, currentLocation: newLocation }));
-
-                // Save to Firebase in real-time
-                if (user) {
-                    await setDoc(
-                        doc(db, "users", user.uid),
-                        { preferences: { ...preferences, currentLocation: newLocation } },
-                        { merge: true }
-                    );
-                }
             },
             (err) => console.error("Live tracking error:", err),
             { enableHighAccuracy: true, maximumAge: 5000, timeout: 10000 }
         );
 
         setWatchId(id);
-
         return () => navigator.geolocation.clearWatch(id);
     }, [user]);
+
 
     const handlePhotoUpload = async (e) => {
         const file = e.target.files[0];
@@ -142,17 +138,23 @@ export default function MyProfilePage() {
     };
 
     const handleSave = async () => {
+        if (!user) return;
+        const profileRef = doc(db, "users", user.uid, "roles", "explorer");
         try {
-            await setDoc(
-                doc(db, "users", user.uid),
-                { interests, achievements, visitedSites, badges, preferences, photoURL },
-                { merge: true }
-            );
-            alert("Profile updated successfully!");
+            await setDoc(profileRef, {
+                photoURL,
+                interests,
+                achievements,
+                visitedSites,
+                badges,
+                preferences,
+            }, { merge: true });
+            alert("Explorer profile updated successfully!");
         } catch (err) {
             console.error("Error saving profile:", err);
         }
     };
+
 
     const handleLogout = async () => {
         await signOut(auth);
@@ -175,13 +177,13 @@ export default function MyProfilePage() {
 
     return (
         <div className="profile-wrapper">
+            <Navbar fixed={true} />
             <img src={borderTop} alt="" className="border top" />
             <img src={borderBottom} alt="" className="border bottom" />
             <img src={borderLeft} alt="" className="border left" />
             <img src={borderRight} alt="" className="border right" />
 
             <div className="profile-card">
-                <Navbar fixed={true} />
 
                 <div className="profile-left">
                     <div className="profile-photo-container">

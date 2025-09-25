@@ -3,7 +3,10 @@ import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import "./App.css";
 import Homepage from "./views/Homepage";
-import MyProfilePage from "./views/MyProfile";
+import MyProfilePage from "./views/MyProfile";    
+import ContributorProfile from "./views/ContributorProfile";
+import AdminProfile from "./views/AdminProfile";         
+
 import Arts from "./components/Arts";
 import Madhubani from "./components/Madhubani";
 import Mojarto from "./components/Mojarto";
@@ -24,7 +27,13 @@ function App() {
       <div className="App">
         <Routes>
           <Route path="/" element={<Homepage />} />
-          <Route path="/profile" element={<MyProfilePage />} />
+
+          {/* Profile routes */}
+          <Route path="/profile" element={<MyProfilePage />} />       
+          <Route path="/contributor-profile" element={<ContributorProfile />} />
+          <Route path="/admin-profile" element={<AdminProfile />} />
+
+          {/* Arts routes */}
           <Route path="/arts" element={<Arts />} />
           <Route path="/arts/madhubani" element={<Madhubani />} />
           <Route path="/arts/mojarto" element={<Mojarto />} />
@@ -35,8 +44,7 @@ function App() {
           <Route path="/assam" element={<AssamPage />} />
           <Route path="/uttarakhand" element={<UttarakhandPage />} />
 
-          {/* --- Add Monument Detail Page Route --- */}
-
+          {/* Monument detail */}
           <Route path="/monuments/:siteId" element={<MonumentDetailPage />} />
           <Route path="/temples/:siteId" element={<TempleDetailPage />} />
           <Route path="/museums/:siteId" element={<MuseumDetailPage />} />

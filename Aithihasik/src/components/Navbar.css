@@ -1,3 +1,4 @@
+/* Wrapper fixed at top */
 .custom-navbar-wrapper {
   position: fixed;
   top: 0;
@@ -10,11 +11,13 @@
   transition: top 0.3s ease, opacity 0.3s ease;
 }
 
+/* Hide animation */
 .custom-navbar-hidden {
   top: -100px;
   opacity: 0;
 }
 
+/* Navbar container */
 .custom-navbar {
   flex: 1;
   max-width: 1200px;
@@ -26,8 +29,11 @@
   border-radius: 0 0 40px 40px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.2);
   font-family: "Cinzel", serif;
+  position: relative;
+  z-index: 9999;
 }
 
+/* Navbar links */
 .custom-navbar-list {
   display: flex;
   list-style: none;
@@ -54,17 +60,21 @@
   color: #ffd700;
 }
 
+/* Active link */
 .custom-active {
   color: #ffd700;
   border-bottom: 2px solid #ffd700;
   padding-bottom: 2px;
 }
 
+/* User icon */
 .custom-user-icon {
   position: relative;
   cursor: pointer;
+  margin-left: 20px;
 }
 
+/* Tricolor icon */
 .custom-tricolor-icon {
   background: linear-gradient(to bottom, #FF9933 0%, #FFFFFF 50%, #138808 100%);
   -webkit-background-clip: text;
@@ -78,6 +88,7 @@
   transform: scale(1.1);
 }
 
+/* Dropdown menu */
 .custom-user-dropdown {
   position: absolute;
   top: 40px;
@@ -108,6 +119,7 @@
   background-color: #f5ede4;
 }
 
+/* Dropdown animation */
 @keyframes customFadeIn {
   from { opacity: 0; transform: translateY(-10px); }
   to { opacity: 1; transform: translateY(0); }

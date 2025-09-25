@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { NavLink, useNavigate, useLocation } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import AuthModal from "./AuthModal";
 import { FaUserCircle } from "react-icons/fa";
 import { auth } from "../firebase";
@@ -10,9 +10,7 @@ const Navbar = ({ fixed = false }) => {
   const [showAuth, setShowAuth] = useState(false);
   const [userDropdown, setUserDropdown] = useState(false);
   const [user, setUser] = useState(null);
-  const [hideOnScroll, setHideOnScroll] = useState(false);
   const navigate = useNavigate();
-  const location = useLocation();
 
   // Track user authentication
   useEffect(() => {
@@ -35,24 +33,9 @@ const Navbar = ({ fixed = false }) => {
     navigate("/");
   };
 
-  // Hide navbar on scroll (only for homepage)
-  useEffect(() => {
-    if (location.pathname !== "/") return;
-
-    let lastScroll = 0;
-    const handleScroll = () => {
-      const currentScroll = window.scrollY;
-      setHideOnScroll(currentScroll > lastScroll && currentScroll > 100);
-      lastScroll = currentScroll;
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [location.pathname]);
-
   return (
     <>
-      <div className={`custom-navbar-wrapper ${hideOnScroll ? "custom-navbar-hidden" : ""}`}>
+      <div className="custom-navbar-wrapper">
         <nav className={`custom-navbar ${fixed ? "custom-navbar-fixed" : ""}`}>
           <ul className="custom-navbar-list">
             <li><NavLink to="/" className={({ isActive })=>"custom-navbar-item "+(isActive?"custom-active":"")}>Home</NavLink></li>

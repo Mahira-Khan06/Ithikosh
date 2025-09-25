@@ -9,6 +9,7 @@ import Footer from "../components/Footer";
 import Arts from "../components/Arts";
 import IndiaMap from "../components/Map";
 import BlogsCarousel from "../components/BlogsCarousel";
+import AtmanirbharMarketplaceSection from "../components/AtmanirbharMPS"; 
 
 import Blog1 from "../images/Blog1.jpg";
 import Blog2 from "../images/Blog3.jpg";
@@ -55,6 +56,9 @@ const Homepage = () => {
 
       {/* --- Blogs Carousel --- */}
       <BlogsCarousel items={blogItems} />
+
+      {/* --- Atmanirbhar Marketplace Section --- */}
+      <AtmanirbharMarketplaceSection /> {/* 👈 Added here */}
 
       {/* --- Itenaries ---*/}
       <ItinerarySection />

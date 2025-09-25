@@ -4,6 +4,9 @@ import AuthModal from "./AuthModal";
 import { FaUserCircle } from "react-icons/fa";
 import { auth } from "../firebase";
 import { signOut } from "firebase/auth";
+import { doc, getDoc } from "firebase/firestore";
+import { db } from "../firebase";
+
 import "./HomeNavbar.css";
 
 // Import logos from assets
@@ -16,25 +19,42 @@ const HomeNavbar = () => {
     const [showAuth, setShowAuth] = useState(false);
     const [userDropdown, setUserDropdown] = useState(false);
     const [user, setUser] = useState(null);
+    const [role, setRole] = useState("explorer");
     const navigate = useNavigate();
 
     useEffect(() => {
         const unsubscribe = auth.onAuthStateChanged(async (u) => {
             if (u) {
-                await u.reload();
-                if (!u.emailVerified) {
-                    await signOut(auth);
-                    setUser(null);
-                    alert("Your email is not verified. Please verify before logging in.");
-                } else setUser(u);
-            } else setUser(null);
+                try {
+                    const userRef = doc(db, "users", u.uid);
+                    const userSnap = await getDoc(userRef);
+
+                    if (!userSnap.exists()) {
+                        setUser(u);
+                        setRole("explorer"); // default
+                    } else {
+                        const fetchedRole = userSnap.data().role || "explorer";
+                        setUser(u);
+                        setRole(fetchedRole);
+                    }
+                } catch (err) {
+                    console.error("Error fetching role:", err);
+                    setRole("explorer");
+                }
+            } else {
+                setUser(null);
+                setRole("explorer");
+            }
         });
+
         return () => unsubscribe();
     }, []);
+
 
     const handleLogout = async () => {
         await signOut(auth);
         setUserDropdown(false);
+        setRole("explorer");
         navigate("/");
     };
 
@@ -70,15 +90,33 @@ const HomeNavbar = () => {
                                 <FaUserCircle size={28} className="tricolor-icon" />
                             </div>
                         )}
+
                         {userDropdown && (
                             <div className="user-dropdown">
-                                <button onClick={() => navigate("/profile")}>My Profile</button>
+                                <button
+                                    onClick={() => {
+                                        // Route based on exact role
+                                        if (role === "Admin") {
+                                            navigate("/admin-profile");
+                                        } else if (role === "contributor") {
+                                            navigate("/contributor-profile");
+                                        } else {
+                                            navigate("/profile"); 
+                                        }
+                                        setUserDropdown(false);
+                                    }}
+                                >
+                                    {role === "Admin"
+                                        ? "Admin Dashboard"
+                                        : role === "contributor"
+                                            ? "Contributor Profile"
+                                            : "My Profile"}
+                                </button>
                                 <button onClick={handleLogout}>Logout</button>
                             </div>
                         )}
+
                     </div>
-
-
                 </nav>
 
                 {/* Right logos */}
