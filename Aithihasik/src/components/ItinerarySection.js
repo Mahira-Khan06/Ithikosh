@@ -67,7 +67,16 @@ const itineraries = [
 ];
 
 return (
-  <div>
+  <div
+  style={{
+    backgroundImage: "url('/temple images/bg-map.png')",
+    backgroundSize: "cover",
+    backgroundPosition: "center",
+    backgroundRepeat: "no-repeat",
+    width: "100%",
+    height: "900px",
+  }}>
+    <br />
     <h1>ITINERARIES</h1>
     <p>-- That beckon every traveller --</p>
     <div class="filter-buttons">
