@@ -1,290 +1,311 @@
-/* ===== Monument Page ===== */
+/* ===== Import Google Fonts ===== */
+@import url('https://fonts.googleapis.com/css2?family=Lora&family=Merriweather&family=Playfair+Display&family=Spectral+SC&family=Tangerine&display=swap');
+
+/* ===== Monument Page Base ===== */
 .monument-page {
-  font-family: "Segoe UI", sans-serif;
-  color: #2d2d2d;
-  min-height: 100vh;
-  line-height: 1.7;
-  margin-top: 50px;
-  background: #faf7f3;
-  padding-bottom: 50px;
+    font-family: 'Merriweather', serif;
+    background-color: #fff8f0;
+    color: #333;
+    padding-bottom: 40px;
 }
 
-/* ===== Hero Image ===== */
-.hero-img {
-  width: 100%;
-  max-height: 480px;
-  object-fit: cover;
-  border-radius: 14px;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
-  margin-bottom: 30px;
+/* ===== Hero Section ===== */
+.monument-hero-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 1.5rem;
 }
 
-.monument-page h1 {
-  font-size: 3rem;
-  text-align: center;
-  margin-bottom: 20px;
-  color: #bc430d;
-  font-weight: 700;
-  letter-spacing: 1px;
+.monument-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
 }
 
-/* ===== Description ===== */
-.monument-description {
-  font-size: 1.15rem;
-  margin: 0 auto 30px auto;
-  max-width: 850px;
-  text-align: justify;
-  padding: 0 25px;
-  color: #3a2f2f;
+.monument-hero-content {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    color: white;
+    font-family: 'Spectral SC', serif;
 }
 
-/* ===== Meta Info ===== */
-.monument-meta {
-  background: #fff;
-  padding: 25px 30px;
-  margin: 40px auto;
-  border-radius: 12px;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
-  max-width: 850px;
+.monument-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #ff9933;
+    border-radius: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-family: 'Merriweather', cursive;
+}
+
+.monument-hero-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.monument-hero-meta span {
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+/* ===== Main Container ===== */
+.monument-main-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 40px auto;
+    gap: 30px;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.monument-main-left {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.monument-sidebar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ===== General Card Styles ===== */
+.monument-card, .monument-description-card, .monument-spot-card, .monument-gradient-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    padding: 12px 18px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    word-break: break-word;
+}
+
+.monument-card:hover, .monument-description-card:hover, .monument-spot-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    background: #fff3e6;
+}
+
+.monument-card-title, .monument-card h2, .monument-description-card .monument-card-title, .monument-spot-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: #cc6600;
+    margin-bottom: 6px;
+}
+
+/* ===== Description & Meta Text ===== */
+.monument-card-content, .monument-description-card p, .monument-spot-card p, .monument-gradient-card p {
+    font-family: 'Merriweather', serif;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #4b5563;
+    margin-bottom: 4px;
 }
 
 .monument-meta p {
-  margin: 10px 0;
-  font-size: 1.05rem;
+    font-size: 14px;
+    background: #f3f4f6;
+    padding: 6px 10px;
+    border-radius: 8px;
+    margin-bottom: 6px;
 }
 
-.monument-meta strong {
-  color: #bc430d;
+/* ===== Spots / Sacred Spaces ===== */
+.monument-spot-card {
+    border-left: 4px solid #f59e0b;
+    padding: 10px 14px;
+    margin-bottom: 8px;
 }
 
-/* ===== 3D Model ===== */
-.monument-3d {
-  margin: 60px auto;
-  max-width: 900px;
-  text-align: center;
+.monument-spot-hi {
+    font-family: 'Tangerine', cursive;
+    font-style: italic;
+    color: #aa5500;
+    font-size: 12px;
 }
 
-.monument-3d h3 {
-  font-size: 1.9rem;
-  color: #bc430d;
-  margin-bottom: 20px;
+/* ===== Side Cards / Gradient ===== */
+.monument-gradient-card {
+    padding: 12px 16px;
+    border-radius: 16px;
+    width: fit-content;
+    max-width: 100%;
+    height: auto;
+    background: linear-gradient(to bottom right, #ffe5b4, #fff3e6);
 }
 
-/* ===== Featured Blogs ===== */
-.monument-featured-blogs {
-  padding: 40px 10%;
-  background: #f7f3ef;
-  border-top: 4px solid #bc430d;
+/* ===== Audio Tour Section ===== */
+.monument-audio-tour-section {
+    margin: 1rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
 }
 
-.monument-featured-blogs h3 {
-  font-size: 1.8rem;
-  margin-bottom: 20px;
-  color: #bc430d;
-  text-align: center;
+.monument-start-tour-btn {
+    background: #f59e0b;
+    color: #fff;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
 }
 
-.featured-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  justify-content: center;
+.monument-start-tour-btn:hover { background: #d97706; }
+
+.monument-lang-toggle button {
+    background: #e5e7eb;
+    color: #374151;
+    padding: 0.3rem 0.8rem;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
 }
 
-.tag-pill {
-  background: #fff;
-  border: 1px solid #bc430d;
-  padding: 6px 14px;
-  border-radius: 20px;
-  font-size: 0.95rem;
-  color: #bc430d;
-  font-weight: 500;
-  transition: all 0.2s ease;
-  cursor: pointer;
+.monument-lang-toggle button.monument-active-lang {
+    background: #f59e0b;
+    color: #fff;
 }
 
-.tag-pill:hover {
-  background: #bc430d;
-  color: #fff;
-  transform: scale(1.05);
+/* ===== Audio Popup ===== */
+.monument-audio-popup {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    z-index: 999;
+    max-width: 300px;
+    font-size: 13px;
 }
 
-/* ===== Blogs Container ===== */
-.monument-blogs-full {
-  padding: 50px 10%;
-  background: #fff;
-  border-top: 4px solid #bc430d;
-  border-radius: 12px;
-  margin: 50px auto;
-  max-width: 900px;
+.monument-audio-popup.monument-speaking {
+    border-left: 4px solid #f59e0b;
 }
 
-/* ===== Blog Card ===== */
-.blog-card {
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  margin-bottom: 15px;
-  padding: 15px 20px;
-  background: #fafafa;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  overflow: hidden;
+.monument-audio-popup button {
+    background: #f59e0b;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.3rem 0.6rem;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
 }
 
-.blog-card h4 {
-  margin: 0;
-  font-size: 1.4rem;
-  color: #bc430d;
+.monument-audio-popup button:hover {
+    background: #d97706;
 }
 
-.blog-card .blog-meta {
-  font-size: 0.95rem;
-  color: #555;
-  margin-top: 5px;
+/* ===== Blogs ===== */
+.monument-blogs-full h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #111827;
 }
 
-.blog-card .divider {
-  margin: 12px 0;
-  border-bottom: 1px solid #ccc;
+.monument-blog-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px 14px;
+    margin-bottom: 0.8rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: all 0.2s;
 }
 
-.blog-card .blog-content {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: #333;
-  text-align: justify;
+.monument-blog-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
 }
 
-.blog-tags {
-  margin-top: 10px;
+.monument-blog-card h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
 }
 
-.blog-tags .tag-pill {
-  display: inline-block;
-  background: #bc430d;
-  color: #fff;
-  padding: 5px 12px;
-  border-radius: 20px;
-  font-size: 0.85rem;
-  margin-right: 8px;
+.monument-blog-meta {
+    font-size: 12px;
+    color: #6b7280;
+    margin-bottom: 0.25rem;
 }
 
-/* Expanded Blog Styling */
-.blog-card.expanded {
-  background: #fff;
-  box-shadow: 0 4px 12px rgba(188, 67, 13, 0.2);
-  transform: scale(1.01);
+.monument-blog-content {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #374151;
+    margin-bottom: 0.25rem;
 }
 
-/* Audio Tour Section */
-.audio-tour-section {
-  margin: 30px 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
+.monument-divider {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 0.5rem 0;
 }
 
-/* Start Tour Button */
-.start-tour-btn {
-  background: linear-gradient(to right, #241705, #bc430d);
-  color: #fff;
-  padding: 12px 28px;
-  border: none;
-  border-radius: 8px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+.monument-blog-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
 }
 
-.start-tour-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(188, 67, 13, 0.4);
+.monument-tag-pill {
+    background: #f3f4f6;
+    color: #111827;
+    font-size: 11px;
+    padding: 0.2rem 0.5rem;
+    border-radius: 10px;
+    font-weight: 600;
 }
 
-/* Language Toggle Buttons */
-.lang-toggle {
-  display: flex;
-  gap: 12px;
-  margin-top: 10px;
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+    .monument-main-container { flex-direction: column; margin: 20px auto; }
+    .monument-description-card, .monument-gradient-card { width: 90%; }
 }
 
-.lang-toggle button {
-  padding: 8px 20px;
-  border-radius: 8px;
-  border: none;
-  cursor: pointer;
-  font-weight: 600;
-  background: #f0f0f0;
-  color: #241705;
-  transition: all 0.2s ease;
+@media (max-width: 768px) {
+    .monument-hero-img { height: 300px; }
+    .monument-hero-title { font-size: 26px; }
+    .monument-badge { font-size: 12px; padding: 4px 10px; }
+    .monument-spot-card p, .monument-card-content, .monument-blog-content { font-size: 0.8rem; }
+    .monument-card-title, .monument-spot-card h4, .monument-blog-card h4 { font-size: 1.1rem; }
 }
 
-.lang-toggle button:hover {
-  background: #bc430d;
-  color: #fff;
-}
-
-.lang-toggle .active-lang {
-  background: linear-gradient(to right, #241705, #bc430d);
-  color: #fff;
-  font-weight: 700;
-  box-shadow: 0 4px 12px rgba(188, 67, 13, 0.4);
-}
-
-/* Audio Popup */
-.audio-popup {
-  position: fixed;
-  bottom: 25px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: rgba(36, 23, 5, 0.95);
-  color: white;
-  padding: 16px 22px;
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  box-shadow: 0 0 20px rgba(0,0,0,0.6);
-  z-index: 1000;
-  flex-wrap: wrap;
-}
-
-/* Popup Wave Animation when speaking */
-.audio-popup.speaking {
-  animation: wave 1s infinite;
-}
-
-@keyframes wave {
-  0% { transform: translateX(-50%) translateY(0); }
-  25% { transform: translateX(-50%) translateY(-3px); }
-  50% { transform: translateX(-50%) translateY(0); }
-  75% { transform: translateX(-50%) translateY(3px); }
-  100% { transform: translateX(-50%) translateY(0); }
-}
-
-/* Popup Buttons */
-.audio-popup button {
-  padding: 6px 16px;
-  border-radius: 8px;
-  border: none;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  background: linear-gradient(to right, #241705, #bc430d);
-  color: #fff;
-}
-
-.audio-popup button:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 3px 10px rgba(188, 67, 13, 0.5);
-}
-
-@keyframes popupSlide {
-  from { transform: translateX(-50%) translateY(30px); opacity: 0; }
-  to { transform: translateX(-50%) translateY(0); opacity: 1; }
-}
-
-@keyframes fadeOut {
-  to { opacity: 0; }
+@media (max-width: 480px) {
+    .monument-hero-img { height: 220px; }
+    .monument-hero-title { font-size: 20px; }
+    .monument-badge { font-size: 11px; padding: 3px 8px; }
+    .monument-spot-card p, .monument-card-content, .monument-blog-content { font-size: 0.75rem; }
+    .monument-card-title, .monument-spot-card h4, .monument-blog-card h4 { font-size: 1rem; }
 }

@@ -21,32 +21,45 @@ const MonumentDetailPage = () => {
   const [voice, setVoice] = useState(null);
   const [lang, setLang] = useState("en");
 
-  // Fetch monument data
+  // Fetch Monument Data
   useEffect(() => {
-    fetch(`${API_BASE_URL}/monuments/${siteId}`, {
-      method: "GET",
-      headers: { "Content-Type": "application/json" },
-      credentials: "include",
-    })
-      .then(res => res.json())
-      .then(data => setMonumentData(data))
-      .catch(err => console.error("Fetch error:", err));
+    const fetchMonument = async () => {
+      try {
+        const res = await fetch(`${API_BASE_URL}/monuments/${siteId}`, {
+          method: "GET",
+          headers: { "Content-Type": "application/json" },
+          credentials: "include",
+        });
+
+        if (!res.ok) throw new Error(`HTTP error! Status: ${res.status}`);
+        const data = await res.json();
+        if (!data) throw new Error("No data returned from server");
+
+        setMonumentData(data);
+        console.log("✅ Monument data fetched:", data);
+      } catch (err) {
+        console.error("❌ Fetch error:", err);
+        setMonumentData(null);
+      }
+    };
+
+    if (siteId) fetchMonument();
   }, [siteId]);
 
-  // Load voices for TTS
+  // Load TTS Voices
   useEffect(() => {
     const loadVoices = () => {
       const voices = window.speechSynthesis.getVoices();
       let selected;
       if (lang === "hi") selected = voices.find(v => v.lang === "hi-IN");
       else
-        selected = voices.find(
-          v =>
+        selected =
+          voices.find(v =>
             v.name.toLowerCase().includes("female") ||
             v.name.toLowerCase().includes("zira") ||
             (v.lang === "en-IN" && v.name.toLowerCase().includes("google"))
-        );
-      setVoice(selected || voices[0]);
+          ) || voices[0];
+      setVoice(selected);
     };
     loadVoices();
     window.speechSynthesis.onvoiceschanged = loadVoices;
@@ -75,7 +88,7 @@ const MonumentDetailPage = () => {
     }
   }, [userLocation, monumentData, currentSpot, tourActive]);
 
-  // Text-to-Speech
+  // TTS
   const handleSpeak = text => {
     if (!window.speechSynthesis) return;
     window.speechSynthesis.cancel();
@@ -91,59 +104,101 @@ const MonumentDetailPage = () => {
     window.speechSynthesis.speak(utterance);
   };
 
-  if (!monumentData) return <p>Loading...</p>;
+  if (!monumentData) return <p className="monument-loading">Loading...</p>;
+
+  const { filters, museumExtras } = monumentData;
 
   return (
     <div className="monument-page">
-      <h1>{monumentData.name}</h1>
-      <p className="site-id">🆔 Site ID: {siteId}</p>
+      <h1 className="monument-title">{monumentData.name}</h1>
 
       {monumentData.imageUrl && (
-        <img src={monumentData.imageUrl} alt={monumentData.name} className="hero-img" />
+        <img src={monumentData.imageUrl} alt={monumentData.name} className="monument-hero-img" />
       )}
 
       <p className="monument-description">{monumentData.description}</p>
 
       <div className="monument-meta">
         <p><strong>Era:</strong> {monumentData.era}</p>
-        <p><strong>Dynasty:</strong> {monumentData.dynasty}</p>
+        <p><strong>Built By:</strong> {monumentData.builtBy}</p>
         <p><strong>Architecture Style:</strong> {monumentData.architectureStyle}</p>
         <p><strong>Location:</strong> {monumentData.location?.city}, {monumentData.location?.state}</p>
+        <p><strong>Visiting Hours:</strong> {filters?.visitingHours}</p>
+        <p><strong>Ticket Price:</strong>
+          Domestic: {filters?.ticketPrice?.domestic},
+          Foreigner: {filters?.ticketPrice?.foreigner},
+          Children: {filters?.ticketPrice?.children}
+        </p>
+      </div>
+
+      <div className="monument-details">
+        <h3>Historical Significance</h3>
+        <p>{filters?.historicalSignificance}</p>
+
+        <h3>Cultural Significance</h3>
+        <p>{filters?.culturalSignificance}</p>
+
+        <h3>Special Facts</h3>
+        <ul>
+          {filters?.specialFacts?.map((fact, idx) => (
+            <li key={idx}>{fact}</li>
+          ))}
+        </ul>
+
+        <h3>Spots & Features</h3>
+        {monumentData.spots?.map((spot, idx) => (
+          <div key={idx} className="monument-spot-card">
+            <h4>{spot.name}</h4>
+            <p><strong>EN:</strong> {spot.description?.en}</p>
+            <p><strong>HI:</strong> {spot.description?.hi}</p>
+          </div>
+        ))}
+
+        {museumExtras && (
+          <>
+            <h3>Museum Extras</h3>
+            {museumExtras.history && <p>{museumExtras.history}</p>}
+            {museumExtras.openingHours && (
+              <p>
+                <strong>Summer:</strong> {museumExtras.openingHours.summer} |
+                <strong> Winter:</strong> {museumExtras.openingHours.winter}
+              </p>
+            )}
+            {museumExtras.entryFees && <p><strong>Entry Fees:</strong> {museumExtras.entryFees}</p>}
+            {museumExtras.howToReach && (
+              <p>
+                <strong>How to Reach:</strong> Railway: {museumExtras.howToReach.railway}, Airport: {museumExtras.howToReach.airport}, Road: {museumExtras.howToReach.road}
+              </p>
+            )}
+          </>
+        )}
       </div>
 
       {/* Audio Tour Section */}
-      <div className="audio-tour-section">
+      <div className="monument-audio-tour-section">
         {!tourActive ? (
-          <button className="start-tour-btn" onClick={() => setTourActive(true)}>
+          <button className="monument-start-tour-btn" onClick={() => setTourActive(true)}>
             🚩 Start Audio Tour
           </button>
         ) : (
           <div>
             <p>🎧 Audio Tour Active — walk around to hear stories!</p>
-            <div className="lang-toggle">
-              <button
-                className={lang === "en" ? "active-lang" : ""}
-                onClick={() => setLang("en")}
-              >English</button>
-              <button
-                className={lang === "hi" ? "active-lang" : ""}
-                onClick={() => setLang("hi")}
-              >हिंदी</button>
+            <div className="monument-lang-toggle">
+              <button className={lang === "en" ? "monument-active-lang" : ""} onClick={() => setLang("en")}>English</button>
+              <button className={lang === "hi" ? "monument-active-lang" : ""} onClick={() => setLang("hi")}>हिंदी</button>
             </div>
           </div>
         )}
       </div>
 
-      {/* Popup when user is at a spot */}
+      {/* Popup for spots */}
       {activePopup && (
-        <div className={`audio-popup ${isSpeaking ? "speaking" : ""}`}>
+        <div className={`monument-audio-popup ${isSpeaking ? "monument-speaking" : ""}`}>
           <p>📍 {activePopup.name} - You're here!</p>
           <button onClick={() => handleSpeak(activePopup.description[lang])} disabled={isSpeaking}>
             {isSpeaking ? "🔊 Playing..." : "▶️ Listen"}
           </button>
-          {isSpeaking && (
-            <button onClick={() => window.speechSynthesis.cancel()}>⏹ Stop</button>
-          )}
+          {isSpeaking && <button onClick={() => window.speechSynthesis.cancel()}>⏹ Stop</button>}
         </div>
       )}
 
@@ -152,23 +207,15 @@ const MonumentDetailPage = () => {
         <div className="monument-blogs-full">
           <h3>All Blogs</h3>
           {monumentData.blogs.map((blog, idx) => (
-            <div
-              key={idx}
-              className={`blog-card ${expandedBlog === idx ? "expanded" : ""}`}
-              onMouseEnter={() => setExpandedBlog(idx)}
-            >
+            <div key={idx} className={`monument-blog-card ${expandedBlog === idx ? "monument-expanded" : ""}`} onMouseEnter={() => setExpandedBlog(idx)}>
               <h4>{blog.title}</h4>
-              <p className="blog-meta"><strong>{blog.category}</strong> · {blog.author}</p>
+              <p className="monument-blog-meta"><strong>{blog.category}</strong> · {blog.author}</p>
               {expandedBlog === idx && (
                 <>
-                  <div className="divider"></div>
-                  <p className="blog-content">{blog.content}</p>
+                  <div className="monument-divider"></div>
+                  <p className="monument-blog-content">{blog.content}</p>
                   {blog.tags?.length > 0 && (
-                    <div className="blog-tags">
-                      {blog.tags.map((tag, tIdx) => (
-                        <span key={tIdx} className="tag-pill">{tag}</span>
-                      ))}
-                    </div>
+                    <div className="monument-blog-tags">{blog.tags.map((tag, tIdx) => <span key={tIdx} className="monument-tag-pill">{tag}</span>)}</div>
                   )}
                 </>
               )}

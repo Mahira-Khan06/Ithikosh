@@ -16,9 +16,13 @@ const FortDetailPage = () => {
   const [voice, setVoice] = useState(null);
   const [lang, setLang] = useState("en");
 
-  // Fetch fort data
   useEffect(() => {
-    fetch(`https://ithikosh-production.up.railway.app/api/forts/${siteId}`, {
+    const baseURL =
+      window.location.hostname === "localhost"
+        ? "http://localhost:5001/api"
+        : "https://ithikosh-production.up.railway.app";
+
+    fetch(`${baseURL}/api/forts/${siteId}`, {
       method: "GET",
       headers: { "Content-Type": "application/json" },
       credentials: "include",

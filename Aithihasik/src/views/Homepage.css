@@ -25,18 +25,106 @@
 .header-image-glow::after {
   content: "";
   position: absolute;
-  bottom: -20px; 
+  bottom: -20px;
   left: 50%;
   transform: translateX(-50%);
   width: 100%;
-  height: 100px; 
-  background: radial-gradient(
-    ellipse at top,
-    rgba(188, 67, 13, 0.8),   
-    rgba(59, 34, 11, 0.6),
-    transparent 90%
-  );
+  height: 100px;
+  background: radial-gradient(ellipse at top,
+      rgba(188, 67, 13, 0.8),
+      rgba(59, 34, 11, 0.6),
+      transparent 90%);
   filter: blur(40px);
   z-index: 0;
   pointer-events: none;
+}
+
+.blogs-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 4rem;
+  background-color: #f1dfcf;
+  gap: 4rem;
+}
+.heritage-header-container {
+  text-align: center;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.heritage-header {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #2c2c2c;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  display: inline-block;
+}
+
+.heritage-header::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #c44536; 
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+.heritage-subtext {
+  margin-top: 0.8rem;
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.discover-btn {
+  margin-top: 1.5rem;
+  padding: 0.8rem 2rem;
+  background: linear-gradient(135deg, #c44536, #e07a5f);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.discover-btn:hover {
+  background: linear-gradient(135deg, #e07a5f, #c44536);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+
+/* Keyframes */
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.carousel-container {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 1000px; 
+}
+
+.blogs-carousel-wrapper {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
 }

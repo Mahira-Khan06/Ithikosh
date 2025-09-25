@@ -1,91 +1,146 @@
 .blogs-carousel-wrapper {
-  position: relative;
-  width: 100%;
-  padding: 2rem 4rem;
-  overflow-x: hidden;   
+    position: relative;
+    width: 100%;
+    height: 1000px; 
+    padding: 0;
+    overflow: visible; 
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 2rem;
 }
 
+
 .blogs-carousel {
-  display: flex;
-  flex-wrap: nowrap;
-  gap: 2rem;
-  height: 100vh;
-  overflow-x: auto;
-  scroll-behavior: smooth;
-  padding: 4rem 2rem;
-  align-items: flex-end;
-  perspective: 1500px;     
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 2rem;
+    height: 600px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scroll-behavior: smooth;
+    padding: 20px 0;
+    align-items: flex-start;
+
+    perspective: 1500px;
 }
 
 .blogs-carousel::-webkit-scrollbar {
-  display: none;
+    display: none;
 }
 
+/* Card */
 .blogs-carousel-card {
-  position: relative;
-  flex-shrink: 0;
-  width: 300px;
-  height: 450px;
-  border-radius: 1rem;
-  overflow: hidden;       
-  cursor: pointer;
-  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  transform-style: preserve-3d;
-  background: #fff;
-  z-index: 1;
+    position: relative;
+    flex-shrink: 0;
+    width: 300px;
+    height: 450px;
+    border-radius: 1rem;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.5s ease;
+    transform-style: preserve-3d;
+    background: #fff;
+    z-index: 1;
+    transform-origin: bottom center;
 }
 
+/* Card Hover */
 .blogs-carousel-card:hover {
-  transform: scale(1.1) rotateY(5deg) rotateX(3deg);
-  box-shadow: 0 25px 40px rgba(0,0,0,0.3);
-  z-index: 2;
+    transform: translateY(-60px) scale(1.05) rotateY(3deg) rotateX(2deg);
+    box-shadow: 0 35px 55px rgba(0, 0, 0, 0.35);
+    z-index: 2;
 }
 
+/* Card image */
 .blogs-carousel-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 1rem;
-  transition: transform 0.3s ease;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+    transition: transform 0.5s ease;
 }
 
 .blogs-carousel-card:hover .blogs-carousel-image {
-  transform: scale(1.2);     /* image expands with card */
+    transform: scale(1.15);
 }
 
+/* Overlay - No black mask */
 .blogs-carousel-overlay {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  padding: 1rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
-  color: #fff;
-  border-bottom-left-radius: 1rem;
-  border-bottom-right-radius: 1rem;
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    right: 0;
+    padding: 0.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: transparent;
+    /* overlay removed */
+    color: #fff;
+    /* text color white for visibility */
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    transition: transform 0.5s ease;
 }
 
+/* Text shift on hover */
+.blogs-carousel-card:hover .blogs-carousel-overlay {
+    transform: translateY(-15px);
+    /* overlay text moves up with card */
+}
+
+/* Category & Title */
+.blogs-carousel-category {
+    font-size: 0.9rem;
+    font-weight: 500;
+    opacity: 0.9;
+    margin-bottom: 0.3rem;
+    color: #fff;
+    /* ensure text visible */
+}
+
+/* Title */
+.blogs-carousel-title {
+    font-size: 1.4rem;
+    /* bigger */
+    font-weight: 800;
+    /* extra bold */
+    line-height: 1.2;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    /* ensure not italic */
+}
+
+
+/* Explore button */
 .blogs-carousel-explore-btn {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%) scale(0.9);
-  opacity: 0;
-  padding: 0.6rem 1.5rem;
-  background-color: #ff6b6b;
-  border: none;
-  border-radius: 0.6rem;
-  color: #fff;
-  font-weight: 600;
-  cursor: pointer;
-  transition: opacity 0.4s ease, transform 0.3s ease;
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%) scale(0.95);
+    opacity: 0;
+    padding: 0.7rem 1.7rem;
+    background-color: #ff0000;
+    /* bright red */
+    border: none;
+    border-radius: 0.6rem;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    cursor: pointer;
+    transition: opacity 0.5s ease, transform 0.5s ease, bottom 0.5s ease;
 }
 
+/* Explore button hover */
 .blogs-carousel-card:hover .blogs-carousel-explore-btn {
-  opacity: 1;
-  transform: translate(-50%, -50%) scale(1);
+    bottom: 15px;
+    /* slides up with card */
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
 }

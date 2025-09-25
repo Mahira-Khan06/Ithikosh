@@ -3,7 +3,7 @@ import Monument from "../models/monuments.js";
 
 const router = express.Router();
 
-// GET all monuments
+// ✅ GET all monuments
 router.get("/", async (req, res) => {
     try {
         const monuments = await Monument.find();
@@ -15,26 +15,48 @@ router.get("/", async (req, res) => {
     }
 });
 
-// GET single monument by siteId
+// ✅ GET temples
+router.get("/category/temples", async (req, res) => {
+    try {
+        const temples = await Monument.find({ category: "temple" });
+        res.json(temples);
+    } catch (err) {
+        res.status(500).json({ error: "Server error" });
+    }
+});
+
+// ✅ GET forts
+router.get("/category/forts", async (req, res) => {
+    try {
+        const forts = await Monument.find({ category: "fort" });
+        res.json(forts);
+    } catch (err) {
+        res.status(500).json({ error: "Server error" });
+    }
+});
+
+// ✅ GET museums
+router.get("/category/museums", async (req, res) => {
+    try {
+        const museums = await Monument.find({ category: "museum" });
+        res.json(museums);
+    } catch (err) {
+        res.status(500).json({ error: "Server error" });
+    }
+});
+
+// ✅ GET single monument by siteId (sabse last rakhna hai)
 router.get("/:siteId", async (req, res) => {
     const { siteId } = req.params;
-
     try {
-        const monument = await Monument.findOne({ siteId: req.params.siteId });
-        console.log("Fetched monument:", monument);
-
+        const monument = await Monument.findOne({ siteId });
         if (!monument) {
-            console.log("⚠️ Monument not found:", siteId);
             return res.status(404).json({ error: "Monument not found" });
         }
-
-        console.log("✅ Single monument fetched:", monument.name);
         res.json(monument);
     } catch (err) {
-        console.error("❌ Error fetching monument:", err);
         res.status(500).json({ error: "Server error" });
     }
 });
 
 export default router;
-
