@@ -7,11 +7,15 @@ import cors from "cors";
 dotenv.config();
 const app = express();
 
-// ✅ DEV-only CORS
+// ✅ DEV + PROD CORS
 app.use(cors({
   origin: (origin, callback) => {
-    // allow localhost requests or Postman/curl (no origin)
-    if (!origin || origin.includes("localhost")) {
+    const allowedOrigins = [
+      "http://localhost:3000",   // local dev
+      "https://ithikosh.vercel.app" // deployed frontend
+    ];
+
+    if (!origin || allowedOrigins.includes(origin)) {
       callback(null, true);
     } else {
       callback(new Error("Not allowed by CORS"));
@@ -21,6 +25,7 @@ app.use(cors({
   allowedHeaders: ["Content-Type","Authorization"],
   credentials: true
 }));
+
 
 // JSON parser
 app.use(express.json());
