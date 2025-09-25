@@ -1,7 +1,7 @@
 .hero-video-carousel {
   width: 100%;
-  height: 85vh; 
-  background:#f1dfcf ;
+  height: 85vh;
+  background: #f1dfcf;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -20,9 +20,9 @@
 }
 
 .carousel-slide {
-  width: 80vw;  
-  height: 60vh; 
-  max-width: 1400px; 
+  width: 70vw;
+  height: 60vh;
+  max-width: 1400px;
   border-radius: 1rem;
   overflow: hidden;
   transition: all 0.5s ease;
@@ -37,7 +37,7 @@
 }
 
 .carousel-arrows {
-  margin-top: 1.5rem;
+  margin-top: 0.1rem;
   display: flex;
   justify-content: center;
   gap: 2rem;
@@ -46,7 +46,7 @@
 .arrow-btn {
   background: #281119;
   color: #fef9f5;
-  font-size: 2rem;
+  font-size: 3rem;
   padding: 0.6rem 1.2rem;
   border: none;
   border-radius: 0.6rem;
@@ -58,17 +58,49 @@
   background: #854627;
   transform: scale(1.15);
 }
-.video-text {
+
+/* ----- Video Texts ----- */
+.video-texts {
   position: absolute;
-  bottom: 15%;
-  left: 50%;
-  transform: translateX(-50%);
-  color: #281119; 
-  font-size: 3.5rem;
+  bottom: 10%;
+  left: -30%;
+  right: 80%;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  pointer-events: none;
+}
+
+.video-heading {
+  color: #cf8e54;
+  font-size: 2.5rem;
+  font-weight: 900;
+  font-family: "Leckerli One", cursive;  /* Updated */
+  margin: 0;
+  text-shadow: 2px 4px 12px rgba(101, 67, 33, 0.8);
+}
+
+.video-description {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+  text-shadow: 1px 2px 8px rgba(0,0,0,0.5);
+}
+
+.video-location {
+  position: absolute;
+  bottom: 20px;
+  right: -300px;
+  color: #ff009d;
+  font-size: 1.3rem;
   font-weight: 700;
-  text-align: center;
-  font-family: "Georgia", serif;
-  max-width: 80%;
-  line-height: 1.2;
-  text-shadow: 2px 4px 12px rgba(207, 190, 84, 0.6); 
+  font-family: "Merriweather", serif;  /* Updated */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+  background: rgba(0,0,0,0.4);
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.4rem;
+  z-index: 10;
 }
