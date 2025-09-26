@@ -525,7 +525,7 @@ export default function IndiaMap() {
         height: "700px", // smaller height
         maxWidth: "1200px", // restrict width
         margin: "0 auto", // center horizontally
-        border: "2px solid black",
+        border: "3px solid #854627",
         borderRadius: "12px",
         overflow: "hidden"
       }}>
