@@ -10,6 +10,31 @@
 .itinerary-container::-webkit-scrollbar {
   display: none; /* hide scrollbar */
 }
+/*new itinerary button*/
+.new-itinerary-wrapper {
+  display: flex;
+  justify-content: flex-end;  /* move button to right */
+  padding-right: 40px; 
+         /* spacing from right edge */
+}
+.btn-new {
+  color: #fff;
+  border-radius: 25px;
+  font-family: 'Lora', serif;
+  background: linear-gradient(90deg, #241705, #bc430d);
+  font-family: 'Lora', serif;
+  padding: 10px 22px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-new:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
 
 
 .card {
@@ -90,10 +115,7 @@ h3 {
   font-family:  Lora;
   cursor: pointer;
   transition: transform 0.2s, box-shadow 0.2s;
-}
-.button.view :hover {
-    transform: translateY(-3px);
-    box-shadow: 0 6px 20px rgba(188, 67, 13, 0.5);
+  transition: all 0.3s ease-in-out;
 }
 
 button {
@@ -102,8 +124,16 @@ button {
   border-radius: 6px;
   cursor: pointer;
   font-family:  Lora;
+  transition: all 0.3s ease-in-out;
+}
+/* Common button hover effect */
+button.view:hover,
+button.customize:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
+/* View button (already gradient) */
 button.view {
   background: linear-gradient(90deg, #241705, #bc430d);
   color: white;
@@ -112,24 +142,33 @@ button.view {
   border-radius: 25px;
   border: none;
   cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: all 0.3s ease-in-out;
 }
 
+/* Customize button (bordered style) */
 button.customize {
   background: white;
   font-family: 'Lora', serif;
   padding: 10px 22px;
   border-radius: 25px;
   cursor: pointer;
-  transition: 0.3s;
+  transition: all 0.3s ease-in-out;
 
-  /* Gradient border with background-clip trick */
+  /* Gradient border */
   background: linear-gradient(white, white) padding-box,
               linear-gradient(90deg, #241705, #bc430d) border-box;
   border: 2px solid transparent;
   color: #bc430d;
- 
 }
+
+/* On hover → match View button */
+button.customize:hover {
+  background: linear-gradient(90deg, #241705, #bc430d);
+  color: #fff;
+  border: none;
+}
+
+
 .scroll-btn {
   position: absolute;
   top: 50%;
@@ -165,6 +204,7 @@ button.customize {
   align-items: center;
   justify-content: center;
 }
+
 .btn-region{
   border: none;
   padding: 8px 12px;

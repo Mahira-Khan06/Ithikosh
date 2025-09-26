@@ -18,6 +18,7 @@ export default function ItinerarySection() {
 const itineraries = [
   {
     id: 1,
+    key: "gujarat",
     title: "Gujarat Heritage & Culture",
     path: "/gujarat",
     route: "Ahmedabad → Somnath → Gir → Dwarka",
@@ -29,6 +30,7 @@ const itineraries = [
   },
   {
     id: 2,
+    key: "tamilnadu",
     title: "Tamil Nadu Temple Trail",
     path: "/tamilnadu",
     route: "Chennai → Mahabalipuram → Thanjavur → Madurai",
@@ -41,6 +43,7 @@ const itineraries = [
   },
   {
     id: 3,
+    key: "assam",
     title: "Assam Tea & Temples",
     path: "/assam",
     route: "Guwahati → Kaziranga → Majuli",
@@ -54,6 +57,7 @@ const itineraries = [
   },
   {
     id: 4,
+    key: "uttarakhand",
     title: "Uttarakhand Himalaya Escape",
     path: "/uttarakhand",
     route: "Rishikesh → Haridwar → Kedarnath → Auli",
@@ -86,6 +90,11 @@ return (
     <button class="btn-region">Adventure</button>
     <button class="btn-region">Cultural</button>
     </div>
+    <div className="new-itinerary-wrapper" >
+      <Link to="/new-itinerary">
+      <button className="btn-new">New Itinerary</button>
+      </Link>
+    </div>
     <div className="itinerary-container">
       {itineraries.map((item) => (
         <div key={item.id} className="card">
@@ -106,7 +115,9 @@ return (
             <Link to={item.path}>
             <button className="view">View Details</button>
             </Link>
+            <Link to={`/customize/${item.key}`}>
             <button className="customize">Customize</button>
+            </Link>
           </div>
         </div>
       ))}
