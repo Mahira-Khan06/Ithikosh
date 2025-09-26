@@ -1,0 +1,102 @@
+.page-wrapper {
+  display: flex;
+  flex-direction: column;  /* Title aur content vertical me aayega */
+  align-items: center;
+  background: #f1dfcf;
+}
+
+.customize-container {
+  padding: 40px;
+  font-family: 'Lora', serif;
+  background: #faf5f0;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  font-size: 8-px;
+  background: linear-gradient(90deg, #241705, #bc430d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 20px;
+  color: #65371f;
+}
+
+.customize-wrapper {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.customize-form {
+  flex: 1;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.customize-form label,
+.customize-form fieldset {
+  display: block;
+  margin-bottom: 18px;
+  font-weight: 800;
+  color: #854627;
+}
+
+.customize-form input,
+.customize-form select {
+  width: 100%;
+  padding: 8px 12px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: 'Lora', serif;
+}
+
+.interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.interest-option {
+  background: #f3f3f3;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.submit-btn {
+  background: linear-gradient(90deg, #241705, #bc430d);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.submit-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.preview-card {
+  flex: 0.7;
+  background: #fffaf7;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.preview-card h2 {
+  margin-bottom: 12px;
+  color: #bc430d;
+}
