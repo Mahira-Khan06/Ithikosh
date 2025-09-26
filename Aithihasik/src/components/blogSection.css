@@ -3,7 +3,7 @@
 /* ===== Section Wrapper ===== */
 .blog-section-wrapper {
     display: flex;
-    flex-direction: row-reverse; /* <<=== key: puts carousel on right, header on left */
+    flex-direction: row-reverse; 
     justify-content: space-between;
     align-items: center;
     padding: 4rem 5rem;
@@ -13,7 +13,7 @@
     font-family: 'Montserrat', sans-serif;
 }
 
-/* ===== Header (LEFT now) ===== */
+/* ===== Header  ===== */
 .blog-section-header {
     flex: 1;
     max-width: 420px;
@@ -22,7 +22,7 @@
     align-items: flex-start;
     text-align: left;
     gap: 1.5rem;
-    padding-left: 2rem;  /* spacing from carousel */
+    padding-left: 2rem;  
 }
 
 .blog-section-title {
@@ -66,7 +66,7 @@
     transform: translateY(-2px);
 }
 
-/* ===== Carousel (RIGHT now) ===== */
+/* ===== Carousel  ===== */
 .blog-section-carousel {
     flex: 2;
     display: flex;
@@ -158,7 +158,7 @@
 /* ===== Responsive ===== */
 @media (max-width: 1024px) {
     .blog-section-wrapper {
-        flex-direction: column; /* stack for tablet/mobile */
+        flex-direction: column;
         padding: 2rem 2rem;
     }
 
