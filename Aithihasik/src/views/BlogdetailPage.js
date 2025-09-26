@@ -16,12 +16,17 @@ const BlogDetailPage = () => {
   const navigate = useNavigate();
   const [blog, setBlog] = useState(null);
   const [loading, setLoading] = useState(true);
+  const API_BASE_URL =
+    process.env.NODE_ENV === "development"
+      ? "http://localhost:5001/api"
+      : "https://ithikosh-production.up.railway.app/api"; 
 
   useEffect(() => {
     if (!id) return;
+
     const fetchBlog = async () => {
       try {
-        const res = await fetch(`http://localhost:5001/api/blogs/${id}`);
+        const res = await fetch(`${API_BASE_URL}/blogs/${id}`);
         if (!res.ok) throw new Error("Failed to fetch blog");
         const data = await res.json();
         setBlog(data);
@@ -31,8 +36,10 @@ const BlogDetailPage = () => {
         setLoading(false);
       }
     };
+
     fetchBlog();
   }, [id]);
+
 
   if (loading) return <div className="blog-loading">Loading...</div>;
   if (!blog) return <div className="blog-notfound">Blog not found</div>;
@@ -85,7 +92,7 @@ const BlogDetailPage = () => {
           {blog?.sections?.map((sec, i) => (
             <article
               key={i}
-              className={`blog-article ${i % 2 !== 0 ? 'reverse' : ''}`} 
+              className={`blog-article ${i % 2 !== 0 ? 'reverse' : ''}`}
             >
               <div className="blog-img">
                 {sec.image && <img src={sec.image} alt={sec.title} />}

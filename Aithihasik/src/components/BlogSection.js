@@ -1,17 +1,29 @@
 // src/components/BlogSection.js
-import React, {useEffect, useState} from "react";
-import {useNavigate} from "react-router-dom";
+import React, { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "./blogSection.css";
+
+const API_BASE_URL =
+  process.env.NODE_ENV === "development"
+    ? "http://localhost:5001/api"
+    : "https://ithikosh-production.up.railway.app/api"; // Vercel/Railway production
 
 const BlogSection = () => {
   const [posts, setPosts] = useState([]);
   const navigate = useNavigate();
 
   useEffect(() => {
-    fetch("http://localhost:5001/api/blogs")
-      .then((res) => res.json())
-      .then((data) => setPosts(data))
-      .catch((err) => console.error("Error fetching blogs:", err));
+    const fetchBlogs = async () => {
+      try {
+        const res = await fetch(`${API_BASE_URL}/blogs`);
+        if (!res.ok) throw new Error("Failed to fetch blogs");
+        const data = await res.json();
+        setPosts(data);
+      } catch (err) {
+        console.error("Error fetching blogs:", err);
+      }
+    };
+    fetchBlogs();
   }, []);
 
   // redirect by MongoDB _id
