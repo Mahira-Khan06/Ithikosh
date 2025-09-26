@@ -1,0 +1,196 @@
+/* Container */
+.customize-container {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  margin-top: 30px;
+  margin-bottom: 40px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+/* Whole page wrapper */
+.page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background: #f1dfcf;
+  font-family: 'Lora', serif;
+}
+
+/* Top Hero Image */
+.hero-image {
+  width: 100%;
+  height: 320px;              /* Tall banner */
+  object-fit: cover;          /* Prevents stretching */
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);  /* depth */
+}
+
+/* Title below image */
+.customize-title {
+  text-align: center;
+  margin: 30px auto;
+  font-size: 32px;
+  font-weight: 700;
+  font-family: 'Spectral SC', serif;
+  color: #5a2a1e;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+
+.customize-top-title {
+  position: absolute;
+  bottom: 20px;
+  left: 30px;
+  color: #fff;
+  font-size: 32px;
+  font-weight: 700;
+  font-family: 'Spectral SC', serif;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+
+/* Heading */
+.customize-container h1 {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 38px;
+  color: #2d2a32;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: linear-gradient(to right, #bc430d, #e2783b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Form */
+.customize-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.customize-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: #bc430d;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.customize-form input,
+.customize-form textarea {
+  margin-top: 6px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  background: #fff;
+}
+
+.customize-form input:focus,
+.customize-form textarea:focus {
+  outline: none;
+  border: 2px solid #bc430d;
+  box-shadow: 0 0 12px rgba(188, 67, 13, 0.4);
+  transform: scale(1.02);
+}
+
+.customize-form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+/* Preview Card */
+.preview-card {
+  flex: 1;
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  font-family: "Merriweather", serif;
+  line-height: 1.6;
+  border: 1px solid #f3e0d8;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.preview-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.preview-card h2 {
+  margin-bottom: 18px;
+  font-size: 24px;
+  color: #bc430d;
+  text-align: center;
+  border-bottom: 2px solid #f1d3c2;
+  padding-bottom: 10px;
+  font-family: "Spectral SC", serif;
+}
+
+.preview-card p {
+  margin: 10px 0;
+  font-size: 15px;
+  color: #444;
+}
+.customize-btn {
+  background: linear-gradient(135deg, #e2783b, #bc430d);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+  width: 100%; /* preview-card ke andar full width */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.customize-btn:hover {
+  background: linear-gradient(135deg, #bc430d, #e2783b);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+.customize-btn:active {
+  transform: scale(0.98);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .customize-container {
+    flex-direction: column;
+    padding: 25px;
+  }
+  .preview-card {
+    margin-top: 20px;
+  }
+}
