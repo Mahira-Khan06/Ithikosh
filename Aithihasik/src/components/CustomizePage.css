@@ -78,6 +78,8 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
+  width:400px;
+  padding: 40px;
 }
 
 .customize-form label {
@@ -99,6 +101,7 @@
   transition: all 0.3s ease;
   font-family: inherit;
   background: #fff;
+  padding-right:0.5px;
 }
 
 .customize-form input:focus,
@@ -147,22 +150,21 @@
   color: #444;
 }
 .customize-btn {
-  background: linear-gradient(135deg, #e2783b, #bc430d);
+  background: linear-gradient(90deg, #241705, #bc430d);
   color: #fff;
-  font-size: 16px;
-  font-weight: 600;
-  padding: 12px 28px;
+  padding: 12px 20px;
+  border-radius: 25px;
   border: none;
-  border-radius: 8px;
+  font-size: 16px;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.3s ease-in-out;
   margin-top: 15px;
   width: 100%; /* preview-card ke andar full width */
   box-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
 
 .customize-btn:hover {
-  background: linear-gradient(135deg, #bc430d, #e2783b);
+  background: linear-gradient(90deg, #241705, #bc430d);
   transform: translateY(-2px);
   box-shadow: 0 6px 14px rgba(0,0,0,0.25);
 }
@@ -171,6 +173,22 @@
   transform: scale(0.98);
   box-shadow: 0 2px 6px rgba(0,0,0,0.2);
 }
+button.download {
+  background: linear-gradient(90deg, #241705, #bc430d);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  margin-left: 8px;
+}
+
+button.download:hover {
+  transform: scale(1.05);
+}
+
 
 /* Animations */
 @keyframes fadeIn {
