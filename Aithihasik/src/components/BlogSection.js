@@ -31,12 +31,13 @@ const HeritageSection = () => {
     <section className="heritage-section-wrapper">
       {/* LEFT TEXT AREA */}
       <div className="heritage-section-header">
-        <h2 className="heritage-section-title">FEATURED HERITAGE SITES</h2>
+        <h2 className="heritage-section-title">Stories of India’s Timeless Heritage</h2>
         <p className="heritage-section-subtext">
-          Explore the timeless beauty and cultural legacy of India’s heritage.
+          Explore handpicked blogs that unveil the art, culture, and history shaping India’s heritage.
         </p>
         <button className="heritage-section-discover-btn">Discover More</button>
       </div>
+
 
       {/* RIGHT IMAGE CAROUSEL */}
       <div className="heritage-section-carousel">
@@ -44,18 +45,20 @@ const HeritageSection = () => {
           <div key={site._id} className="heritage-card">
             <img
               src={site.heroImage || "https://via.placeholder.com/300x450"}
-              alt={site.name}
+              alt={site.title}  
               className="heritage-card-image"
             />
+            <h3 className="heritage-card-title">{site.title}</h3> 
             <button
               className="heritage-card-btn"
               onClick={() => navigate(getRoute(site))}
             >
-              View Details
+              Read More &rarr; 
             </button>
           </div>
         ))}
       </div>
+
     </section>
   );
 };

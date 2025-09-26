@@ -50,9 +50,31 @@
     color: #ffd700;
 }
 
-.user-icon {
-    margin-left: 20px;
+.user-icons-wrapper {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.cart-wrapper {
     position: relative;
+    cursor: pointer;
+    gap: 10px;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: red;
+    color: white;
+    font-size: 10px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .user-dropdown {
@@ -130,6 +152,7 @@
 }
 
 .tricolor-wrapper {
+    position: relative;
     width: 28px;
     height: 28px;
     background: linear-gradient(to bottom, #ff9933 0%, #ffffff 50%, #138808 100%);

@@ -6,7 +6,7 @@ import Homepage from "./views/Homepage";
 import MyProfilePage from "./views/MyProfile";    
 import ContributorProfile from "./views/ContributorProfile";
 import AdminProfile from "./views/AdminProfile";         
-
+import ProductPage from "./views/ProductPage";
 import Arts from "./components/Arts";
 import Madhubani from "./components/Madhubani";
 import Mojarto from "./components/Mojarto";
@@ -57,6 +57,7 @@ function App() {
           <Route path="/museums/:siteId" element={<MuseumDetailPage />} />
           <Route path="/forts/:siteId" element={<FortDetailPage />} />
           <Route path="/blogs/:id" element={<BlogDetailPage />} />
+          <Route path="/product/:id" element={<ProductPage />} />
         </Routes>
       </div>
     </BrowserRouter>

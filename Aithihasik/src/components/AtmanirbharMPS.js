@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { FaShoppingCart, FaRegHeart, FaHeart, FaEye, FaStar } from "react-icons/fa";
 import { FaUsers, FaAward, FaGlobe } from "react-icons/fa";
-
+import { useNavigate } from "react-router-dom";
 import "./AtmanirbharMPS.css";
 
 const categories = [
@@ -169,6 +169,7 @@ const AtmanirbharMarketplaceSection = () => {
     const [filterPrice, setFilterPrice] = useState("");
     const [cart, setCart] = useState([]);
     const [wishlist, setWishlist] = useState([]);
+    const navigate = useNavigate();
 
     const filteredProducts = products.filter(product => (
         (!filterCategory || product.category === filterCategory) &&
@@ -307,7 +308,10 @@ const AtmanirbharMarketplaceSection = () => {
                                     <button onClick={() => toggleWishlist(prod.id)}>
                                         {wishlist.includes(prod.id) ? <FaHeart className="wishlist-active" /> : <FaRegHeart />}
                                     </button>
-                                    <button><FaEye /></button>
+                                    <button onClick={() => navigate(`/product/${prod.id}`)}>
+                                        <FaEye />
+                                    </button>
+
                                 </div>
                             </div>
                         ))}
@@ -327,3 +331,4 @@ const AtmanirbharMarketplaceSection = () => {
 };
 
 export default AtmanirbharMarketplaceSection;
+export { products };

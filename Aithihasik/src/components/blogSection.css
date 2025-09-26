@@ -3,15 +3,17 @@
 /* ===== Section Wrapper ===== */
 .heritage-section-wrapper {
     display: flex;
-    flex-direction: row-reverse; 
+    flex-direction: row-reverse;
     justify-content: space-between;
     align-items: center;
-    padding: 4rem 5rem;
+    padding: 6rem 5rem;
     gap: 3rem;
     width: 100%;
+    min-height: 700px;
     background: #f8e6d4;
     font-family: 'Montserrat', sans-serif;
 }
+
 
 /* ===== Header (LEFT now) ===== */
 .heritage-section-header {
@@ -22,7 +24,7 @@
     align-items: flex-start;
     text-align: left;
     gap: 1.5rem;
-    padding-left: 2rem;  
+    padding-left: 2rem;
 }
 
 .heritage-section-title {
@@ -71,17 +73,15 @@
     flex: 2;
     display: flex;
     gap: 2rem;
-    height: 500px;
+    height: 600px;
     overflow-x: auto;
     overflow-y: visible;
     scroll-behavior: smooth;
     align-items: flex-start;
-    padding-bottom: 2rem;
-    padding-right: 1rem;
-}
-
-.heritage-section-carousel::-webkit-scrollbar {
-    display: none;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    padding-right: 3rem;
+    padding-left: 1rem;
 }
 
 /* ===== Heritage Card ===== */
@@ -92,7 +92,7 @@
     border-radius: 1rem;
     overflow: hidden;
     cursor: pointer;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
     transition: transform 0.5s ease, box-shadow 0.5s ease;
     background: #fff;
     display: flex;
@@ -103,7 +103,7 @@
 
 .heritage-card:hover {
     transform: translateY(-30px) scale(1.05);
-    box-shadow: 0 30px 50px rgba(0,0,0,0.25);
+    box-shadow: 0 30px 50px rgba(0, 0, 0, 0.25);
 }
 
 .heritage-card-image {
@@ -113,6 +113,46 @@
     transition: transform 0.5s ease;
     border-radius: 1rem;
 }
+
+.heritage-card-title {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 20px);
+    padding: 0.5rem 1rem;
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    border-radius: 0.5rem;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.heritage-card-btn {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.5rem 1.2rem;
+    background-color: #d45135;
+    border: none;
+    border-radius: 0.5rem;
+    color: #fff;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.heritage-card:hover .heritage-card-title {
+    background: rgba(0, 0, 0, 0.6);
+}
+
 
 .heritage-card:hover .heritage-card-image {
     transform: scale(1.1);
@@ -162,17 +202,40 @@
 }
 
 @media (max-width: 768px) {
-    .heritage-section-carousel { height: 350px; }
-    .heritage-card { width: 260px; }
-    .heritage-section-title { font-size: 2.2rem; }
-    .heritage-section-subtext { font-size: 1rem; }
+    .heritage-section-carousel {
+        height: 350px;
+    }
+
+    .heritage-card {
+        width: 260px;
+    }
+
+    .heritage-section-title {
+        font-size: 2.2rem;
+    }
+
+    .heritage-section-subtext {
+        font-size: 1rem;
+    }
 }
 
 @media (max-width: 480px) {
-    .heritage-section-carousel { height: 300px; }
-    .heritage-card { width: 220px; }
-    .heritage-section-title { font-size: 1.8rem; }
-    .heritage-section-subtext { font-size: 0.95rem; }
+    .heritage-section-carousel {
+        height: 300px;
+    }
+
+    .heritage-card {
+        width: 220px;
+    }
+
+    .heritage-section-title {
+        font-size: 1.8rem;
+    }
+
+    .heritage-section-subtext {
+        font-size: 0.95rem;
+    }
+
     .heritage-section-discover-btn {
         padding: 0.6rem 1.4rem;
         font-size: 0.85rem;
