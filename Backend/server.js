@@ -2,6 +2,7 @@ import express from "express";
 import dotenv from "dotenv";
 import mongoose from "mongoose";
 import monumentRoutes from "./routes/monuments.js";
+import blogRoutes from "./routes/blogs.js";
 import cors from "cors";
 
 dotenv.config();
@@ -26,7 +27,6 @@ app.use(cors({
   credentials: true
 }));
 
-
 // JSON parser
 app.use(express.json());
 
@@ -40,6 +40,9 @@ mongoose.connect(process.env.MONGO_URI, {
 
 // Monuments routes
 app.use("/api/monuments", monumentRoutes);
+
+// ✅ Blogs routes
+app.use("/api/blogs", blogRoutes);
 
 // Root
 app.get("/", (req, res) => res.send("Backend running..."));

@@ -10,13 +10,11 @@ import Arts from "../components/Arts";
 import IndiaMap from "../components/Map";
 import BlogsCarousel from "../components/BlogsCarousel";
 import AtmanirbharMarketplaceSection from "../components/AtmanirbharMPS";
-
-
 import Blog5 from "../assets/Thirunandikkara-Cave-Temple.jpg";
 import Blog9 from "../images/baijnath.webp";
 import Blog11 from "../images/assam-state-museum.webp";
 import Blog6 from "../images/national-museum.webp";
-
+import BlogsSection from "../components/BlogSection";
 import "./Homepage.css";
 
 const Homepage = () => {
@@ -77,6 +75,7 @@ const Homepage = () => {
           <BlogsCarousel items={featuredItems} />
         </div>
       </section>
+      <BlogsSection />
 
 
       {/* --- Atmanirbhar Marketplace Section --- */}

@@ -22,6 +22,7 @@ import GujaratPage from "./components/GujaratPage";
 import TamilNaduPage from "./components/TamilNaduPage";
 import AssamPage from "./components/AssamPage";
 import UttarakhandPage from "./components/UttarakhandPage";
+import BlogDetailPage from "./views/BlogdetailPage";
 
 function App() {
   return (
@@ -55,6 +56,7 @@ function App() {
           <Route path="/temples/:siteId" element={<TempleDetailPage />} />
           <Route path="/museums/:siteId" element={<MuseumDetailPage />} />
           <Route path="/forts/:siteId" element={<FortDetailPage />} />
+          <Route path="/blogs/:id" element={<BlogDetailPage />} />
         </Routes>
       </div>
     </BrowserRouter>
