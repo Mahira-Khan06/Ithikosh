@@ -1,4 +1,3 @@
-// src/components/BlogSection.js
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./blogSection.css";
@@ -6,62 +5,59 @@ import "./blogSection.css";
 const API_BASE_URL =
   process.env.NODE_ENV === "development"
     ? "http://localhost:5001/api"
-    : "https://ithikosh-production.up.railway.app/api"; // Vercel/Railway production
+    : "https://ithikosh-production.up.railway.app/api";
 
-const BlogSection = () => {
-  const [posts, setPosts] = useState([]);
+const HeritageSection = () => {
+  const [sites, setSites] = useState([]);
   const navigate = useNavigate();
 
   useEffect(() => {
-    const fetchBlogs = async () => {
+    const fetchSites = async () => {
       try {
-        const res = await fetch(`${API_BASE_URL}/blogs`);
-        if (!res.ok) throw new Error("Failed to fetch blogs");
+        const res = await fetch(`${API_BASE_URL}/monuments`); // your monuments API
+        if (!res.ok) throw new Error("Failed to fetch heritage sites");
         const data = await res.json();
-        setPosts(data);
+        setSites(data);
       } catch (err) {
-        console.error("Error fetching blogs:", err);
+        console.error("Error fetching heritage sites:", err);
       }
     };
-    fetchBlogs();
+    fetchSites();
   }, []);
 
-  // redirect by MongoDB _id
-  const getRoute = (item) => `/blogs/${item._id}`;
+  const getRoute = (item) => `/monuments/${item._id}`;
 
   return (
-    <section className="blog-section-wrapper">
-      <div className="blog-section-carousel">
-        {posts.map((post) => (
-          <div key={post._id} className="blog-card">
+    <section className="heritage-section-wrapper">
+      {/* LEFT TEXT AREA */}
+      <div className="heritage-section-header">
+        <h2 className="heritage-section-title">FEATURED HERITAGE SITES</h2>
+        <p className="heritage-section-subtext">
+          Explore the timeless beauty and cultural legacy of India’s heritage.
+        </p>
+        <button className="heritage-section-discover-btn">Discover More</button>
+      </div>
+
+      {/* RIGHT IMAGE CAROUSEL */}
+      <div className="heritage-section-carousel">
+        {sites.map((site) => (
+          <div key={site._id} className="heritage-card">
             <img
-              src={post.heroImage || "https://via.placeholder.com/300x450"}
-              alt={post.title}
-              className="blog-card-image"
+              src={site.heroImage || "https://via.placeholder.com/300x450"}
+              alt={site.name}
+              className="heritage-card-image"
             />
-            <span className="blog-card-category">
-              {post.tags?.[0] || "General"}
-            </span>
-            <h3 className="blog-card-title">{post.title}</h3>
             <button
-              className="blog-card-btn"
-              onClick={() => navigate(getRoute(post))}
+              className="heritage-card-btn"
+              onClick={() => navigate(getRoute(site))}
             >
-              Read More
+              View Details
             </button>
           </div>
         ))}
-      </div>
-
-      <div className="blog-section-header">
-        <h1 className="blog-section-title">Featured Heritage Insights</h1>
-        <p className="blog-section-subtext">
-          Discover captivating stories, hidden histories, and cultural gems from around the world.
-        </p>
-        <button className="blog-section-discover-btn">Discover More</button>
       </div>
     </section>
   );
 };
 
-export default BlogSection;
+export default HeritageSection;
