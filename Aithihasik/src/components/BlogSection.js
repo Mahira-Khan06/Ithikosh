@@ -14,7 +14,7 @@ const HeritageSection = () => {
   useEffect(() => {
     const fetchSites = async () => {
       try {
-        const res = await fetch(`${API_BASE_URL}/monuments`); // your monuments API
+        const res = await fetch(`${API_BASE_URL}/blogs`);
         if (!res.ok) throw new Error("Failed to fetch heritage sites");
         const data = await res.json();
         setSites(data);
@@ -25,7 +25,7 @@ const HeritageSection = () => {
     fetchSites();
   }, []);
 
-  const getRoute = (item) => `/monuments/${item._id}`;
+  const getRoute = (item) => `/blogs/${item._id}`;
 
   return (
     <section className="heritage-section-wrapper">
