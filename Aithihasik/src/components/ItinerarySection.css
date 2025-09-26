@@ -8,168 +8,136 @@
   scroll-snap-type: x mandatory;
 }
 .itinerary-container::-webkit-scrollbar {
-  display: none; /* hide scrollbar */
+  display: none;
 }
-/*new itinerary button*/
-.new-itinerary-wrapper {
+
+/* New itinerary button */
+.itinerary-new-wrapper {
   display: flex;
-  justify-content: flex-end;  /* move button to right */
+  justify-content: flex-end;  
   padding-right: 40px; 
-         /* spacing from right edge */
 }
-.btn-new {
+.itinerary-btn-new {
   color: #fff;
   border-radius: 25px;
   font-family: 'Lora', serif;
   background: linear-gradient(90deg, #241705, #bc430d);
-  font-family: 'Lora', serif;
   padding: 10px 22px;
-  border-radius: 25px;
   border: none;
   cursor: pointer;
   transition: all 0.3s ease-in-out;
 }
-
-.btn-new:hover {
+.itinerary-btn-new:hover {
   transform: scale(1.08);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
-
-
-.card {
-  width:380px ;
-  height:425px;
+/* Cards */
+.itinerary-card {
+  width: 380px;
+  height: 425px;
   background: white;
   border-radius: 12px;
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-  overflow: hidden;   /* ensures image fills with rounded edges */
+  overflow: hidden;
   flex-shrink: 0;
   display: flex;
   flex-direction: column;
-  padding: 0;         /* ❌ remove padding from card */
+  padding: 0;
 }
-
-
-.card img {
+.itinerary-card-img {
   width: 100%;
-  height: 200px;      /* adjust height */
-  object-fit: cover;  /* makes it crop instead of squeeze */
+  height: 200px;
+  object-fit: cover;
   display: block;
 }
-
-.card-header {
+.itinerary-card-header {
   display: flex;
   justify-content: space-between;
   padding: 8px 12px;
   font-size: 14px;
   color: #555;
 }
-
-.price {
+.itinerary-price {
   font-weight: bold;
   color: #007bff;
 }
-
-h3 {
+.itinerary-people {
+  color: #555;
+}
+.itinerary-card-title {
   margin: 8px 12px;
   font-size: 22px;
   color: #65371f;
-  font-family: Playfair Display;
-
+  font-family: 'Playfair Display', serif;
 }
-
-.route {
+.itinerary-route {
   margin: 0 12px;
   font-size: 14px;
   color: #555;
-  font-family: Merriweather;
+  font-family: 'Merriweather', serif;
 }
-
-.desc {
+.itinerary-desc {
   margin: 6px 12px;
   font-size: 13px;
   color: #777;
-  font-family: Merriweather;
+  font-family: 'Merriweather', serif;
 }
-
-.tags {
+.itinerary-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
   padding: 6px 12px;
-  font-family: Merriweather;
+  font-family: 'Merriweather', serif;
 }
-
-.tag {
+.itinerary-tag {
   background: #eef3ff;
   padding: 4px 8px;
   border-radius: 8px;
   font-size: 12px;
 }
 
-.buttons {
+/* Buttons in card */
+.itinerary-buttons {
   display: flex;
   justify-content: space-between;
   padding: 12px;
-  font-family:  Lora;
+  font-family: 'Lora', serif;
   cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s;
   transition: all 0.3s ease-in-out;
 }
-
-button {
+.itinerary-view,
+.itinerary-customize {
   border: none;
-  padding: 8px 12px;
-  border-radius: 6px;
+  padding: 10px 22px;
+  border-radius: 25px;
   cursor: pointer;
-  font-family:  Lora;
+  font-family: 'Lora', serif;
   transition: all 0.3s ease-in-out;
 }
-/* Common button hover effect */
-button.view:hover,
-button.customize:hover {
+.itinerary-view {
+  background: linear-gradient(90deg, #241705, #bc430d);
+  color: white;
+}
+.itinerary-view:hover,
+.itinerary-customize:hover {
   transform: scale(1.08);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
-
-/* View button (already gradient) */
-button.view {
-  background: linear-gradient(90deg, #241705, #bc430d);
-  color: white;
-  font-family: 'Lora', serif;
-  padding: 10px 22px;
-  border-radius: 25px;
-  border: none;
-  cursor: pointer;
-  transition: all 0.3s ease-in-out;
-}
-
-/* Customize button (bordered style) */
-button.customize {
-  background: white;
-  font-family: 'Lora', serif;
-  padding: 10px 22px;
-  border-radius: 25px;
-  cursor: pointer;
-  transition: all 0.3s ease-in-out;
-
-  /* Gradient border */
+.itinerary-customize {
   background: linear-gradient(white, white) padding-box,
               linear-gradient(90deg, #241705, #bc430d) border-box;
   border: 2px solid transparent;
   color: #bc430d;
 }
-
-/* On hover → match View button */
-button.customize:hover {
+.itinerary-customize:hover {
   background: linear-gradient(90deg, #241705, #bc430d);
   color: #fff;
   border: none;
 }
 
-
-.scroll-btn {
+/* Scroll buttons */
+.itinerary-scroll-btn {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -179,25 +147,22 @@ button.customize:hover {
   padding: 12px;
   cursor: pointer;
   border-radius: 50%;
-  z-index: 10; /* ✅ ensure above cards */
+  z-index: 10;
   font-size: 20px;
   opacity: 0.8;
   transition: 0.3s ease;
 }
-
-.scroll-btn:hover {
+.itinerary-scroll-btn:hover {
   opacity: 1;
   transform: translateY(-50%) scale(1.1);
 }
-
-.scroll-btn.left {
-  left: 10px;   /* ✅ keep inside wrapper */
+.itinerary-scroll-btn.left {
+  left: 10px;
 }
-
-.scroll-btn.right {
-  right: 10px;  /* ✅ keep inside wrapper */
+.itinerary-scroll-btn.right {
+  right: 10px;
 }
-.carousel-wrapper {
+.itinerary-carousel-wrapper {
   position: relative;
   width: 100%;
   display: flex;
@@ -205,65 +170,36 @@ button.customize:hover {
   justify-content: center;
 }
 
-.btn-region{
-  border: none;
-  padding: 8px 12px;
-  border-radius: 6px;
-  cursor: pointer;
-  color: #bc430d;
-  background-color: white;
-  padding: 10px;
-  gap: 10px;
-  font-family:  Lora;
-
-}
-.filter-buttons {
+/* Filter buttons */
+.itinerary-filter-buttons {
   display: flex;
   gap: 12px;
   justify-content: center;
   margin: 20px 0;
   flex-wrap: wrap;
-  font-family:  Lora;
-}
-
-.filter-buttons button {
-  padding: 10px 20px;
-  border: 3px solid  linear-gradient(90deg, #241705, #bc430d); 
-  background: white;
-  color: #bc430d;  font-size: 16px;
-  font-weight: 500;
-  border-radius: 25px; /* pill shape */
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
-  font-family:  Lora;
-}
-
-.filter-buttons button:hover {
-  background: white;
-  color: #bc430d;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
-  font-family:  Lora;
-}
-
-.filter-buttons button.btn-region {
-  background: white;
   font-family: 'Lora', serif;
-  padding: 10px 22px;
-  border-radius: 25px;
-  cursor: pointer;
-  transition: 0.3s;
-
-  /* Gradient border with background-clip trick */
+}
+.itinerary-btn-region {
   background: linear-gradient(white, white) padding-box,
               linear-gradient(90deg, #241705, #bc430d) border-box;
   border: 2px solid transparent;
   color: #bc430d;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: 'Lora', serif;
+  transition: 0.3s;
 }
-h1 {
+.itinerary-btn-region:hover {
+  background: white;
+  color: #bc430d;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* Section heading */
+.itinerary-title {
   font-family: 'Spectral SC', serif;
-  font-size: 36px;
   font-weight: 700;
   text-align: center;
   letter-spacing: 2px;
@@ -274,13 +210,11 @@ h1 {
   margin-bottom: 10px;
   font-size: 80px;
 }
-
-p {
+.itinerary-subtitle {
   font-family: 'Lora', serif;
-  font-size: 18px;
+  font-size: 30px;
   text-align: center;
   color: #4a2c1a;
   font-style: italic;
   margin-bottom: 30px;
-  font-size: 30px;
 }

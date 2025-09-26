@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { useParams, useNavigate } from "react-router-dom"; 
+import { useParams, useNavigate } from "react-router-dom";
 import {
   FaArrowLeft,
   FaArrowRight,
@@ -9,16 +9,16 @@ import {
   FaShareAlt,
   FaComment
 } from "react-icons/fa";
-import "./blogDetail.css"; 
+import "./blogDetail.css";
 
 const BlogDetailPage = () => {
-  const { id } = useParams(); 
+  const { id } = useParams();
   const navigate = useNavigate();
   const [blog, setBlog] = useState(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    if (!id) return; 
+    if (!id) return;
     const fetchBlog = async () => {
       try {
         const res = await fetch(`http://localhost:5001/api/blogs/${id}`);
@@ -83,12 +83,20 @@ const BlogDetailPage = () => {
       <div className="blog-main">
         <article className="blog-article">
           {blog?.sections?.map((sec, i) => (
-            <section key={i} className="blog-section">
-              <h2 className="blog-section-title">{sec.title}</h2>
-              <p className="blog-section-text">{sec.text}</p>
-              {sec.image && <img src={sec.image} alt={sec.title} className="blog-section-img" />}
-            </section>
+            <article
+              key={i}
+              className={`blog-article ${i % 2 !== 0 ? 'reverse' : ''}`} 
+            >
+              <div className="blog-img">
+                {sec.image && <img src={sec.image} alt={sec.title} />}
+              </div>
+              <div className="blog-text">
+                <h2>{sec.title}</h2>
+                <p>{sec.text}</p>
+              </div>
+            </article>
           ))}
+
 
           {blog?.quote && (
             <div className="blog-quote">

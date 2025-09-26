@@ -36,101 +36,115 @@ export default function NewItinerary() {
   };
 
   return (
-    <div className="page-wrapper">
-    <Navbar fixed={true} />
-    <br/>
-    <br/>
-    <h1 className="customize-title">Make your own Itinerary</h1>
-    <p>Tailor your travel experience to your preferences</p>
-    <div className="customize-container">
-      <div className="customize-wrapper">
-        {/* Left - Form */}
-        <form className="customize-form" onSubmit={handleSubmit}>
-          <label>
-            Select Region:
-            <select name="region" value={formData.region} onChange={handleChange}>
-              <option value="">-- Choose Region --</option>
-              <option value="North India">North India</option>
-              <option value="South India">South India</option>
-              <option value="West India">West India</option>
-              <option value="East India">East India</option>
-            </select>
-          </label>
+    <div className="new-itinerary-page">
+      <Navbar fixed={true} />
+      <br/>
+      <br/>
+      <h1 className="new-itinerary-title">Make your own Itinerary</h1>
+      <p className="new-itinerary-subtitle">Tailor your travel experience to your preferences</p>
 
-          <label>
-            Number of People:
-            <input
-              type="number"
-              name="people"
-              min="1"
-              max="10"
-              value={formData.people}
-              onChange={handleChange}
-            />
-          </label>
+      <div className="new-itinerary-container">
+        <div className="new-itinerary-wrapper">
+          
+          {/* Left - Form */}
+          <form className="new-itinerary-form" onSubmit={handleSubmit}>
+            <label className="new-itinerary-label">
+              Select Region:
+              <select
+                name="region"
+                value={formData.region}
+                onChange={handleChange}
+                className="new-itinerary-select"
+              >
+                <option value="">-- Choose Region --</option>
+                <option value="North India">North India</option>
+                <option value="South India">South India</option>
+                <option value="West India">West India</option>
+                <option value="East India">East India</option>
+              </select>
+            </label>
 
-          <label>
-            Budget (₹):
-            <input
-              type="text"
-              name="budget"
-              value={formData.budget}
-              onChange={handleChange}
-              placeholder="e.g., 40,000"
-            />
-          </label>
+            <label className="new-itinerary-label">
+              Number of People:
+              <input
+                type="number"
+                name="people"
+                min="1"
+                max="10"
+                value={formData.people}
+                onChange={handleChange}
+                className="new-itinerary-input"
+              />
+            </label>
 
-          <label>
-            Start Date:
-            <input
-              type="date"
-              name="startDate"
-              value={formData.startDate}
-              onChange={handleChange}
-            />
-          </label>
+            <label className="new-itinerary-label">
+              Budget (₹):
+              <input
+                type="text"
+                name="budget"
+                value={formData.budget}
+                onChange={handleChange}
+                placeholder="e.g., 40,000"
+                className="new-itinerary-input"
+              />
+            </label>
 
-          <label>
-            End Date:
-            <input
-              type="date"
-              name="endDate"
-              value={formData.endDate}
-              onChange={handleChange}
-            />
-          </label>
+            <label className="new-itinerary-label">
+              Start Date:
+              <input
+                type="date"
+                name="startDate"
+                value={formData.startDate}
+                onChange={handleChange}
+                className="new-itinerary-input"
+              />
+            </label>
 
-          <fieldset>
-            <legend>Choose Interests:</legend>
-            <div className="interests">
-              {interestsList.map((item) => (
-                <label key={item} className="interest-option">
-                  <input
-                    type="checkbox"
-                    checked={formData.interests.includes(item)}
-                    onChange={() => handleCheckbox(item)}
-                  />
-                  {item}
-                </label>
-              ))}
-            </div>
-          </fieldset>
+            <label className="new-itinerary-label">
+              End Date:
+              <input
+                type="date"
+                name="endDate"
+                value={formData.endDate}
+                onChange={handleChange}
+                className="new-itinerary-input"
+              />
+            </label>
 
-          <button type="submit" className="submit-btn">Save Customization</button>
-        </form>
+            <fieldset className="new-itinerary-fieldset">
+              <legend className="new-itinerary-legend">Choose Interests:</legend>
+              <div className="new-itinerary-interests">
+                {interestsList.map((item) => (
+                  <label key={item} className="new-itinerary-interest-option">
+                    <input
+                      type="checkbox"
+                      checked={formData.interests.includes(item)}
+                      onChange={() => handleCheckbox(item)}
+                    />
+                    {item}
+                  </label>
+                ))}
+              </div>
+            </fieldset>
 
-        {/* Right - Preview */}
-        <div className="preview-card">
-          <h2>Your Selection</h2>
-          <p><b>Region:</b> {formData.region || "Not selected"}</p>
-          <p><b>People:</b> {formData.people}</p>
-          <p><b>Budget:</b> {formData.budget || "Not set"}</p>
-          <p><b>Dates:</b> {formData.startDate || "?"} → {formData.endDate || "?"}</p>
-          <p><b>Interests:</b> {formData.interests.length > 0 ? formData.interests.join(", ") : "None"}</p>
+            <button type="submit" className="new-itinerary-submit-btn">
+              Save Customization
+            </button>
+          </form>
+
+          {/* Right - Preview */}
+          <div className="new-itinerary-preview-card">
+            <h2 className="new-itinerary-preview-title">Your Selection</h2>
+            <p><b>Region:</b> {formData.region || "Not selected"}</p>
+            <p><b>People:</b> {formData.people}</p>
+            <p><b>Budget:</b> {formData.budget || "Not set"}</p>
+            <p><b>Dates:</b> {formData.startDate || "?"} → {formData.endDate || "?"}</p>
+            <p><b>Interests:</b> {formData.interests.length > 0 ? formData.interests.join(", ") : "None"}</p>
+          </div>
+
         </div>
       </div>
-    </div>
-    <Footer />
+      <Footer />
     </div>
   );
 }
