@@ -35,7 +35,13 @@ const HeritageSection = () => {
         <p className="heritage-section-subtext">
           Explore handpicked blogs that unveil the art, culture, and history shaping India’s heritage.
         </p>
-        <button className="heritage-section-discover-btn">Discover More</button>
+        <button
+  className="heritage-section-discover-btn"
+  onClick={() => navigate("/discover")}
+>
+  Discover More
+</button>
+
       </div>
 
 

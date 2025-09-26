@@ -112,7 +112,7 @@ const monuments = [
         architectureStyle: "Kalinga",
         dynasty: "Eastern Ganga Dynasty",
         location: { state: "Odisha", city: "Konark", coordinates: { lat: 19.8876, lng: 86.0945 } },
-        imageUrl: "https://images.pexels.com/photos/29065084/pexels-photo-29065084.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+        imageUrl: "https://images.pexels.com/photos/6040175/pexels-photo-6040175.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
         model3DUrl: "/3d/sun-temple-konark.glb",
         filters: {
             era: "13th century",

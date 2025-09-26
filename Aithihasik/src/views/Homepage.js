@@ -1,4 +1,5 @@
 import React, { useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import bg1 from "../images/Bg1.jpeg";
 import HeroSection from "../components/HeroSection";
 import Navbar from "../components/HomeNavbar";
@@ -71,7 +72,7 @@ const Homepage = () => {
   }, []);
 
 
-
+  const navigate = useNavigate();
   const featuredItems = [
     { category: "temple", title: "Brihadeeswarar Temple", siteId: "brihadeeswarar-temple", content: "Chola-era temple in Thanjavur dedicated to Lord Shiva.", src: "https://images.pexels.com/photos/28464755/pexels-photo-28464755.jpeg?auto=compress&cs=tinysrgb&w=1600" },
     { category: "temple", title: "Thirunandikkara Cave Temple", siteId: "thirunandikkara-cave-temple", content: "Ancient 8th–9th century Pallava cave temple in Kanyakumari, historically significant.", src: Blog5 },
@@ -106,7 +107,10 @@ const Homepage = () => {
           <p className="heritage-subtext">
             Explore the timeless beauty and cultural legacy of India's heritage.
           </p>
-          <button className="discover-btn">Discover More</button>
+          <button className="discover-btn" onClick={() => navigate("/discover1")}>
+            Discover More
+          </button>
+
         </div>
 
         <div className="carousel-container">

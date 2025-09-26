@@ -46,8 +46,81 @@ const blogs = [
     ]
   },
   {
+    siteId: "konark-sun-temple",
+    heroImage: "https://images.pexels.com/photos/6040175/pexels-photo-6040175.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    tags: ["Odisha", "Sun Temple", "UNESCO"],
+    title: "Marvels of Konark Sun Temple",
+    summary: "Explore the architectural grandeur of Konark Sun Temple.",
+    author: "Anshul Saxena",
+    date: "2025-09-25",
+    readTime: "6 min read",
+    sections: [
+      { title: "Introduction", text: "Built in 13th century, Konark Sun Temple is a UNESCO World Heritage Site.", image: "https://via.placeholder.com/800x400?text=Konark+1" },
+      { title: "Chariot Architecture", text: "The temple is designed as a gigantic chariot of the Sun God.", image: "https://via.placeholder.com/800x400?text=Konark+2" }
+    ],
+    quote: { text: "Every stone tells a story.", author: "Unknown" },
+    gallery: [
+      { src: "https://via.placeholder.com/400x300?text=Konark+Gallery+1", caption: "Sun Dial" }
+    ],
+    authorInfo: { name: "Anshul Saxena", avatar: "https://via.placeholder.com/100", bio: "Travel blogger & cultural explorer." },
+    related: [
+      { title: "Puri Jagannath Temple", summary: "Famous temple nearby Konark.", image: "https://via.placeholder.com/80" }
+    ]
+  },
+  // Jagannath Temple Blog 2
+  {
+    siteId: "jagannath-temple-puri",
+    heroImage: "https://images.pexels.com/photos/33439495/pexels-photo-33439495.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    tags: ["Spirituality", "Festivals", "Odisha"],
+    title: "Rath Yatra: The Grand Chariot Festival",
+    summary: "Experience the grandeur and devotion during the annual Rath Yatra at Jagannath Temple.",
+    author: "Ravi Mehta",
+    date: "2025-09-21",
+    readTime: "7 min read",
+    sections: [
+      { title: "Preparations for the Festival", text: "Months of planning go into constructing the giant chariots and organizing the event.", image: "https://via.placeholder.com/800x400?text=Rath+Preparation" },
+      { title: "The Chariot Procession", text: "Devotees pull the massive chariots through the streets of Puri with fervent enthusiasm.", image: "https://via.placeholder.com/800x400?text=Rath+Procession" },
+      { title: "Cultural Significance", text: "Rath Yatra symbolizes the journey of Lord Jagannath with his siblings, embodying devotion and unity.", image: "https://via.placeholder.com/800x400?text=Rath+Significance" }
+    ],
+    quote: { text: "Faith moves hearts and pulls chariots.", author: "Anonymous" },
+    gallery: [
+      { src: "https://via.placeholder.com/400x300?text=Rath+Yatra+1", caption: "Devotees Pulling Chariot" },
+      { src: "https://via.placeholder.com/400x300?text=Rath+Yatra+2", caption: "Temple Decorations" }
+    ],
+    authorInfo: { name: "Ravi Mehta", avatar: "https://via.placeholder.com/100", bio: "Travel writer and festival enthusiast." },
+    related: [
+      { title: "Puri Jagannath Temple History", summary: "Learn more about its origins.", image: "https://via.placeholder.com/80" },
+      { title: "Konark Sun Temple", summary: "Another UNESCO heritage site in Odisha.", image: "https://via.placeholder.com/80" }
+    ]
+  },
+   {
+    siteId: "jama-masjid-delhi",
+    heroImage: "https://images.pexels.com/photos/3624566/pexels-photo-3624566.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    tags: ["Delhi", "Mosque", "Heritage"],
+    title: "Jama Masjid: The Grandeur of Mughal Architecture",
+    summary: "Discover the architectural brilliance and history of Delhi's iconic Jama Masjid.",
+    author: "Sameer Khan",
+    date: "2025-09-26",
+    readTime: "6 min read",
+    sections: [
+      { title: "Historical Background", text: "Built by Emperor Shah Jahan between 1644-1656, Jama Masjid is one of India’s largest mosques, showcasing Mughal artistry.", image: "https://via.placeholder.com/800x400?text=Jama+Masjid+History" },
+      { title: "Architectural Features", text: "The mosque features three domes, two tall minarets, and red sandstone with white marble inlays.", image: "https://via.placeholder.com/800x400?text=Jama+Masjid+Architecture" },
+      { title: "Cultural Importance", text: "Jama Masjid is not only a place of worship but also a cultural landmark attracting tourists and pilgrims from across the world.", image: "https://via.placeholder.com/800x400?text=Cultural+Importance" }
+    ],
+    quote: { text: "A symbol of faith, devotion, and Mughal grandeur.", author: "Anonymous" },
+    gallery: [
+      { src: "https://via.placeholder.com/400x300?text=Jama+Masjid+Gallery+1", caption: "Main Courtyard" },
+      { src: "https://via.placeholder.com/400x300?text=Jama+Masjid+Gallery+2", caption: "Minarets View" }
+    ],
+    authorInfo: { name: "Sameer Khan", avatar: "https://via.placeholder.com/100", bio: "Architectural historian and travel writer." },
+    related: [
+      { title: "Red Fort", summary: "Historic Mughal fort nearby.", image: "https://via.placeholder.com/80" },
+      { title: "Chandni Chowk", summary: "Historic market adjacent to Jama Masjid.", image: "https://via.placeholder.com/80" }
+    ]
+  },
+  {
     siteId: "humayun-tomb",
-    heroImage: "https://via.placeholder.com/1200x600?text=Humayun+Tomb+2",
+    heroImage: "https://images.pexels.com/photos/33848349/pexels-photo-33848349.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Heritage", "Tourism", "Delhi"],
     title: "A Guide to Visiting Humayun's Tomb",
     summary: "Everything you need to know before visiting Humayun's Tomb.",
@@ -68,57 +141,10 @@ const blogs = [
       { title: "India Gate", summary: "A landmark war memorial.", image: "https://via.placeholder.com/80" }
     ]
   },
-  {
-    siteId: "humayun-tomb",
-    heroImage: "https://via.placeholder.com/1200x600?text=Humayun+Tomb+3",
-    tags: ["Photography", "Monuments", "History"],
-    title: "Photographing Humayun's Tomb: Tips and Tricks",
-    summary: "Capture the grandeur of Humayun's Tomb with these photography tips.",
-    author: "Neha Singh",
-    date: "2025-09-22",
-    readTime: "5 min read",
-    sections: [
-      { title: "Angles & Perspectives", text: "Try shooting from the gardens to capture symmetry.", image: "https://via.placeholder.com/800x400?text=Photography+1" },
-      { title: "Lighting", text: "Golden hour provides the best lighting for your photos.", image: "https://via.placeholder.com/800x400?text=Photography+2" }
-    ],
-    quote: { text: "Photography is the story I fail to put into words.", author: "Destin Sparks" },
-    gallery: [
-      { src: "https://via.placeholder.com/400x300?text=Humayun+Gallery+4", caption: "Sunset View" }
-    ],
-    authorInfo: { name: "Neha Singh", avatar: "https://via.placeholder.com/100", bio: "Professional travel photographer." },
-    related: [
-      { title: "Lotus Temple", summary: "Modern architectural marvel in Delhi.", image: "https://via.placeholder.com/80" },
-      { title: "Jama Masjid", summary: "Historic mosque in Old Delhi.", image: "https://via.placeholder.com/80" }
-    ]
-  },
-
-  // Konark Sun Temple (3 blogs)
-  {
-    siteId: "konark-sun-temple",
-    heroImage: "https://via.placeholder.com/1200x600?text=Konark+Sun+Temple",
-    tags: ["Odisha", "Sun Temple", "UNESCO"],
-    title: "Marvels of Konark Sun Temple",
-    summary: "Explore the architectural grandeur of Konark Sun Temple.",
-    author: "Anshul Saxena",
-    date: "2025-09-25",
-    readTime: "6 min read",
-    sections: [
-      { title: "Introduction", text: "Built in 13th century, Konark Sun Temple is a UNESCO World Heritage Site.", image: "https://via.placeholder.com/800x400?text=Konark+1" },
-      { title: "Chariot Architecture", text: "The temple is designed as a gigantic chariot of the Sun God.", image: "https://via.placeholder.com/800x400?text=Konark+2" }
-    ],
-    quote: { text: "Every stone tells a story.", author: "Unknown" },
-    gallery: [
-      { src: "https://via.placeholder.com/400x300?text=Konark+Gallery+1", caption: "Sun Dial" }
-    ],
-    authorInfo: { name: "Anshul Saxena", avatar: "https://via.placeholder.com/100", bio: "Travel blogger & cultural explorer." },
-    related: [
-      { title: "Puri Jagannath Temple", summary: "Famous temple nearby Konark.", image: "https://via.placeholder.com/80" }
-    ]
-  },
   // Konark Sun Temple Blog 2
   {
     siteId: "konark-sun-temple",
-    heroImage: "https://via.placeholder.com/1200x600?text=Konark+Sun+Temple+2",
+    heroImage: "https://images.pexels.com/photos/1721747/pexels-photo-1721747.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Odisha", "History", "Heritage"],
     title: "The History Behind Konark Sun Temple",
     summary: "Learn about the legends, kings, and stories behind Konark Sun Temple.",
@@ -145,7 +171,7 @@ const blogs = [
   // Konark Sun Temple Blog 3
   {
     siteId: "konark-sun-temple",
-    heroImage: "https://via.placeholder.com/1200x600?text=Konark+Sun+Temple+3",
+    heroImage: "https://images.pexels.com/photos/11404493/pexels-photo-11404493.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Architecture", "Art", "Sculpture"],
     title: "Architectural Wonders of Konark Sun Temple",
     summary: "Dive deep into the intricate carvings, sculptures, and chariot design of Konark Sun Temple.",
@@ -171,7 +197,7 @@ const blogs = [
   // Jagannath Temple Blog 1
   {
     siteId: "jagannath-temple-puri",
-    heroImage: "https://via.placeholder.com/1200x600?text=Jagannath+Temple+1",
+    heroImage: "https://images.pexels.com/photos/33483173/pexels-photo-33483173.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Odisha", "Pilgrimage", "Culture"],
     title: "Exploring the Sacred Jagannath Temple",
     summary: "Discover the spiritual significance and history of Jagannath Temple in Puri.",
@@ -195,37 +221,10 @@ const blogs = [
     ]
   },
 
-  // Jagannath Temple Blog 2
-  {
-    siteId: "jagannath-temple-puri",
-    heroImage: "https://via.placeholder.com/1200x600?text=Jagannath+Temple+2",
-    tags: ["Spirituality", "Festivals", "Odisha"],
-    title: "Rath Yatra: The Grand Chariot Festival",
-    summary: "Experience the grandeur and devotion during the annual Rath Yatra at Jagannath Temple.",
-    author: "Ravi Mehta",
-    date: "2025-09-21",
-    readTime: "7 min read",
-    sections: [
-      { title: "Preparations for the Festival", text: "Months of planning go into constructing the giant chariots and organizing the event.", image: "https://via.placeholder.com/800x400?text=Rath+Preparation" },
-      { title: "The Chariot Procession", text: "Devotees pull the massive chariots through the streets of Puri with fervent enthusiasm.", image: "https://via.placeholder.com/800x400?text=Rath+Procession" },
-      { title: "Cultural Significance", text: "Rath Yatra symbolizes the journey of Lord Jagannath with his siblings, embodying devotion and unity.", image: "https://via.placeholder.com/800x400?text=Rath+Significance" }
-    ],
-    quote: { text: "Faith moves hearts and pulls chariots.", author: "Anonymous" },
-    gallery: [
-      { src: "https://via.placeholder.com/400x300?text=Rath+Yatra+1", caption: "Devotees Pulling Chariot" },
-      { src: "https://via.placeholder.com/400x300?text=Rath+Yatra+2", caption: "Temple Decorations" }
-    ],
-    authorInfo: { name: "Ravi Mehta", avatar: "https://via.placeholder.com/100", bio: "Travel writer and festival enthusiast." },
-    related: [
-      { title: "Puri Jagannath Temple History", summary: "Learn more about its origins.", image: "https://via.placeholder.com/80" },
-      { title: "Konark Sun Temple", summary: "Another UNESCO heritage site in Odisha.", image: "https://via.placeholder.com/80" }
-    ]
-  },
-
   // Jagannath Temple Blog 3
   {
     siteId: "jagannath-temple-puri",
-    heroImage: "https://via.placeholder.com/1200x600?text=Jagannath+Temple+3",
+    heroImage: "https://images.pexels.com/photos/33452542/pexels-photo-33452542.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Pilgrimage", "Tradition", "Odisha"],
     title: "Architecture and Spirituality of Jagannath Temple",
     summary: "A detailed look at the temple's architecture and spiritual essence that attracts millions.",
@@ -248,10 +247,33 @@ const blogs = [
       { title: "Konark Sun Temple", summary: "Explore nearby heritage sites.", image: "https://via.placeholder.com/80" }
     ]
   },
+  {
+    siteId: "humayun-tomb",
+    heroImage: "https://images.pexels.com/photos/11310602/pexels-photo-11310602.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    tags: ["Photography", "Monuments", "History"],
+    title: "Photographing Humayun's Tomb: Tips and Tricks",
+    summary: "Capture the grandeur of Humayun's Tomb with these photography tips.",
+    author: "Neha Singh",
+    date: "2025-09-22",
+    readTime: "5 min read",
+    sections: [
+      { title: "Angles & Perspectives", text: "Try shooting from the gardens to capture symmetry.", image: "https://via.placeholder.com/800x400?text=Photography+1" },
+      { title: "Lighting", text: "Golden hour provides the best lighting for your photos.", image: "https://via.placeholder.com/800x400?text=Photography+2" }
+    ],
+    quote: { text: "Photography is the story I fail to put into words.", author: "Destin Sparks" },
+    gallery: [
+      { src: "https://via.placeholder.com/400x300?text=Humayun+Gallery+4", caption: "Sunset View" }
+    ],
+    authorInfo: { name: "Neha Singh", avatar: "https://via.placeholder.com/100", bio: "Professional travel photographer." },
+    related: [
+      { title: "Lotus Temple", summary: "Modern architectural marvel in Delhi.", image: "https://via.placeholder.com/80" },
+      { title: "Jama Masjid", summary: "Historic mosque in Old Delhi.", image: "https://via.placeholder.com/80" }
+    ]
+  },
   // Qutub Minar Blog 1
   {
     siteId: "qutub-minar-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=Qutub+Minar+1",
+    heroImage: "https://images.pexels.com/photos/16063809/pexels-photo-16063809.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Heritage", "Architecture"],
     title: "The Magnificent Qutub Minar: Delhi's Iconic Tower",
     summary: "Discover the history and architectural marvels of Qutub Minar, a UNESCO World Heritage Site.",
@@ -275,37 +297,10 @@ const blogs = [
     ]
   },
 
-  // Qutub Minar Blog 2
-  {
-    siteId: "qutub-minar-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=Qutub+Minar+2",
-    tags: ["Delhi", "Tourism", "UNESCO"],
-    title: "Exploring the Qutub Minar Complex",
-    summary: "A detailed guide to the Qutub Minar complex and its fascinating monuments.",
-    author: "Sanya Kapoor",
-    date: "2025-09-24",
-    readTime: "7 min read",
-    sections: [
-      { title: "The Tower Structure", text: "Qutub Minar has five distinct storeys, each with a balcony and decorated with Quranic verses.", image: "https://via.placeholder.com/800x400?text=Qutub+Tower" },
-      { title: "Nearby Monuments", text: "The complex includes Quwwat-ul-Islam Mosque, Alai Darwaza, and several tombs, reflecting rich Indo-Islamic artistry.", image: "https://via.placeholder.com/800x400?text=Qutub+Monuments" },
-      { title: "Visiting Tips", text: "Best times to visit, entry rules, and photography tips to make the most of your trip.", image: "https://via.placeholder.com/800x400?text=Visiting+Tips" }
-    ],
-    quote: { text: "Every stone has a story, every arch whispers history.", author: "Anonymous" },
-    gallery: [
-      { src: "https://via.placeholder.com/400x300?text=Qutub+Gallery+3", caption: "Qutub Minar Entrance" },
-      { src: "https://via.placeholder.com/400x300?text=Qutub+Gallery+4", caption: "Alai Darwaza Arch" }
-    ],
-    authorInfo: { name: "Sanya Kapoor", avatar: "https://via.placeholder.com/100", bio: "Travel writer and cultural explorer." },
-    related: [
-      { title: "Humayun's Tomb", summary: "Historical tomb in Delhi.", image: "https://via.placeholder.com/80" },
-      { title: "Red Fort", summary: "Iconic Mughal fort in Delhi.", image: "https://via.placeholder.com/80" }
-    ]
-  },
-
   // Qutub Minar Blog 3
   {
     siteId: "qutub-minar-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=Qutub+Minar+3",
+    heroImage: "https://images.pexels.com/photos/16063809/pexels-photo-16063809.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Heritage", "Delhi", "Monuments"],
     title: "Architectural Wonders of Qutub Minar",
     summary: "Exploring the artistic and architectural brilliance of Qutub Minar and its surroundings.",
@@ -331,7 +326,7 @@ const blogs = [
   // India Gate Blog 1
   {
     siteId: "india-gate-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=India+Gate+1",
+    heroImage: "https://images.pexels.com/photos/789750/pexels-photo-789750.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Monument", "Heritage"],
     title: "India Gate: A Tribute to Fallen Soldiers",
     summary: "Explore the history and significance of India Gate, Delhi’s iconic war memorial.",
@@ -358,7 +353,7 @@ const blogs = [
   // India Gate Blog 2
   {
     siteId: "india-gate-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=India+Gate+2",
+    heroImage: "https://images.pexels.com/photos/27196587/pexels-photo-27196587.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Tourism", "War Memorial"],
     title: "Visiting India Gate: Everything You Need to Know",
     summary: "A comprehensive guide for tourists visiting India Gate, Delhi.",
@@ -381,11 +376,35 @@ const blogs = [
       { title: "Rajpath", summary: "Central avenue connecting India Gate to Rashtrapati Bhavan.", image: "https://via.placeholder.com/80" }
     ]
   },
-
+{
+    siteId: "qutub-minar-delhi",
+    heroImage: "https://images.pexels.com/photos/30254900/pexels-photo-30254900.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    tags: ["Delhi", "Tourism", "UNESCO"],
+    title: "Exploring the Qutub Minar Complex",
+    summary: "A detailed guide to the Qutub Minar complex and its fascinating monuments.",
+    author: "Sanya Kapoor",
+    date: "2025-09-24",
+    readTime: "7 min read",
+    sections: [
+      { title: "The Tower Structure", text: "Qutub Minar has five distinct storeys, each with a balcony and decorated with Quranic verses.", image: "https://via.placeholder.com/800x400?text=Qutub+Tower" },
+      { title: "Nearby Monuments", text: "The complex includes Quwwat-ul-Islam Mosque, Alai Darwaza, and several tombs, reflecting rich Indo-Islamic artistry.", image: "https://via.placeholder.com/800x400?text=Qutub+Monuments" },
+      { title: "Visiting Tips", text: "Best times to visit, entry rules, and photography tips to make the most of your trip.", image: "https://via.placeholder.com/800x400?text=Visiting+Tips" }
+    ],
+    quote: { text: "Every stone has a story, every arch whispers history.", author: "Anonymous" },
+    gallery: [
+      { src: "https://via.placeholder.com/400x300?text=Qutub+Gallery+3", caption: "Qutub Minar Entrance" },
+      { src: "https://via.placeholder.com/400x300?text=Qutub+Gallery+4", caption: "Alai Darwaza Arch" }
+    ],
+    authorInfo: { name: "Sanya Kapoor", avatar: "https://via.placeholder.com/100", bio: "Travel writer and cultural explorer." },
+    related: [
+      { title: "Humayun's Tomb", summary: "Historical tomb in Delhi.", image: "https://via.placeholder.com/80" },
+      { title: "Red Fort", summary: "Iconic Mughal fort in Delhi.", image: "https://via.placeholder.com/80" }
+    ]
+  },
   // India Gate Blog 3
   {
     siteId: "india-gate-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=India+Gate+3",
+    heroImage: "https://images.pexels.com/photos/19927022/pexels-photo-19927022.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Heritage", "Delhi", "Monuments"],
     title: "Architectural and Cultural Significance of India Gate",
     summary: "Unraveling the design, symbolism, and cultural importance of India Gate.",
@@ -408,37 +427,11 @@ const blogs = [
       { title: "Red Fort", summary: "Historic Mughal fort.", image: "https://via.placeholder.com/80" }
     ]
   },
-  // Jama Masjid Blog 1
-  {
-    siteId: "jama-masjid-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=Jama+Masjid+1",
-    tags: ["Delhi", "Mosque", "Heritage"],
-    title: "Jama Masjid: The Grandeur of Mughal Architecture",
-    summary: "Discover the architectural brilliance and history of Delhi's iconic Jama Masjid.",
-    author: "Sameer Khan",
-    date: "2025-09-26",
-    readTime: "6 min read",
-    sections: [
-      { title: "Historical Background", text: "Built by Emperor Shah Jahan between 1644-1656, Jama Masjid is one of India’s largest mosques, showcasing Mughal artistry.", image: "https://via.placeholder.com/800x400?text=Jama+Masjid+History" },
-      { title: "Architectural Features", text: "The mosque features three domes, two tall minarets, and red sandstone with white marble inlays.", image: "https://via.placeholder.com/800x400?text=Jama+Masjid+Architecture" },
-      { title: "Cultural Importance", text: "Jama Masjid is not only a place of worship but also a cultural landmark attracting tourists and pilgrims from across the world.", image: "https://via.placeholder.com/800x400?text=Cultural+Importance" }
-    ],
-    quote: { text: "A symbol of faith, devotion, and Mughal grandeur.", author: "Anonymous" },
-    gallery: [
-      { src: "https://via.placeholder.com/400x300?text=Jama+Masjid+Gallery+1", caption: "Main Courtyard" },
-      { src: "https://via.placeholder.com/400x300?text=Jama+Masjid+Gallery+2", caption: "Minarets View" }
-    ],
-    authorInfo: { name: "Sameer Khan", avatar: "https://via.placeholder.com/100", bio: "Architectural historian and travel writer." },
-    related: [
-      { title: "Red Fort", summary: "Historic Mughal fort nearby.", image: "https://via.placeholder.com/80" },
-      { title: "Chandni Chowk", summary: "Historic market adjacent to Jama Masjid.", image: "https://via.placeholder.com/80" }
-    ]
-  },
 
   // Jama Masjid Blog 2
   {
     siteId: "jama-masjid-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=Jama+Masjid+2",
+    heroImage: "https://images.pexels.com/photos/11974152/pexels-photo-11974152.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Tourism", "Mosque"],
     title: "Exploring Jama Masjid: Tips for Visitors",
     summary: "A complete visitor’s guide to India’s largest mosque, Jama Masjid.",
@@ -465,7 +458,7 @@ const blogs = [
   // Jama Masjid Blog 3
   {
     siteId: "jama-masjid-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=Jama+Masjid+3",
+    heroImage: "https://images.pexels.com/photos/4625536/pexels-photo-4625536.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Heritage", "Delhi", "Architecture"],
     title: "Jama Masjid: Architectural Marvel of Old Delhi",
     summary: "Delve into the design, history, and spiritual aura of Jama Masjid.",
@@ -491,7 +484,7 @@ const blogs = [
   // Lodhi Garden Blog 1
   {
     siteId: "lodhi-garden-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=Lodhi+Garden+1",
+    heroImage: "https://images.pexels.com/photos/5200852/pexels-photo-5200852.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Garden", "Heritage"],
     title: "Lodhi Garden: A Walk Through History",
     summary: "Explore the serene Lodhi Garden and its Mughal-era tombs in the heart of Delhi.",
@@ -518,7 +511,7 @@ const blogs = [
   // Lodhi Garden Blog 2
   {
     siteId: "lodhi-garden-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=Lodhi+Garden+2",
+    heroImage: "https://images.pexels.com/photos/17087729/pexels-photo-17087729.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Heritage", "Leisure"],
     title: "Lodhi Garden: A Photographer’s Paradise",
     summary: "Tips and spots for capturing stunning photographs in Lodhi Garden.",
@@ -545,7 +538,7 @@ const blogs = [
   // Lodhi Garden Blog 3
   {
     siteId: "lodhi-garden-delhi",
-    heroImage: "https://via.placeholder.com/1200x600?text=Lodhi+Garden+3",
+    heroImage: "https://images.pexels.com/photos/16973482/pexels-photo-16973482.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "History", "Nature"],
     title: "Lodhi Garden: A Serene Retreat in Delhi",
     summary: "Discover how Lodhi Garden combines heritage and leisure in the capital city.",
@@ -571,7 +564,7 @@ const blogs = [
   // Rani ki Vav Blog 1
   {
     siteId: "rani-ki-vav",
-    heroImage: "https://via.placeholder.com/1200x600?text=Rani+ki+Vav+1",
+    heroImage: "https://images.pexels.com/photos/161808/pexels-photo-161808.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Gujarat", "Heritage", "UNESCO"],
     title: "Rani ki Vav: Step into History",
     summary: "Explore the intricately carved stepwell of Patan, a UNESCO World Heritage site.",
@@ -598,7 +591,7 @@ const blogs = [
   // Rani ki Vav Blog 2
   {
     siteId: "rani-ki-vav",
-    heroImage: "https://via.placeholder.com/1200x600?text=Rani+ki+Vav+2",
+    heroImage: "https://images.pexels.com/photos/18330503/pexels-photo-18330503.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Gujarat", "UNESCO", "Architecture"],
     title: "Exploring the Depths of Rani ki Vav",
     summary: "An in-depth look at the seven levels of this architectural masterpiece.",
@@ -625,7 +618,7 @@ const blogs = [
   // Rani ki Vav Blog 3
   {
     siteId: "rani-ki-vav",
-    heroImage: "https://via.placeholder.com/1200x600?text=Rani+ki+Vav+3",
+    heroImage: "https://images.pexels.com/photos/19098729/pexels-photo-19098729.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Stepwell", "Heritage", "Gujarat"],
     title: "Rani ki Vav: Architectural Wonder of India",
     summary: "Discover the architectural brilliance and historical importance of Rani ki Vav.",
@@ -651,7 +644,7 @@ const blogs = [
   // Safdarjung Tomb Blog 1
   {
     siteId: "safdarjung-tomb",
-    heroImage: "https://via.placeholder.com/1200x600?text=Safdarjung+Tomb+1",
+    heroImage: "https://images.pexels.com/photos/2792601/pexels-photo-2792601.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Mughal", "Heritage"],
     title: "Exploring Safdarjung Tomb: Mughal Elegance",
     summary: "Discover the ornate architecture and serene gardens of Safdarjung Tomb in Delhi.",
@@ -678,7 +671,7 @@ const blogs = [
   // Safdarjung Tomb Blog 2
   {
     siteId: "safdarjung-tomb",
-    heroImage: "https://via.placeholder.com/1200x600?text=Safdarjung+Tomb+2",
+    heroImage: "https://images.pexels.com/photos/1007427/pexels-photo-1007427.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Mughal", "Architecture"],
     title: "A Walk Through Safdarjung Tomb",
     summary: "Step into the grandeur of one of Delhi's last Mughal mausoleums.",
@@ -705,7 +698,7 @@ const blogs = [
   // Safdarjung Tomb Blog 3
   {
     siteId: "safdarjung-tomb",
-    heroImage: "https://via.placeholder.com/1200x600?text=Safdarjung+Tomb+3",
+    heroImage: "https://images.pexels.com/photos/2299338/pexels-photo-2299338.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Heritage", "Tourism"],
     title: "Safdarjung Tomb: A Mughal Masterpiece",
     summary: "Learn about the grandeur, art, and history of Safdarjung Tomb.",
@@ -731,7 +724,7 @@ const blogs = [
   // Brihadeeshwara Temple Blog 1
   {
     siteId: "brihadeeshwara-temple",
-    heroImage: "https://via.placeholder.com/1200x600?text=Brihadeeshwara+Temple+1",
+    heroImage: "https://images.pexels.com/photos/13294869/pexels-photo-13294869.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Thanjavur", "Tamil Nadu", "Chola", "Heritage"],
     title: "Brihadeeshwara Temple: The Magnificent Chola Marvel",
     summary: "Explore the grandeur of Brihadeeshwara Temple, a UNESCO World Heritage site in Thanjavur.",
@@ -758,7 +751,7 @@ const blogs = [
   // Brihadeeshwara Temple Blog 2
   {
     siteId: "brihadeeshwara-temple",
-    heroImage: "https://via.placeholder.com/1200x600?text=Brihadeeshwara+Temple+2",
+    heroImage: "https://i.postimg.cc/Y90FVwZF/temp-Imagez-YEveu.avif?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Thanjavur", "Chola", "Temple Architecture"],
     title: "A Journey Through Brihadeeshwara Temple",
     summary: "Step into the legacy of the Cholas by exploring the grandeur and art of Brihadeeshwara Temple.",
@@ -785,7 +778,7 @@ const blogs = [
   // Brihadeeshwara Temple Blog 3
   {
     siteId: "brihadeeshwara-temple",
-    heroImage: "https://via.placeholder.com/1200x600?text=Brihadeeshwara+Temple+3",
+    heroImage: "https://images.pexels.com/photos/28464755/pexels-photo-28464755.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Dravidian", "Heritage", "Thanjavur"],
     title: "Brihadeeshwara Temple: A Glimpse into Chola Grandeur",
     summary: "Discover the rich history, art, and cultural significance of Brihadeeshwara Temple.",
@@ -811,7 +804,7 @@ const blogs = [
   // Badrinath Temple Blog 1
   {
     siteId: "badrinath-temple",
-    heroImage: "https://via.placeholder.com/1200x600?text=Badrinath+Temple+1",
+    heroImage: "https://images.pexels.com/photos/19019326/pexels-photo-19019326.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Uttarakhand", "Himalayas", "Pilgrimage", "Hinduism"],
     title: "Badrinath Temple: The Abode of Lord Vishnu",
     summary: "Explore the sacred Badrinath Temple nestled in the Garhwal Himalayas, a major pilgrimage site for devotees of Lord Vishnu.",
@@ -838,7 +831,7 @@ const blogs = [
   // Badrinath Temple Blog 2
   {
     siteId: "badrinath-temple",
-    heroImage: "https://via.placeholder.com/1200x600?text=Badrinath+Temple+2",
+    heroImage: "https://images.pexels.com/photos/15017640/pexels-photo-15017640.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Char Dham", "Himalayas", "Spirituality"],
     title: "A Pilgrimage to Badrinath Temple",
     summary: "Discover the spiritual essence and breathtaking surroundings of Badrinath Temple on a journey of devotion and tranquility.",
