@@ -16,6 +16,8 @@ import TempleDetailPage from "./views/TempleDetailPage";
 import MuseumDetailPage from "./views/MuseumDetailPage";
 import FortDetailPage from "./views/FortDetailPage";
 import MonumentDetailPage from "./views/monumentDetail";
+import CustomizePage from "./components/CustomizePage";
+import NewItinerary from "./components/NewItinerary"
 import GujaratPage from "./components/GujaratPage";
 import TamilNaduPage from "./components/TamilNaduPage";
 import AssamPage from "./components/AssamPage";
@@ -39,11 +41,15 @@ function App() {
           <Route path="/arts/mojarto" element={<Mojarto />} />
           <Route path="/arts/warli" element={<WarliPainting />} />
           <Route path="/arts/stone-carvings" element={<StoneCarvings />} />
+          {/*Itinerary view page*/}
           <Route path="/gujarat" element={<GujaratPage />} />
           <Route path="/tamilnadu" element={<TamilNaduPage />} /> 
           <Route path="/assam" element={<AssamPage />} />
           <Route path="/uttarakhand" element={<UttarakhandPage />} />
-
+          {/*New Itinerary page*/}
+          <Route path="/new-itinerary" element={<NewItinerary />} />
+          {/*Itinerary Customize page*/}
+          <Route path="/customize/:state" element={<CustomizePage />} />
           {/* Monument detail */}
           <Route path="/monuments/:siteId" element={<MonumentDetailPage />} />
           <Route path="/temples/:siteId" element={<TempleDetailPage />} />
