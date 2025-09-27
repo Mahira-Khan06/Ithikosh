@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 import "./NewItinerary.css";
+import jsPDF from "jspdf";
+import autoTable from "jspdf-autotable";
 import Navbar from "./navbar";
 import Footer from "./Footer";
 
@@ -30,14 +32,44 @@ export default function NewItinerary() {
   };
 
   const handleSubmit = (e) => {
-    e.preventDefault();
-    alert("Your itinerary has been customized!");
-    console.log(formData);
-  };
+  e.preventDefault();
+  alert("Your itinerary has been saved!");
+  console.log("Itinerary saved:", formData);
+};
+
+  const downloadPDF = (data) => {
+  const doc = new jsPDF();
+
+  // Title
+  doc.setFont("times", "bold");
+  doc.setFontSize(20);
+  doc.text("Your Custom Itinerary", 105, 20, { align: "center" });
+
+  // Table with details
+  doc.setFont("times", "normal");
+  doc.setFontSize(12);
+  autoTable(doc, {
+    startY: 40,
+    head: [["Field", "Details"]],
+    body: [
+      ["Region", data.region || "Not selected"],
+      ["People", data.people || "Not set"],
+      ["Budget", data.budget || "Not set"],
+      ["Dates", `${data.startDate || "?"} → ${data.endDate || "?"}`],
+      ["Interests", data.interests.length > 0 ? data.interests.join(", ") : "None"],
+    ],
+  });
+
+  // Save PDF
+  doc.save("My_Itinerary.pdf");
+};
+
 
   return (
     <div className="new-itinerary-page">
       <Navbar fixed={true} />
+      <br/>
+      <br/>
       <br/>
       <br/>
       <h1 className="new-itinerary-title">Make your own Itinerary</h1>
@@ -140,6 +172,10 @@ export default function NewItinerary() {
             <p><b>Budget:</b> {formData.budget || "Not set"}</p>
             <p><b>Dates:</b> {formData.startDate || "?"} → {formData.endDate || "?"}</p>
             <p><b>Interests:</b> {formData.interests.length > 0 ? formData.interests.join(", ") : "None"}</p>
+            <br/>
+            <button className="download" onClick={() => downloadPDF(formData)}>
+            Download PDF
+            </button>
           </div>
 
         </div>

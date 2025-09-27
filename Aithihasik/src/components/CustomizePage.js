@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
 import "./CustomizePage.css";
+import jsPDF from "jspdf";
+import autoTable from "jspdf-autotable";
 import Navbar from "./navbar";
 import Footer from "./Footer";
 
@@ -51,6 +53,35 @@ const itineraries = {
     endDate: "2025-11-12",
   },
 };
+
+
+const downloadPDF = (item) => {
+  const doc = new jsPDF();
+
+  // Title
+  doc.setFont("times", "bold");
+  doc.setFontSize(20);
+  doc.text(item.title, 105, 20, { align: "center" });
+
+  // Table with details
+  doc.setFont("times", "normal");
+  doc.setFontSize(12);
+  autoTable(doc, {
+    startY: 40,
+    body: [
+      ["Route", item.route],
+      ["Price", item.price],
+      ["People", item.people],
+      ["Description", item.description],
+      ["Tags", item.tags.join(", ")],
+    ],
+  });
+
+  // Save PDF
+  doc.save(`${item.title}.pdf`);
+};
+
+
 
 export default function CustomizePage() {
   const { state } = useParams();
@@ -178,6 +209,13 @@ export default function CustomizePage() {
         <p><b>Description:</b> {formData.description}</p>
         <br/>
         <button className="customize-btn">Customize & Save</button>
+        <br/>
+        <br/>
+        <button className="download" onClick={() => downloadPDF(formData)}>
+        Download PDF
+        </button>
+
+
       </div>
     </div>
     <Footer />
