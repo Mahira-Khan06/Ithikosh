@@ -46,7 +46,7 @@ const blogs = [
     ]
   },
   {
-    siteId: "konark-sun-temple",
+    siteId: "sun-temple-konark",
     heroImage: "https://images.pexels.com/photos/6040175/pexels-photo-6040175.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Odisha", "Sun Temple", "UNESCO"],
     title: "Marvels of Konark Sun Temple",
@@ -143,7 +143,7 @@ const blogs = [
   },
   // Konark Sun Temple Blog 2
   {
-    siteId: "konark-sun-temple",
+    siteId: "sun-temple-konark",
     heroImage: "https://images.pexels.com/photos/1721747/pexels-photo-1721747.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Odisha", "History", "Heritage"],
     title: "The History Behind Konark Sun Temple",
@@ -170,7 +170,7 @@ const blogs = [
 
   // Konark Sun Temple Blog 3
   {
-    siteId: "konark-sun-temple",
+    siteId: "sun-temple-konark",
     heroImage: "https://images.pexels.com/photos/11404493/pexels-photo-11404493.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Architecture", "Art", "Sculpture"],
     title: "Architectural Wonders of Konark Sun Temple",
