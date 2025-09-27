@@ -3,10 +3,10 @@ import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import "./App.css";
 import Homepage from "./views/Homepage";
-import MyProfilePage from "./views/MyProfile";    
+import MyProfilePage from "./views/MyProfile";
 import ContributorProfile from "./views/ContributorProfile";
-import AdminProfile from "./views/AdminProfile";         
-
+import AdminProfile from "./views/AdminProfile";
+import ProductPage from "./views/ProductPage";
 import Arts from "./components/Arts";
 import Madhubani from "./components/Madhubani";
 import Mojarto from "./components/Mojarto";
@@ -22,6 +22,9 @@ import GujaratPage from "./components/GujaratPage";
 import TamilNaduPage from "./components/TamilNaduPage";
 import AssamPage from "./components/AssamPage";
 import UttarakhandPage from "./components/UttarakhandPage";
+import BlogDetailPage from "./views/BlogdetailPage";
+import DiscoverBlogPage from "./views/DiscoverBlogPage";
+import DiscoverCategoriesPage from "./views/DiscoverHeritagePage";
 
 function App() {
   return (
@@ -31,7 +34,7 @@ function App() {
           <Route path="/" element={<Homepage />} />
 
           {/* Profile routes */}
-          <Route path="/profile" element={<MyProfilePage />} />       
+          <Route path="/profile" element={<MyProfilePage />} />
           <Route path="/contributor-profile" element={<ContributorProfile />} />
           <Route path="/admin-profile" element={<AdminProfile />} />
 
@@ -43,7 +46,7 @@ function App() {
           <Route path="/arts/stone-carvings" element={<StoneCarvings />} />
           {/*Itinerary view page*/}
           <Route path="/gujarat" element={<GujaratPage />} />
-          <Route path="/tamilnadu" element={<TamilNaduPage />} /> 
+          <Route path="/tamilnadu" element={<TamilNaduPage />} />
           <Route path="/assam" element={<AssamPage />} />
           <Route path="/uttarakhand" element={<UttarakhandPage />} />
           {/*New Itinerary page*/}
@@ -55,6 +58,10 @@ function App() {
           <Route path="/temples/:siteId" element={<TempleDetailPage />} />
           <Route path="/museums/:siteId" element={<MuseumDetailPage />} />
           <Route path="/forts/:siteId" element={<FortDetailPage />} />
+          <Route path="/blogs/:id" element={<BlogDetailPage />} />
+          <Route path="/product/:id" element={<ProductPage />} />
+          <Route path="/discover" element={<DiscoverBlogPage />} />
+          <Route path="/discover1" element={<DiscoverCategoriesPage />} />
         </Routes>
       </div>
     </BrowserRouter>

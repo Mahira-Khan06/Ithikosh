@@ -164,16 +164,14 @@ const MuseumDetailPage = () => {
           <p><strong>Hotels:</strong> {museumData.museumExtras?.nearbyHotels?.join(", ")}</p>
         </section>
 
-
-
         <section className="tips">
-  <h2>Visitor Tips</h2>
-  <ul>
-    {museumData.museumExtras?.tips?.map((tip, idx) => (
-      <li key={idx}>{tip}</li>
-    ))}
-  </ul>
-</section>
+          <h2>Visitor Tips</h2>
+          <ul>
+            {museumData.museumExtras?.tips?.map((tip, idx) => (
+              <li key={idx}>{tip}</li>
+            ))}
+          </ul>
+        </section>
 
 
 

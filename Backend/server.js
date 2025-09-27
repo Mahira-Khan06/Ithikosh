@@ -2,6 +2,7 @@ import express from "express";
 import dotenv from "dotenv";
 import mongoose from "mongoose";
 import monumentRoutes from "./routes/monuments.js";
+import blogRoutes from "./routes/blogs.js";
 import cors from "cors";
 
 dotenv.config();
@@ -21,11 +22,10 @@ app.use(cors({
       callback(new Error("Not allowed by CORS"));
     }
   },
-  methods: ["GET","POST","PUT","DELETE","OPTIONS"],
-  allowedHeaders: ["Content-Type","Authorization"],
+  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"],
   credentials: true
 }));
-
 
 // JSON parser
 app.use(express.json());
@@ -35,15 +35,20 @@ mongoose.connect(process.env.MONGO_URI, {
   useNewUrlParser: true,
   useUnifiedTopology: true,
 })
-.then(() => console.log("✅ MongoDB connected"))
-.catch(err => console.error("❌ MongoDB connection error:", err));
+  .catch(err => {}); // silently ignore connection errors
 
 // Monuments routes
 app.use("/api/monuments", monumentRoutes);
+
+// ✅ Blogs routes
+app.use("/api/blogs", blogRoutes);
+app.get("/api/blogs/test", (req, res) => {
+  res.json({ msg: "Blogs route working" });
+});
 
 // Root
 app.get("/", (req, res) => res.send("Backend running..."));
 
 // Start server
 const PORT = process.env.PORT || 5001;
-app.listen(PORT, () => console.log(`✅ Backend running on port ${PORT}`));
+app.listen(PORT);

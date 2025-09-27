@@ -45,7 +45,6 @@ router.get("/category/museums", async (req, res) => {
     }
 });
 
-// ✅ GET single monument by siteId (sabse last rakhna hai)
 router.get("/:siteId", async (req, res) => {
     const { siteId } = req.params;
     try {

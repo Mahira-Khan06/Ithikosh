@@ -1,69 +1,85 @@
 /* ===== Import Google Fonts ===== */
-@import url('https://fonts.googleapis.com/css2?family=Lora&family=Merriweather&family=Playfair+Display&family=Spectral+SC&family=Tangerine&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;500;600&family=Lora:wght@400;700&family=Tangerine&display=swap');
 
 /* ===== Body & Temple Page ===== */
 .temple-page {
-    font-family: 'Merriweather', serif;
+    font-family: 'Lora', serif;
     background-color: #fff8f0;
     color: #333;
+    line-height: 1.6;
 }
 
 /* ===== Hero Section ===== */
 .temple-hero-section {
     position: relative;
-    height: 400px;
+    height: 450px;
     overflow: hidden;
+    border-bottom: 2px solid #ff9933;
 }
 
 .temple-hero-img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.temple-hero-section:hover .temple-hero-img {
+    transform: scale(1.05);
 }
 
 .temple-hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+    background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.1));
 }
 
 .temple-hero-content {
     position: absolute;
-    bottom: 30px;
-    left: 30px;
+    bottom: 40px;
+    left: 40px;
     color: white;
-    font-family: 'Spectral SC', serif;
 }
 
-.badge {
+.temple-badge {
     display: inline-block;
-    padding: 6px 12px;
+    padding: 8px 16px;
     background: #ff9933;
-    border-radius: 12px;
-    font-weight: bold;
-    margin-bottom: 10px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
     font-size: 14px;
-    font-family: 'Weather Icons', sans-serif;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
 }
 
 .temple-hero-title {
-    font-size: 32px;
-    font-weight: bold;
-    margin-bottom: 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
 }
 
 .temple-hero-meta span {
-    margin-right: 15px;
+    margin-right: 20px;
     font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
 }
 
 /* ===== Main Container ===== */
 .temple-main-container {
     display: flex;
-    max-width: 1200px;
-    margin: 40px auto;
-    gap: 30px;
-    padding: 0 20px;
+    max-width: 1300px;
+    margin: 50px auto;
+    gap: 35px;
+    padding: 0 25px;
     flex-wrap: wrap;
 }
 
@@ -71,7 +87,7 @@
     flex: 2;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 25px;
     min-width: 0;
 }
 
@@ -79,43 +95,41 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 25px;
 }
 
 /* ===== General Card Styles ===== */
 .temple-card {
     background: #fff;
-    border-radius: 16px;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
-    padding: 15px 20px;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    padding: 18px 22px;
     display: flex;
     flex-direction: column;
     width: 100%;
     max-width: 100%;
-    height: auto;
-    word-break: break-word;
-    overflow-wrap: break-word;
 }
 
 .temple-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+    box-shadow: 0 16px 36px rgba(0,0,0,0.15);
     background: #fff3e6;
 }
 
 .temple-card-content {
-    font-family: 'Merriweather', serif;
-    font-size: 0.9rem;
-    line-height: 1.5;
+    font-family: 'Lora', serif;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #444;
 }
 
 /* ===== Card Headings ===== */
 .temple-card-title, .temple-card h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 1.4rem;
+    font-size: 1.5rem;
     color: #cc6600;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 /* ===== Description Card ===== */
@@ -123,100 +137,90 @@
     border-left: 6px solid #ff9933;
     border-radius: 20px;
     background: #fff8f0;
-    width: 100%;
-    padding: 15px 20px;
-    flex-direction: column;
-    justify-content: flex-start;
+    padding: 20px 25px;
     white-space: pre-wrap;
-    height: auto;
-    min-height: 0;
-    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
 }
 
 .temple-description-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.12);
     background: #fff3e6;
 }
 
-.temple-description-card .temple-card-title {
-    font-size: 1.3rem;
-    margin-bottom: 6px;
-}
-
 .temple-description-card p {
-    font-size: 0.85rem;
-    margin: 3px 0;
+    font-size: 0.9rem;
+    margin: 4px 0;
 }
 
 /* ===== Sacred Architecture ===== */
 .temple-architecture-grid {
     display: flex;
-    gap: 20px;
+    gap: 22px;
     flex-wrap: wrap;
 }
 
 .temple-architecture-grid div {
     flex: 1;
-    min-width: 150px;
-    padding: 12px 15px;
-    border-radius: 12px;
+    min-width: 160px;
+    padding: 15px 18px;
+    border-radius: 16px;
     background: #fff7f0;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
-    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
-    height: auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
 }
 
 .temple-architecture-grid div:hover {
     transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
     background: #fff3e6;
 }
 
 .temple-architecture-grid h3 {
     font-family: 'Playfair Display', serif;
     font-size: 1rem;
-    margin-bottom: 4px;
+    margin-bottom: 5px;
     color: #444;
 }
 
 .temple-architecture-grid p {
-    font-family: 'Merriweather', serif;
-    font-size: 0.85rem;
+    font-family: 'Lora', serif;
+    font-size: 0.88rem;
     color: #555;
-    line-height: 1.4;
 }
 
 /* ===== Spots / Sacred Spaces ===== */
 .temple-spot {
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
 .temple-spot h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 15px;
+    font-size: 16px;
+    color: #cc6600;
 }
 
 .temple-spot p {
     font-size: 13px;
-    margin: 2px 0;
+    margin: 3px 0;
 }
 
 .temple-spot-hi {
     font-family: 'Tangerine', cursive;
     font-style: italic;
     color: #aa5500;
-    font-size: 12px;
+    font-size: 13px;
 }
 
 /* ===== Gradient Cards - Sidebar ===== */
 .temple-gradient-card,
 .temple-gradient-card-light {
-    padding: 12px 16px;
-    border-radius: 16px;
+    padding: 14px 18px;
+    border-radius: 18px;
     width: fit-content;
     max-width: 100%;
     height: auto;
+    background: linear-gradient(145deg, #fff4e6, #ffe5cc);
 }
 
 .temple-gradient-card h3,
@@ -228,53 +232,117 @@
 
 .temple-gradient-card p,
 .temple-gradient-card-light p {
-    font-family: 'Merriweather', serif;
-    font-size: 13px;
-    line-height: 1.4;
+    font-family: 'Lora', serif;
+    font-size: 0.88rem;
 }
 
 /* Divine Facts List */
 .temple-card ul {
-    padding-left: 20px;
+    padding-left: 22px;
 }
 
 .temple-card ul li {
-    margin-bottom: 4px;
-    font-size: 13px;
-    line-height: 1.4;
+    margin-bottom: 6px;
+    font-size: 0.88rem;
 }
 
 /* Loading Text */
 .temple-loading-text {
     text-align: center;
-    font-size: 18px;
-    margin-top: 30px;
+    font-size: 20px;
+    margin-top: 40px;
     color: #ff9933;
+    font-weight: 600;
+}
+
+/* ===== Related Blogs Section ===== */
+.temple-blogs-section {
+    margin-top: 40px;
+}
+
+.temple-blogs-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: #cc6600;
+    margin-bottom: 18px;
+}
+
+.temple-blogs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.temple-blog-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.temple-blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 36px rgba(0,0,0,0.15);
+    background: #fff3e6;
+}
+
+.temple-blog-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+}
+
+.temple-blog-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: #cc6600;
+    margin: 12px 16px 6px 16px;
+}
+
+.temple-blog-card p {
+    font-family: 'Lora', serif;
+    font-size: 0.88rem;
+    color: #555;
+    margin: 0 16px 12px 16px;
+    line-height: 1.5;
+}
+
+.temple-blog-readmore {
+    display: inline-block;
+    margin: 0 16px 14px 16px;
+    font-family: 'Playfair Display', serif;
+    font-size: 0.88rem;
+    color: #ff9933;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.temple-blog-readmore:hover {
+    text-decoration: underline;
 }
 
 /* ===== Responsive ===== */
 @media (max-width: 1024px) {
-    .temple-main-container { flex-direction: column; margin: 20px auto; }
-    .temple-description-card { width: 90%; }
-    .temple-architecture-grid { gap: 15px; }
+    .temple-main-container { flex-direction: column; margin: 30px auto; }
+    .temple-architecture-grid { gap: 18px; }
 }
 
 @media (max-width: 768px) {
-    .temple-hero-section { height: 300px; }
-    .temple-hero-title { font-size: 26px; }
-    .badge { font-size: 12px; padding: 4px 10px; }
+    .temple-hero-section { height: 320px; }
+    .temple-hero-title { font-size: 28px; }
+    .temple-badge { font-size: 12px; padding: 5px 12px; }
     .temple-architecture-grid { flex-direction: column; }
     .temple-architecture-grid div { min-width: 100%; }
-    .temple-description-card { width: 95%; padding: 12px; }
-    .temple-card-content, .temple-architecture-grid p, .temple-spot p { font-size: 0.8rem; }
-    .temple-architecture-grid h3, .temple-spot h3, .temple-card-title { font-size: 0.95rem; }
 }
 
 @media (max-width: 480px) {
-    .temple-hero-section { height: 220px; }
-    .temple-hero-title { font-size: 20px; }
-    .badge { font-size: 11px; padding: 3px 8px; }
-    .temple-description-card { width: 95%; padding: 10px; }
-    .temple-card-content, .temple-architecture-grid p, .temple-spot p { font-size: 0.75rem; }
-    .temple-architecture-grid h3, .temple-spot h3, .temple-card-title { font-size: 0.9rem; }
+    .temple-hero-section { height: 240px; }
+    .temple-hero-title { font-size: 22px; }
+    .temple-badge { font-size: 11px; padding: 4px 10px; }
+    .temple-card-content, .temple-architecture-grid p, .temple-spot p { font-size: 0.8rem; }
 }

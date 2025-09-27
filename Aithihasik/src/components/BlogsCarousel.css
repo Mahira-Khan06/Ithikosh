@@ -10,8 +10,6 @@
     align-items: flex-start;
     margin-top: 2rem;
 }
-
-
 .blogs-carousel {
     display: flex;
     flex-wrap: nowrap;
@@ -20,7 +18,7 @@
     overflow-x: auto;
     overflow-y: visible;
     scroll-behavior: smooth;
-    padding: 20px 0;
+    padding: 40px 0;
     align-items: flex-start;
 
     perspective: 1500px;
@@ -35,7 +33,7 @@
     position: relative;
     flex-shrink: 0;
     width: 300px;
-    height: 450px;
+    height: 500px;
     border-radius: 1rem;
     overflow: hidden;
     cursor: pointer;
@@ -88,7 +86,7 @@
 
 /* Text shift on hover */
 .blogs-carousel-card:hover .blogs-carousel-overlay {
-    transform: translateY(-15px);
+    transform: translateY(-55px);
     /* overlay text moves up with card */
 }
 
@@ -97,17 +95,14 @@
     font-size: 0.9rem;
     font-weight: 500;
     opacity: 0.9;
-    margin-bottom: 0.3rem;
+    margin-bottom: 0.5rem;
     color: #fff;
-    /* ensure text visible */
 }
 
 /* Title */
 .blogs-carousel-title {
     font-size: 1.4rem;
-    /* bigger */
     font-weight: 800;
-    /* extra bold */
     line-height: 1.2;
     color: #fff;
     font-family: 'Montserrat', sans-serif;
