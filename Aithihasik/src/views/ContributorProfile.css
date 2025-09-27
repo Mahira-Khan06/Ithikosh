@@ -1,127 +1,267 @@
-/* Wrapper */
-.contrib-profile-wrapper {
-  max-width: 800px;
-  margin: 100px auto 40px;
-  padding: 30px;
-  background: #ffffff;
-  border-radius: 16px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-  font-family: "Inter", sans-serif;
-  color: #333;
-}
-
-/* Heading & Email */
-.contrib-profile-heading {
-  font-size: 2rem;
-  text-align: center;
-  margin-bottom: 20px;
-  color: #1a237e;
-}
-
-.contrib-profile-email {
-  font-size: 1rem;
-  margin-bottom: 20px;
-  text-align: center;
-  color: #555;
-}
-
-/* Sections & Labels */
-.contrib-profile-section {
-  margin-bottom: 20px;
-}
-
-.contrib-profile-label {
-  display: block;
-  font-weight: 600;
-  margin-bottom: 8px;
-  color: #222;
-}
-
-/* Inputs & Textarea */
-.contrib-profile-textarea,
-.contrib-profile-input {
-  width: 100%;
-  padding: 12px;
-  border: 1.5px solid #ccc;
-  border-radius: 10px;
-  outline: none;
-  font-size: 0.95rem;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
-  margin-bottom: 20px;
-  resize: none;
-}
-
-.contrib-profile-textarea:focus,
-.contrib-profile-input:focus {
-  border-color: #1a73e8;
-  box-shadow: 0 0 6px rgba(26,115,232,0.3);
-}
-
-/* Subheadings & Blog list */
-.contrib-profile-subheading {
-  margin-top: 25px;
-  margin-bottom: 12px;
-  font-size: 1.3rem;
-  color: #3d448b;
-}
-
-.contrib-profile-blog-list {
-  list-style: none;
-  padding: 0;
-  margin-bottom: 25px;
-}
-
-.contrib-profile-blog-list li {
-  background: #f5f7fa;
-  padding: 10px 15px;
-  border-radius: 8px;
-  margin-bottom: 10px;
-  font-size: 0.95rem;
-  transition: background 0.2s;
-}
-
-.contrib-profile-blog-list li:hover {
-  background: #e3f2fd;
-}
-
-/* Buttons */
-.contrib-profile-save-btn,
-.contrib-profile-logout-btn {
-  padding: 12px 20px;
-  margin-right: 12px;
-  border: none;
-  border-radius: 10px;
-  font-size: 0.95rem;
-  cursor: pointer;
+/* ================= Profile Wrapper ================= */
+.profile-wrapper {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: 'Merriweather', serif;
+  color: #65371f;
+  background-color: #fef9f5;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
   transition: all 0.3s ease;
 }
 
-.contrib-profile-save-btn {
-  background: #1a73e8;
-  color: white;
+/* ================= Hero Banner ================= */
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: inset 0 0 80px rgba(0,0,0,0.2);
 }
 
-.contrib-profile-save-btn:hover {
-  background: #155ab6;
+.hero-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  z-index: 1;
 }
 
-.contrib-profile-logout-btn {
-  background: #e53935;
-  color: white;
+.avatar-container {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #cfbe54;
+  margin-right: 20px;
+  transition: transform 0.3s ease;
 }
 
-.contrib-profile-logout-btn:hover {
-  background: #b71c1c;
+.avatar-container:hover {
+  transform: scale(1.05);
 }
 
-/* Responsive */
-@media (max-width: 600px) {
-  .contrib-profile-wrapper {
-    margin: 80px 15px 30px;
-    padding: 20px;
-  }
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
 
-  .contrib-profile-heading {
-    font-size: 1.6rem;
-  }
+.profile-info h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  color: #65371f;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  background-color: #cfbe54;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* ================= Sections ================= */
+.section {
+  margin-top: 30px;
+  background-color: #f1dfcf;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  transition: all 0.3s ease;
+}
+
+.section:hover {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #854627;
+  border-bottom: 2px solid #cfbe54;
+  padding-bottom: 4px;
+}
+
+/* ================= Textarea & Input ================= */
+.textarea, .input {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 1px solid #cfbe54;
+  background-color: #fff;
+  color: #65371f;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+}
+
+.textarea:focus, .input:focus {
+  outline: none;
+  border-color: #28119f;
+  box-shadow: 0 0 6px rgba(40, 17, 158, 0.5);
+}
+
+/* ================= Skills Section ================= */
+.skills-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-badge {
+  background-color: #cfbe54;
+  color: #65371f;
+  padding: 6px 12px;
+  border-radius: 14px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: transform 0.2s ease;
+}
+
+.skill-badge:hover {
+  transform: scale(1.05);
+}
+
+.skill-badge button {
+  margin-left: 6px;
+  background: none;
+  border: none;
+  color: #854627;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ================= Blogs Section ================= */
+.blogs-input {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.blog-list {
+  list-style: none;
+  padding-left: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.blog-list li {
+  background: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.blog-list li:hover {
+  box-shadow: 0 5px 16px rgba(0,0,0,0.12);
+}
+
+.blog-list li button {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ================= Analytics Cards ================= */
+.analytics-card {
+  flex: 1;
+  text-align: center;
+  padding: 18px;
+  border-radius: 12px;
+  background: #cfbe54;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.analytics-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.analytics-card h3 {
+  margin: 0 0 8px 0;
+}
+
+.analytics-card p {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+/* ================= Buttons ================= */
+.button {
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+.button-primary {
+  background-color: #854627;
+  color: #fff;
+}
+
+.button-primary:hover {
+  background-color: #28119f;
+}
+
+.button-secondary {
+  background-color: #cfbe54;
+  color: #65371f;
+}
+
+.button-secondary:hover {
+  background-color: #854627;
+  color: #fff;
+}
+
+.button-small {
+  padding: 6px 12px;
+  font-size: 0.9rem;
+}
+
+/* ================= File Buttons ================= */
+.hero-upload-btn,
+.file-btn {
+  background: #cfbe54cc;
+  padding: 6px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.hero-upload-btn:hover,
+.file-btn:hover {
+  background: #854627cc;
+  color: #fff;
 }
