@@ -26,7 +26,7 @@ export default function ItinerarySection() {
       people: "2–6 people",
       description: "Experience temples, wildlife, and coastal heritage.",
       tags: ["Gir Safari", "Somnath Temple", "Dwarka"],
-      image:"/temple images/Gujarat1.jpg",
+      image:"/temple images/gujarat1.jpg",
     },
     {
       id: 2,
@@ -50,7 +50,7 @@ export default function ItinerarySection() {
       people: "2–4 people",
       description: "Explore tea gardens, Kaziranga’s wildlife.",
       tags: ["Kaziranga Safari", "Kamakhya Temple", "Majuli Island"],
-      image: "/temple images/assam.jpg",
+      image: "/temple images/Assam.jpg",
     },
     {
       id: 4,

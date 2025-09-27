@@ -85,7 +85,7 @@ const GujaratPage = () => {
         <div className="gallery-grid">
           <img src="/temple images/guj2.jpg" alt="Somnath" />
           <img src="/temple images/guj3.jpg" alt="Gir Safari" />
-          <img src="/temple images/gujarat1.jpg" alt="Dwarka" />
+          <img src="/temple images/Gujarat1.jpg" alt="Dwarka" />
           <img src="/temple images/guj3.jpg" alt="Ahmedabad" />
         </div>
       </section>

@@ -8,7 +8,7 @@ const AssamPage = () => {
     <div className="itinerary-page">
     <Navbar fixed={true} />
       {/* Hero */}
-      <section className="hero" style={{ backgroundImage: "url('/temple images/assam.jpg')" }}>
+      <section className="hero" style={{ backgroundImage: "url('/temple images/Assam.jpg')" }}>
         <div className="hero-overlay">
           <h1>Assam Tea & Temples</h1>
           <p className="route">Guwahati → Kaziranga → Majuli</p>
@@ -86,7 +86,7 @@ const AssamPage = () => {
         <div className="gallery-grid">
           <img src="/temple images/assam2.jpg" alt="Kaziranga" />
           <img src="/temple images/assam3.jpg" alt="Majuli" />
-          <img src="/temple images/assam.jpg" alt="Kamakhya Temple" />
+          <img src="/temple images/Assam.jpg" alt="Kamakhya Temple" />
         </div>
       </section>
       <Footer />
