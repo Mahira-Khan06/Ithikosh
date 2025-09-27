@@ -16,6 +16,7 @@ import Blog9 from "../images/baijnath.webp";
 import Blog11 from "../images/assam-state-museum.webp";
 import Blog6 from "../images/national-museum.webp";
 import BlogsSection from "../components/BlogSection";
+import ExpandableCard from "../components/ExpandableCard";
 import "./Homepage.css";
 
 const Homepage = () => {
@@ -110,14 +111,13 @@ const Homepage = () => {
           <button className="discover-btn" onClick={() => navigate("/discover1")}>
             Discover More
           </button>
-
         </div>
-
         <div className="carousel-container">
           <BlogsCarousel items={featuredItems} />
         </div>
       </section>
       <BlogsSection />
+      <ExpandableCard />
 
       {/* --- Atmanirbhar Marketplace Section --- */}
       <AtmanirbharMarketplaceSection />
