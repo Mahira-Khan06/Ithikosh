@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+import { FaMapMarkerAlt, FaClock, FaLandmark } from "react-icons/fa";
 import "./templeDetailPage.css";
 
 const API_BASE_URL =
@@ -10,6 +11,7 @@ const API_BASE_URL =
 export default function TempleDetailPage() {
   const { siteId } = useParams();
   const [templeData, setTempleData] = useState(null);
+  const [relatedBlogs, setRelatedBlogs] = useState([]);
 
   useEffect(() => {
     const fetchTemple = async () => {
@@ -23,6 +25,20 @@ export default function TempleDetailPage() {
       }
     };
     fetchTemple();
+  }, [siteId]);
+
+  useEffect(() => {
+    const fetchBlogs = async () => {
+      try {
+        const res = await fetch(`${API_BASE_URL}/blogs?siteId=${siteId}`);
+        if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);
+        const blogsData = await res.json();
+        setRelatedBlogs(blogsData);
+      } catch (err) {
+        console.error("Fetch blogs error:", err);
+      }
+    };
+    fetchBlogs();
   }, [siteId]);
 
   if (!templeData) return <p className="temple-loading-text">Loading...</p>;
@@ -41,8 +57,8 @@ export default function TempleDetailPage() {
           <span className="temple-badge">Sacred Temple</span>
           <h1 className="temple-hero-title">{templeData.name}</h1>
           <div className="temple-hero-meta">
-            <span>📍 {templeData.location?.city}, {templeData.location?.state}</span>
-            <span>🗓️ {templeData.filters?.era}</span>
+            <span><FaMapMarkerAlt /> {templeData.location?.city}, {templeData.location?.state}</span>
+            <span><FaClock /> {templeData.filters?.era}</span>
           </div>
         </div>
       </div>
@@ -50,8 +66,7 @@ export default function TempleDetailPage() {
       {/* Main Content */}
       <div className="temple-main-container">
         <div className="temple-main-left">
-
-          {/* Description Card - LARGE */}
+          {/* Description Card */}
           <div className="temple-card temple-description-card">
             <div className="temple-card-content">
               <h2 className="temple-card-title">Divine Heritage</h2>
@@ -80,7 +95,7 @@ export default function TempleDetailPage() {
               <h2 className="temple-card-title">Sacred Architecture</h2>
               <div className="temple-architecture-grid">
                 <div>
-                  <h3>🏛 Built By</h3>
+                  <h3><FaLandmark /> Built By</h3>
                   <p>{templeData.filters?.builtBy || "N/A"}</p>
                 </div>
                 <div>
@@ -90,10 +105,26 @@ export default function TempleDetailPage() {
               </div>
             </div>
           </div>
+
+          {/* Related Blogs */}
+          {relatedBlogs.length > 0 && (
+            <div className="temple-blogs-section">
+              <h2>Related Blogs</h2>
+              <div className="temple-blogs-grid">
+                {relatedBlogs.map(blog => (
+                  <div key={blog._id} className="temple-blog-card">
+                    {blog.heroImage && <img src={blog.heroImage} alt={blog.title} className="temple-blog-img"/>}
+                    <h3>{blog.title}</h3>
+                    <p>{blog.summary}</p>
+                    <a href={`/blog/${blog._id}`} className="temple-blog-readmore">Read More →</a>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
 
         <div className="temple-sidebar">
-
           {/* Cultural Significance */}
           <div className="temple-card temple-gradient-card">
             <div className="temple-card-content">
@@ -107,7 +138,7 @@ export default function TempleDetailPage() {
             <div className="temple-card-content">
               <h3>Divine Facts</h3>
               <ul>
-                {templeData.filters?.specialFacts.map((fact, i) => <li key={i}>• {fact}</li>)}
+                {templeData.filters?.specialFacts.map((fact, i) => <li key={i}>{fact}</li>)}
               </ul>
             </div>
           </div>
@@ -116,8 +147,8 @@ export default function TempleDetailPage() {
           <div className="temple-card temple-gradient-card-light">
             <div className="temple-card-content">
               <h3>Darshan Timings</h3>
-              <p>⏰ {templeData.filters?.timings?.open} - {templeData.filters?.timings?.close}</p>
-              <p>📍 {templeData.location?.city}, {templeData.location?.state}</p>
+              <p><FaClock /> {templeData.filters?.timings?.open} - {templeData.filters?.timings?.close}</p>
+              <p><FaMapMarkerAlt /> {templeData.location?.city}, {templeData.location?.state}</p>
             </div>
           </div>
         </div>
