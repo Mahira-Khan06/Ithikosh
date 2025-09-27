@@ -70,6 +70,8 @@ export default function NewItinerary() {
       <Navbar fixed={true} />
       <br/>
       <br/>
+      <br/>
+      <br/>
       <h1 className="new-itinerary-title">Make your own Itinerary</h1>
       <p className="new-itinerary-subtitle">Tailor your travel experience to your preferences</p>
 
@@ -170,6 +172,10 @@ export default function NewItinerary() {
             <p><b>Budget:</b> {formData.budget || "Not set"}</p>
             <p><b>Dates:</b> {formData.startDate || "?"} → {formData.endDate || "?"}</p>
             <p><b>Interests:</b> {formData.interests.length > 0 ? formData.interests.join(", ") : "None"}</p>
+            <br/>
+            <button className="download" onClick={() => downloadPDF(formData)}>
+            Download PDF
+            </button>
           </div>
 
         </div>
