@@ -39,7 +39,7 @@ const blogs = [
       { src: "https://images.pexels.com/photos/24377023/pexels-photo-24377023.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260", caption: "Main Dome" },
       { src: "https://images.pexels.com/photos/20304104/pexels-photo-20304104.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260", caption: "Garden View" }
     ],
-    authorInfo: { name: "Anshul Saxena", avatar: "https://images.pexels.com/photos/8554293/pexels-photo-8554293.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260", bio: "Travel blogger and architecture enthusiast." },
+    authorInfo: { name: "Anshul Saxena", avatar: "https://images.pexels.com/photos/8554293/pexels-photo-8554293.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260", bio: "MA History, Hansraj College." },
     related: [
       { title: "Safdarjung Tomb", summary: "Another Mughal-era tomb worth visiting.", image: "https://i.postimg.cc/brh2GcVs/2-Safdarjung-Fort-7-B011-C1-A558-4494-880-B-B175-D21118-C2.webp" },
       { title: "Red Fort", summary: "Explore the grandeur of Delhi's iconic Red Fort.", image: "https://images.pexels.com/photos/19693365/pexels-photo-19693365.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260" }

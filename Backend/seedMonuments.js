@@ -28,6 +28,80 @@ const monuments = [
             { name: "Shisha Gumbad", lat: 28.5931, lng: 77.2201 }
         ]
     },
+    {
+        "siteId": "sun-temple-madkhera",
+        "name": "Sun Temple, Madkhera",
+        "category": "temple",
+        "description": "The Sun Temple at Madkhera, Madhya Pradesh, built during the 9th–10th century CE by the Pratihara dynasty, is an underappreciated example of Nagara-style architecture. Dedicated to Lord Surya, the temple features intricate carvings and sculptures depicting deities, celestial motifs, and mythological scenes. The sanctum is aligned in such a way that during equinoxes, the first rays of the sun illuminate the deity's idol, demonstrating the builders’ advanced knowledge of astronomy and geometry. Despite its architectural brilliance, the temple remains relatively unknown, offering a rare glimpse into early medieval Central Indian temple craftsmanship.",
+        "era": "9th–10th century CE",
+        "builtBy": "Pratihara dynasty",
+        "architectureStyle": "Nagara",
+        "dynasty": "Pratihara",
+        "location": {
+            "state": "Madhya Pradesh",
+            "city": "Madkhera",
+            "coordinates": {
+                "lat": 24.2675,
+                "lng": 78.2633
+            }
+        },
+        "imageUrl": "https://i.postimg.cc/SKTKyQhy/temp-Image-Nu0-JUY.avif?auto=compress&cs=tinysrgb&w=1600",
+        "model3DUrl": "/3d/sun-temple-madkhera.glb",
+        "filters": {
+            "era": "9th–10th century CE",
+            "builtBy": "Pratihara dynasty",
+            "architectureStyle": "Nagara",
+            "descriptionDetail": "The temple's sanctum aligns with the sun during equinoxes, showcasing advanced astronomical knowledge.",
+            "festivals": [
+                "Chhath Puja – a festival dedicated to the Sun God, celebrated with ritual offerings and prayers by devotees."
+            ],
+            "rituals": [
+                "Daily worship (puja) of Lord Surya by priests",
+                "Offering of water and flowers to the deity",
+                "Special equinox rituals where sunlight illuminates the idol"
+            ],
+            "timings": { "open": "06:00 AM", "close": "06:00 PM" },
+            "culturalSignificance": "A rare example of early medieval Central Indian Sun temple architecture, reflecting devotion, astronomy, and craftsmanship.",
+            "historicalSignificance": "Built by the Pratihara dynasty, the temple represents the ingenuity and religious dedication of 9th–10th century Central India.",
+            "specialFacts": [
+                "Sanctum aligned with the sun during equinoxes",
+                "Intricate carvings of deities, celestial motifs, and mythological stories",
+                "Constructed in Nagara-style architecture",
+                "Remains largely unknown and underappreciated, attracting few tourists",
+                "Reflects advanced knowledge of astronomy and geometry for its time"
+            ]
+        },
+        "spots": [
+            {
+                "name": "Main Sanctum",
+                "lat": 24.2676,
+                "lng": 78.2634,
+                "description": {
+                    "en": "The central shrine dedicated to Lord Surya, illuminated by the sun during equinoxes.",
+                    "hi": "मुख्य मंदिर सूर्य देव को समर्पित है, विषुव के समय सूर्य की किरणें मूर्ति को प्रकाशित करती हैं।"
+                }
+            },
+            {
+                "name": "Mandapa Hall",
+                "lat": 24.2674,
+                "lng": 78.2632,
+                "description": {
+                    "en": "The pillared hall featuring carvings of celestial beings and mythological scenes.",
+                    "hi": "स्तंभित मंडप जिसमें आकाशीय प्राणी और पौराणिक कथाओं की नक्काशी है।"
+                }
+            },
+            {
+                "name": "Outer Courtyard",
+                "lat": 24.2675,
+                "lng": 78.2635,
+                "description": {
+                    "en": "The outer courtyard where devotees gather and perform rituals, especially during festivals.",
+                    "hi": "बाहरी प्रांगण जहाँ भक्त इकट्ठा होते हैं और त्योहारों के दौरान अनुष्ठान करते हैं।"
+                }
+            }
+        ]
+    }
+,
 
     // ===== Humayun's Tomb (Monument) =====
     {
@@ -170,6 +244,7 @@ const monuments = [
         ]
     }
     ,
+
     // ===== Badrinath Temple (Temple) =====
     {
         siteId: "badrinath-temple",

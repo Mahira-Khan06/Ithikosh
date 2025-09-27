@@ -76,6 +76,14 @@ const Homepage = () => {
   const navigate = useNavigate();
   const featuredItems = [
     { category: "temple", title: "Brihadeeswarar Temple", siteId: "brihadeeswarar-temple", content: "Chola-era temple in Thanjavur dedicated to Lord Shiva.", src: "https://images.pexels.com/photos/28464755/pexels-photo-28464755.jpeg?auto=compress&cs=tinysrgb&w=1600" },
+    {
+      category: "temple",
+      title: "Madkhera Sun Temple",
+      siteId: "madkhera-sun-temple",
+      content: "9th century Pratihara-era Sun Temple in Madhya Pradesh, aligned with solar calendar and rich carvings.",
+      src: "https://i.postimg.cc/SKTKyQhy/temp-Image-Nu0-JUY.avif?auto=compress&cs=tinysrgb&w=1600"
+
+    },
     { category: "temple", title: "Thirunandikkara Cave Temple", siteId: "thirunandikkara-cave-temple", content: "Ancient 8th–9th century Pallava cave temple in Kanyakumari, historically significant.", src: Blog5 },
     { category: "temple", title: "Sun Temple, Konark", siteId: "sun-temple-konark", content: "11th-century Solanki-era sun temple, a lesser-known architectural gem in Modhera.", src: "https://images.pexels.com/photos/29065084/pexels-photo-29065084.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260" },
     { category: "temple", title: "Badrinath Temple", siteId: "badrinath-temple", content: "Famous Char Dham pilgrimage site dedicated to Lord Vishnu in Chamoli district.", src: "https://images.pexels.com/photos/15017640/pexels-photo-15017640.jpeg?auto=compress&cs=tinysrgb&w=1600" },
