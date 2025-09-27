@@ -79,7 +79,7 @@ const Homepage = () => {
     {
       category: "temple",
       title: "Madkhera Sun Temple",
-      siteId: "madkhera-sun-temple",
+      siteId: "sun-temple-madkhera",
       content: "9th century Pratihara-era Sun Temple in Madhya Pradesh, aligned with solar calendar and rich carvings.",
       src: "https://i.postimg.cc/SKTKyQhy/temp-Image-Nu0-JUY.avif?auto=compress&cs=tinysrgb&w=1600"
 
