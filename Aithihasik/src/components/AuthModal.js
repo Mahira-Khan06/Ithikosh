@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { auth } from "../firebase";
+import { auth, db } from "../firebase";
 import {
     createUserWithEmailAndPassword,
     signInWithEmailAndPassword,
@@ -10,14 +10,11 @@ import {
     signOut
 } from "firebase/auth";
 import { doc, getDoc, setDoc, collection } from "firebase/firestore";
-import { db } from "../firebase";
 import { useNavigate } from "react-router-dom";
 import "./AuthModal.css";
 import Navbar from "./navbar";
 import bg1 from "../assets/leftImage.jpeg";
 import kathakaliGif from "../assets/kathakali.mp4";
-
-const ADMIN_EMAILS = ["avanyasharma299@gmail.com"];
 
 export default function AuthModal({ isOpen, onClose }) {
     const [isLogin, setIsLogin] = useState(true);
@@ -31,7 +28,6 @@ export default function AuthModal({ isOpen, onClose }) {
     // ✅ Create / ensure role profile
     const createUserProfile = async (uid, email, role) => {
         try {
-            // base user doc
             const userRef = doc(db, "users", uid);
             const userSnap = await getDoc(userRef);
             if (!userSnap.exists()) {
@@ -41,7 +37,6 @@ export default function AuthModal({ isOpen, onClose }) {
                 });
             }
 
-            // subcollection doc for role
             const roleRef = doc(collection(db, "users", uid, "roles"), role);
             const roleSnap = await getDoc(roleRef);
 
@@ -65,11 +60,6 @@ export default function AuthModal({ isOpen, onClose }) {
         setError("");
 
         try {
-            if (role === "admin" && !ADMIN_EMAILS.includes(email)) {
-                setError("This email is not authorized as Admin.");
-                return;
-            }
-
             if (isLogin) {
                 // Login
                 const userCredential = await signInWithEmailAndPassword(auth, email, password);
@@ -88,19 +78,16 @@ export default function AuthModal({ isOpen, onClose }) {
 
                 await createUserProfile(user.uid, user.email, role);
 
-                // Navigate
+                // Navigate based on role
                 if (role === "admin") navigate("/admin-profile");
                 else if (role === "contributor") navigate("/contributor-profile");
                 else navigate("/profile");
-
             } else {
                 // Signup
                 const userCredential = await createUserWithEmailAndPassword(auth, email, password);
                 const user = userCredential.user;
 
-                const userRole = role === "admin" && !ADMIN_EMAILS.includes(email) ? "explorer" : role;
-
-                await createUserProfile(user.uid, user.email, userRole);
+                await createUserProfile(user.uid, user.email, role);
 
                 await sendEmailVerification(user, {
                     url: window.location.origin,
@@ -125,15 +112,12 @@ export default function AuthModal({ isOpen, onClose }) {
             const result = await signInWithPopup(auth, provider);
             const user = result.user;
 
-            // role decide
-            const userRole = ADMIN_EMAILS.includes(user.email) ? "admin" : role;
-
-            await createUserProfile(user.uid, user.email, userRole);
+            await createUserProfile(user.uid, user.email, role);
 
             onClose();
 
-            if (userRole === "admin") navigate("/admin-profile");
-            else if (userRole === "contributor") navigate("/contributor-profile");
+            if (role === "admin") navigate("/admin-profile");
+            else if (role === "contributor") navigate("/contributor-profile");
             else navigate("/profile");
 
         } catch (err) {
