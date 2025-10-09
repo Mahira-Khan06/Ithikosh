@@ -48,25 +48,46 @@ const blogs = [
   {
     siteId: "sun-temple-konark",
     heroImage: "https://images.pexels.com/photos/6040175/pexels-photo-6040175.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
-    tags: ["Odisha", "Sun Temple", "UNESCO"],
+    tags: ["Odisha", "Sun Temple", "UNESCO", "Kalinga Architecture", "Heritage"],
     title: "Marvels of Konark Sun Temple",
-    summary: "Explore the architectural grandeur of Konark Sun Temple.",
+    summary: "Dive into the exquisite architectural brilliance, history, and cultural significance of the 13th-century Konark Sun Temple in Odisha, a UNESCO World Heritage Site and a symbol of India’s spiritual and artistic heritage.",
     author: "Anshul Saxena",
     date: "2025-09-25",
-    readTime: "6 min read",
+    readTime: "8 min read",
     sections: [
-      { title: "Introduction", text: "Built in 13th century, Konark Sun Temple is a UNESCO World Heritage Site.", image: "https://via.placeholder.com/800x400?text=Konark+1" },
-      { title: "Chariot Architecture", text: "The temple is designed as a gigantic chariot of the Sun God.", image: "https://via.placeholder.com/800x400?text=Konark+2" }
+      {
+        title: "Introduction",
+        text: `Konark Sun Temple, located on the eastern coast of India in Odisha, is a monumental masterpiece built in the 13th century by King Narasimhadeva I of the Eastern Ganga dynasty. Dedicated to the Sun God, Surya, the temple is renowned for its intricate stone carvings, architectural precision, and symbolic representation of a gigantic chariot. Each of its 24 wheels and seven horses is sculpted with exceptional detail, depicting the Sun God’s daily journey across the sky. The temple not only embodies religious devotion but also reflects the peak of Kalinga architecture, blending spiritual symbolism with engineering brilliance. Recognized as a UNESCO World Heritage Site, Konark continues to inspire historians, architects, and travelers alike with its scale, artistry, and historical resonance.`,
+        image: "https://images.pexels.com/photos/11404370/pexels-photo-11404370.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
+      },
+      {
+        title: "Chariot Architecture",
+        text: `The temple is designed as a colossal chariot, with twelve pairs of exquisitely carved stone wheels and seven horses pulling it. Each wheel serves both aesthetic and functional purposes, as they are believed to act as sundials. The walls, pillars, and spires are adorned with detailed carvings depicting deities, dancers, musicians, and daily life scenes from the 13th century, capturing the rich cultural and artistic milieu of the period. The main sanctum, originally housing the idol of the Sun God, was oriented to face the rising sun, symbolizing cosmic harmony and devotion. The temple’s layout, carvings, and alignment showcase not just religious reverence but also mathematical precision, advanced stone masonry, and architectural foresight. Despite partial ruin, the surviving structures continue to communicate the grandeur and vision of its creators.`,
+        image: "https://i.postimg.cc/nzdyXkvS/ecfbb-img-20170206-172029207-hdr-2.webp?auto=compress&cs=tinysrgb&h=750&w=1260"
+      },
+      {
+        title: "Cultural and Historical Significance",
+        text: `Konark Sun Temple is more than an architectural marvel; it is a vibrant testament to the religious, cultural, and artistic history of Odisha. The temple was a major center for Sun worship and played a crucial role in the socio-religious life of the region. Its annual festivals, rituals, and performances of dance and music have been integral in preserving the traditional arts of Odisha. Despite facing centuries of natural decay and invasions, Konark remains a symbol of India’s heritage, attracting pilgrims, scholars, and tourists worldwide. The temple’s art, symbolism, and engineering ingenuity continue to inspire modern architects and historians, reinforcing its status as one of India’s most cherished historical landmarks.`,
+        image: "https://i.postimg.cc/wjQg6Dbr/konark-sun-temple-at-sunrise-konark-temple-is-a-unesco-world-heritage-site-at-puri-odisha.webp?auto=compress&cs=tinysrgb&h=750&w=1260"
+      }
     ],
-    quote: { text: "Every stone tells a story.", author: "Unknown" },
+    quote: { text: "Architecture is the frozen music of devotion and art.", author: "Unknown" },
     gallery: [
-      { src: "https://via.placeholder.com/400x300?text=Konark+Gallery+1", caption: "Sun Dial" }
+      { src: "https://images.pexels.com/photos/6040175/pexels-photo-6040175.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260", caption: "Konark Sun Temple Main View" },
+      { src: "https://images.pexels.com/photos/6040175/pexels-photo-6040175.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260", caption: "Chariot Wheels Detail" },
+      { src: "https://images.pexels.com/photos/6040175/pexels-photo-6040175.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260", caption: "Stone Carvings" }
     ],
-    authorInfo: { name: "Anshul Saxena", avatar: "https://via.placeholder.com/100", bio: "Travel blogger & cultural explorer." },
+    authorInfo: {
+      name: "Anshul Saxena",
+      avatar: "https://images.pexels.com/photos/8554293/pexels-photo-8554293.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      bio: "Travel blogger & cultural explorer with a keen interest in Indian heritage sites."
+    },
     related: [
-      { title: "Puri Jagannath Temple", summary: "Famous temple nearby Konark.", image: "https://via.placeholder.com/80" }
+      { title: "Jagannath Temple, Puri", summary: "Nearby temple and important pilgrimage site in Odisha.", image: "https://via.placeholder.com/80" },
+      { title: "Sun Temple, Modhera", summary: "Another ancient Sun Temple highlighting Indian architectural brilliance.", image: "https://via.placeholder.com/80" }
     ]
-  },
+  }
+  ,
   // Jagannath Temple Blog 2
   {
     siteId: "jagannath-temple-puri",
@@ -93,7 +114,7 @@ const blogs = [
       { title: "Konark Sun Temple", summary: "Another UNESCO heritage site in Odisha.", image: "https://via.placeholder.com/80" }
     ]
   },
-   {
+  {
     siteId: "jama-masjid-delhi",
     heroImage: "https://images.pexels.com/photos/3624566/pexels-photo-3624566.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Mosque", "Heritage"],
@@ -376,7 +397,7 @@ const blogs = [
       { title: "Rajpath", summary: "Central avenue connecting India Gate to Rashtrapati Bhavan.", image: "https://via.placeholder.com/80" }
     ]
   },
-{
+  {
     siteId: "qutub-minar-delhi",
     heroImage: "https://images.pexels.com/photos/30254900/pexels-photo-30254900.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
     tags: ["Delhi", "Tourism", "UNESCO"],

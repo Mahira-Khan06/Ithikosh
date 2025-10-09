@@ -41,6 +41,21 @@ export default function ContributorProfile() {
         });
         return () => unsubscribe();
     }, [navigate]);
+const [skillInput, setSkillInput] = useState("");
+
+const handleAddSkill = () => {
+    const trimmed = skillInput.trim();
+    if (trimmed && !skills.includes(trimmed)) {
+        setSkills([...skills, trimmed]);
+        setSkillInput("");
+    }
+};
+
+const handleRemoveSkill = (index) => {
+    const updated = [...skills];
+    updated.splice(index, 1);
+    setSkills(updated);
+};
 
     const handleAvatarUpload = async (e) => {
         const file = e.target.files[0];
@@ -130,9 +145,31 @@ export default function ContributorProfile() {
             {/* Skills */}
             <div className="section">
                 <h2>Skills</h2>
+
+                {/* Input to add a skill */}
+                <div className="skills-input">
+                    <input
+                        type="text"
+                        placeholder="Add a skill"
+                        value={skillInput}
+                        onChange={(e) => setSkillInput(e.target.value)}
+                        className="input"
+                        onKeyDown={(e) => {
+                            if (e.key === "Enter") handleAddSkill();
+                        }}
+                    />
+                    <button className="button button-primary button-small" onClick={handleAddSkill}>
+                        Add
+                    </button>
+                </div>
+
+                {/* List of skills */}
                 <div className="skills-list">
                     {skills.map((skill, idx) => (
-                        <span key={idx} className="skill-badge">{skill}</span>
+                        <span key={idx} className="skill-badge">
+                            {skill}
+                            <button onClick={() => handleRemoveSkill(idx)}>×</button>
+                        </span>
                     ))}
                 </div>
             </div>
