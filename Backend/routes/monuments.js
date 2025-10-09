@@ -35,6 +35,7 @@ router.get("/category/forts", async (req, res) => {
     }
 });
 
+
 // ✅ GET museums
 router.get("/category/museums", async (req, res) => {
     try {

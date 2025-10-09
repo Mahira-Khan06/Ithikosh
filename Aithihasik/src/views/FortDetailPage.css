@@ -1,0 +1,296 @@
+/* ===== Import Google Fonts ===== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;500;600&family=Lora:wght@400;700&family=Tangerine&display=swap');
+
+/* ===== Body & Fort Page ===== */
+.temple-page {
+    font-family: 'Lora', serif;
+    background-color: #fff8f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== Hero Section ===== */
+.temple-hero-section {
+    position: relative;
+    height: 450px;
+    overflow: hidden;
+    border-bottom: 2px solid #ff9933;
+}
+
+.temple-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.temple-hero-section:hover .temple-hero-img {
+    transform: scale(1.05);
+}
+
+.temple-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.1));
+}
+
+.temple-hero-content {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: white;
+}
+
+.temple-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #ff9933;
+    border-radius: 20px;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.temple-hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+}
+
+.temple-hero-meta span {
+    margin-right: 20px;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+
+/* ===== Main Container ===== */
+.temple-main-container {
+    display: flex;
+    max-width: 1300px;
+    margin: 50px auto;
+    gap: 35px;
+    padding: 0 25px;
+    flex-wrap: wrap;
+}
+
+.temple-main-left {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-width: 0;
+}
+
+.temple-sidebar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* ===== General Card Styles ===== */
+.temple-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    padding: 18px 22px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+}
+
+.temple-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 36px rgba(0,0,0,0.15);
+    background: #fff3e6;
+}
+
+.temple-card h2, .temple-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #cc6600;
+    margin-bottom: 10px;
+}
+
+/* ===== Description Card ===== */
+.temple-description-card {
+    border-left: 6px solid #ff9933;
+    border-radius: 20px;
+    background: #fff8f0;
+    padding: 20px 25px;
+    white-space: pre-wrap;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.temple-description-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+    background: #fff3e6;
+}
+
+/* ===== Audio Tour Buttons ===== */
+.start-tour-btn {
+    background: #ff9933;
+    color: white;
+    font-weight: 600;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.start-tour-btn:hover {
+    background: #cc6600;
+}
+
+.lang-toggle button {
+    margin-right: 10px;
+    padding: 6px 12px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.lang-toggle .active-lang {
+    background: #ff9933;
+    color: white;
+}
+
+/* ===== Popup ===== */
+.audio-popup {
+    margin-top: 20px;
+}
+
+.audio-popup button {
+    margin-right: 10px;
+    padding: 6px 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.audio-popup.speaking button:first-child {
+    background: #ff9933;
+    color: white;
+}
+
+/* ===== Blogs Section ===== */
+.temple-blogs-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: #cc6600;
+    margin-bottom: 18px;
+}
+
+.temple-blogs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.temple-blog-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.temple-blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 36px rgba(0,0,0,0.15);
+    background: #fff3e6;
+}
+
+.temple-blog-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: #cc6600;
+    margin: 12px 16px 6px 16px;
+}
+
+.temple-blog-card p {
+    font-family: 'Lora', serif;
+    font-size: 0.88rem;
+    color: #555;
+    margin: 0 16px 12px 16px;
+    line-height: 1.5;
+}
+
+.temple-blog-readmore {
+    display: inline-block;
+    margin: 0 16px 14px 16px;
+    font-family: 'Playfair Display', serif;
+    font-size: 0.88rem;
+    color: #ff9933;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.temple-blog-readmore:hover {
+    text-decoration: underline;
+}
+
+/* ===== Sidebar ===== */
+.temple-gradient-card {
+    padding: 14px 18px;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #fff4e6, #ffe5cc);
+}
+
+.temple-gradient-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.temple-gradient-card ul {
+    padding-left: 18px;
+}
+
+.temple-gradient-card ul li {
+    font-size: 0.88rem;
+    margin-bottom: 6px;
+}
+
+/* ===== Loading Text ===== */
+.temple-loading-text {
+    text-align: center;
+    font-size: 20px;
+    margin-top: 40px;
+    color: #ff9933;
+    font-weight: 600;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+    .temple-main-container { flex-direction: column; margin: 30px auto; }
+}
+
+@media (max-width: 768px) {
+    .temple-hero-section { height: 320px; }
+    .temple-hero-title { font-size: 28px; }
+}
+
+@media (max-width: 480px) {
+    .temple-hero-section { height: 240px; }
+    .temple-hero-title { font-size: 22px; }
+    .temple-card p, .temple-blog-card p { font-size: 0.8rem; }
+}

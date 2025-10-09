@@ -6,28 +6,115 @@ import Monument from "./models/monuments.js";
 dotenv.config();
 
 const monuments = [
+    {
+        "siteId": "brihadeeswarar-temple",
+        "name": "Brihadisvara Temple",
+        "category": "temple",
+        "description": "Brihadisvara Temple, also known as Brihadeeswarar Temple, is a monumental Hindu temple dedicated to Lord Shiva, located in Thanjavur, Tamil Nadu, India. Constructed in 1010 CE by the Chola emperor Raja Raja Chola I, this UNESCO World Heritage Site exemplifies the zenith of Dravidian architecture. The temple's towering vimana (central dome) rises to 66 meters, making it one of the tallest in India. The structure is renowned for its massive granite blocks, intricate carvings, and the 81.3-tonne monolithic dome atop the sanctum. The temple complex houses several shrines, a massive courtyard, and a 30-meter-high gopuram (gateway tower). Brihadisvara Temple stands as a testament to the grandeur of the Chola dynasty and continues to be a center of worship and cultural heritage.",
+        "era": "11th century",
+        "dynasty": "Chola",
+        "architectureStyle": "Dravidian",
+        "location": {
+            "state": "Tamil Nadu",
+            "city": "Thanjavur",
+            "coordinates": { "lat": 10.7828, "lng": 79.1317 }
+        },
+        "imageUrl": "https://images.pexels.com/photos/5124396/pexels-photo-5124396.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+        "model3DUrl": "/3d/brihadisvara-temple.glb",
+        "filters": {
+            "festivals": ["Maha Shivaratri", "Navaratri"],
+            "rituals": ["Abhishekam", "Arati", "Pradakshina"],
+            "timings": { "open": "06:00", "close": "12:30", "reopen": "16:00", "close": "20:30" },
+            "culturalSignificance": "Brihadisvara Temple is a significant center for Shaiva worship and a symbol of the Chola dynasty's architectural and cultural achievements. It attracts devotees and tourists alike, offering insights into ancient Tamil culture and religious practices.",
+            "historicalSignificance": "Built by Raja Raja Chola I in 1010 CE, the temple showcases the zenith of Chola architecture and engineering. It has stood the test of time, reflecting the grandeur and devotion of the era.",
+            "specialFacts": [
+                "One of the largest temples in India",
+                "UNESCO World Heritage Site",
+                "The central dome weighs approximately 81.3 tonnes",
+                "Features a massive Nandi statue carved from a single stone",
+                "The temple's architecture is a masterpiece of Dravidian design"
+            ]
+        },
+        "spots": [
+            { "name": "Main Sanctum", "lat": 10.7828, "lng": 79.1317 },
+            { "name": "Nandi Mandapa", "lat": 10.7830, "lng": 79.1315 },
+            { "name": "Thanjavur Palace", "lat": 10.7840, "lng": 79.1320 }
+        ]
+    }
+    ,
 
     // ===== Lodhi Garden (Monument/Park) =====
     {
         siteId: "lodhi-garden",
         name: "Lodhi Garden",
         category: "monument",
-        description: "Lodhi Garden in Delhi is a city park housing tombs of Sayyid and Lodi rulers.",
-        era: "15th century",
-        builtBy: "Sayyid & Lodi rulers",
-        architectureStyle: "Indo-Islamic",
-        location: { state: "Delhi", city: "Delhi", coordinates: { lat: 28.5933, lng: 77.2197 } },
-        imageUrl: "https://images.pexels.com/photos/19883673/pexels-photo-19883673.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        description:
+            "Lodhi Garden, located in the heart of New Delhi, India, is a serene blend of nature and history, spread across 90 acres. It houses the tombs of prominent 15th- and 16th-century rulers from the Sayyid and Lodhi dynasties, including Mohammed Shah and Sikandar Lodhi. The garden represents a unique fusion of Indo-Islamic architecture and landscaped greenery, offering both archaeological and recreational value. Strolling through its tree-lined pathways, visitors encounter domed mausoleums, ancient bridges, and intricately designed stone pavilions surrounded by lush flora and tranquil water bodies. The park was landscaped during the British period in 1936 and named ‘Lodhi Garden’ after the Lodhi rulers. It is now a popular heritage site for morning walks, picnics, and photography, showcasing Delhi’s layered history where medieval architecture coexists with modern urban life. The combination of historic monuments and natural beauty makes it a timeless oasis amid the city’s bustle, reflecting the continuity of Delhi’s cultural and environmental heritage.",
+        era: "15th–16th century",
+        builtBy: "Sayyid and Lodhi Dynasties",
+        architectureStyle:
+            "Lodhi Garden’s monuments exemplify the Indo-Islamic architectural style of the late Delhi Sultanate period. The structures are built primarily of grey sandstone, characterized by domed roofs, octagonal layouts, and decorative plasterwork. The Tomb of Mohammed Shah, with its octagonal base, ornate chhatris, and lotus finial, exhibits the fusion of Hindu and Islamic design elements. Sikandar Lodhi’s Tomb, enclosed within a walled garden, reflects early Mughal influences with its symmetrical planning and arched entrances. The garden also features the Athpula Bridge, a stone structure with multiple arches spanning a small water channel, representing the functional engineering of the era. The overall spatial organization emphasizes symmetry and simplicity, while the blend of architecture and landscaped greenery illustrates the evolution of Delhi’s heritage from medieval fortifications to colonial landscaping aesthetics.",
+        location: {
+            state: "Delhi",
+            city: "New Delhi",
+            address: "Lodhi Road, Lodhi Estate, New Delhi",
+            coordinates: { lat: 28.5930, lng: 77.2195 },
+        },
+        imageUrl:
+            "https://images.pexels.com/photos/12006273/pexels-photo-12006273.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
         model3DUrl: "/3d/lodhi-garden.glb",
         filters: {
-            historicalSignificance: "15th-century tombs with Indo-Islamic architecture; popular for leisure and photography.",
-            specialFacts: ["Urban park with rich flora and fauna", "Iconic for morning walks"]
+            historicalSignificance:
+                "Lodhi Garden holds immense historical significance as it preserves the architectural legacy of the Sayyid and Lodhi dynasties, who ruled Delhi before the rise of the Mughals. The monuments within the garden, such as the Tombs of Mohammed Shah and Sikandar Lodhi, exemplify the architectural transition between the Delhi Sultanate and early Mughal styles. The presence of these mausoleums in a landscaped environment represents one of the earliest integrations of funerary monuments within gardens in India. Restored during British rule in 1936, Lodhi Garden became a public heritage park, symbolizing both preservation and transformation of Delhi’s medieval architecture. It stands as a testimony to the city’s continuous urban evolution and its layered historical fabric, connecting modern Delhi with its pre-Mughal roots.",
+            culturalSignificance:
+                "Lodhi Garden serves as a cultural landmark of Delhi, representing the coexistence of history, nature, and community life. The park’s expansive lawns, ancient tombs, and shaded pathways provide a peaceful retreat for residents and tourists alike. It is a hub for cultural walks, heritage photography, yoga sessions, and open-air gatherings, blending the rhythms of contemporary city life with echoes of medieval Delhi. The monuments, adorned with Islamic calligraphy and geometric motifs, offer insights into the artistic traditions of the Sultanate period. Beyond architecture, Lodhi Garden plays a vital cultural role in promoting environmental consciousness and heritage preservation. Its harmonious balance between history and greenery makes it a living example of Delhi’s enduring spirit and its connection between past and present.",
+            ticketPrice: {
+                domestic: "Free entry",
+                foreigner: "Free entry",
+                children: "Free for all ages",
+            },
+            visitingHours: "5:00 AM - 8:00 PM (Open all days)",
+            specialFacts: [
+                "Built during the rule of the Sayyid and Lodhi dynasties",
+                "Contains tombs of Mohammed Shah and Sikandar Lodhi",
+                "Features the Athpula Bridge with eight arches",
+                "Landscaped during British rule in 1936",
+                "A major heritage and recreational park in Delhi",
+                "Exemplifies early Indo-Islamic architectural style",
+                "Serves as a cultural and ecological landmark in modern Delhi",
+            ],
         },
         spots: [
-            { name: "Sikandar Lodi Tomb", lat: 28.5929, lng: 77.2193 },
-            { name: "Shisha Gumbad", lat: 28.5931, lng: 77.2201 }
-        ]
-    },
+            {
+                name: "Tomb of Mohammed Shah",
+                lat: 28.5928,
+                lng: 77.2193,
+                description: {
+                    en: "The Tomb of Mohammed Shah, the last ruler of the Sayyid dynasty, is one of the most prominent monuments in Lodhi Garden. It features an octagonal design with elegant chhatris, domed roofs, and corner turrets, representing early Indo-Islamic architecture. The tomb’s lotus finial and decorative carvings highlight a fusion of Persian and Indian styles. Surrounded by trees and lawns, it stands as a symbol of Delhi’s pre-Mughal artistic excellence and historical continuity.",
+                    hi: "मोहम्मद शाह का मकबरा, सैयद वंश के अंतिम शासक का मकबरा, लोधी गार्डन के सबसे प्रमुख स्मारकों में से एक है। इसमें अष्टकोणीय डिज़ाइन, सुंदर छतरियाँ, गुंबददार छतें और कोने के बुर्ज हैं, जो प्रारंभिक इंडो-इस्लामिक वास्तुकला का उदाहरण हैं। मकबरे का कमल कलश और सजावटी नक्काशी फारसी और भारतीय शैलियों के मिश्रण को दर्शाते हैं। पेड़ों और लॉन से घिरा यह मकबरा दिल्ली की प्राचीन कलात्मक उत्कृष्टता और ऐतिहासिक निरंतरता का प्रतीक है।",
+                },
+            },
+            {
+                name: "Sikandar Lodhi’s Tomb",
+                lat: 28.5934,
+                lng: 77.2197,
+                description: {
+                    en: "The Tomb of Sikandar Lodhi, built in 1517, is an early example of the Mughal garden-tomb concept. Enclosed within a square walled garden, the structure is simple yet symmetrical, with arched entrances and a prominent dome. The surrounding pathways and lawns evoke tranquility and harmony, embodying the evolution of funerary architecture in India. It is considered the first garden-tomb in Delhi, preceding the architectural grandeur of the Mughal period.",
+                    hi: "सिकंदर लोधी का मकबरा, जो 1517 में बनाया गया था, मुगल उद्यान-मकबरा अवधारणा का प्रारंभिक उदाहरण है। एक चौकोर दीवारों वाले बगीचे के भीतर स्थित यह संरचना सरल लेकिन सममित है, जिसमें मेहराबदार प्रवेश द्वार और प्रमुख गुंबद हैं। आसपास के रास्ते और लॉन शांति और सामंजस्य का वातावरण बनाते हैं, जो भारत में मृत्युपरक वास्तुकला के विकास का प्रतीक है। इसे दिल्ली का पहला उद्यान-मकबरा माना जाता है, जो मुगल युग की भव्यता से पहले बना था।",
+                },
+            },
+            {
+                name: "Athpula Bridge",
+                lat: 28.5932,
+                lng: 77.2198,
+                description: {
+                    en: "Athpula, meaning 'eight piers', is a 16th-century stone bridge within Lodhi Garden. It features eight arches that span a small water body, once part of the garden’s irrigation system. The bridge not only served a functional purpose but also enhanced the garden’s aesthetic symmetry. Its weathered stone surface and robust structure make it one of the few surviving medieval bridges in Delhi, reflecting the engineering and design skills of the Sultanate period.",
+                    hi: "अठपुला, जिसका अर्थ है 'आठ स्तंभ', लोधी गार्डन के भीतर स्थित 16वीं सदी का एक पत्थर का पुल है। इसमें आठ मेहराबें हैं जो एक छोटे जलाशय पर फैली हुई हैं, जो कभी बगीचे की सिंचाई प्रणाली का हिस्सा थीं। यह पुल न केवल कार्यात्मक था बल्कि बगीचे की सौंदर्यपूर्ण सममिति को भी बढ़ाता था। इसका मौसम से घिसा हुआ पत्थर और मजबूत संरचना इसे दिल्ली के कुछ बचे हुए मध्यकालीन पुलों में से एक बनाते हैं, जो सुल्तान काल की इंजीनियरिंग और डिजाइन कुशलता को दर्शाते हैं।",
+                },
+            },
+        ],
+    }
+    ,
     {
         "siteId": "sun-temple-madkhera",
         "name": "Sun Temple, Madkhera",
@@ -101,7 +188,7 @@ const monuments = [
             }
         ]
     }
-,
+    ,
 
     // ===== Humayun's Tomb (Monument) =====
     {
@@ -250,70 +337,116 @@ const monuments = [
         siteId: "badrinath-temple",
         name: "Badrinath Temple",
         category: "temple",
-        description: "Char Dham pilgrimage site in Uttarakhand, dedicated to Lord Vishnu.",
+        description:
+            "Badrinath Temple, nestled in the Garhwal Himalayas of Uttarakhand, India, is one of the most sacred and revered pilgrimage destinations in Hinduism, forming a central part of the Char Dham Yatra. Dedicated to Lord Vishnu, known here as Badri Narayan, the temple is located along the banks of the Alaknanda River at an elevation of approximately 3,300 meters. According to legend, the temple was established by Adi Shankaracharya in the 9th century to revive Hindu worship and spiritual practices in the region. Over the centuries, it has undergone several reconstructions due to natural calamities, with the current structure featuring stone and vividly painted wooden architecture that harmoniously blends with the surrounding snow-capped mountains. The temple’s sanctum houses a black stone idol of Lord Vishnu in Padmasana posture, adorned with traditional garlands and ornaments, and is flanked by idols of Nar and Narayan. Badrinath Temple is a hub of spiritual activity, attracting thousands of devotees during the pilgrimage season, who perform rituals such as Abhishekam, Aarti, and Prasad distribution. Beyond its religious significance, the temple exemplifies Himalayan architecture adapted to extreme mountain conditions, with vibrant facades, conical roofs, and intricately carved wooden panels reflecting both local and broader Indian craftsmanship. Culturally, the temple serves as a living repository of faith, hosting festivals, seasonal pilgrimages, and traditional rituals that connect contemporary devotees to centuries of Himalayan spiritual heritage. Its location amidst high-altitude valleys, with natural springs like Tapt Kund and Narad Kund nearby, underscores the integration of natural landscapes with sacred spaces, embodying the Hindu principle of harmony between divinity and nature. Badrinath Temple is not just a religious landmark but a symbol of resilience, devotion, and cultural continuity, preserving the traditions and architectural ingenuity of the Indian Himalayas while providing spiritual solace and inspiration to all who visit.",
         era: "9th century (rebuilt later)",
         dynasty: "Adi Shankaracharya (established)",
         architectureStyle: "Himalayan Architecture",
-        location: { state: "Uttarakhand", city: "Badrinath", coordinates: { lat: 30.7433, lng: 79.4930 } },
+        location: {
+            state: "Uttarakhand",
+            city: "Badrinath",
+            coordinates: { lat: 30.7433, lng: 79.4930 }
+        },
         imageUrl: "https://images.pexels.com/photos/15017640/pexels-photo-15017640.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
         model3DUrl: "/3d/badrinath-temple.glb",
         filters: {
-            festivals: ["Char Dham Yatra"],
+            festivals: ["Char Dham Yatra", "Mata Murti Ka Mela"],
             rituals: ["Abhishekam", "Aarti", "Prasad distribution"],
             timings: { open: "04:00", close: "18:00" },
-            culturalSignificance: "Pilgrimage site attracting thousands.",
-            historicalSignificance: "Rebuilt by Adi Shankaracharya.",
-            specialFacts: ["Located along Alaknanda River", "One of Char Dham temples"]
+            culturalSignificance:
+                "Badrinath Temple is a cultural epicenter of the Garhwal region, symbolizing the continuity of Himalayan spiritual traditions. It attracts thousands of pilgrims annually and serves as a center for Vedic rituals, festivals, and religious education, highlighting the intersection of devotion, art, and community life in the Himalayas.",
+            historicalSignificance:
+                "Established by Adi Shankaracharya in the 9th century, Badrinath Temple played a crucial role in reviving Hinduism in the region. The temple has endured centuries of natural challenges and reconstructions, preserving centuries-old traditions, religious texts, and Himalayan architectural styles, marking it as a historical and spiritual beacon.",
+            specialFacts: [
+                "Located along the Alaknanda River in the Garhwal Himalayas",
+                "One of the four Char Dham pilgrimage temples",
+                "Closed during winter months due to heavy snowfall",
+                "Priests belong to the Namboodiri Brahmin community from Kerala",
+                "Sanctum houses a black stone idol of Lord Vishnu in Padmasana posture",
+                "Surrounded by sacred natural springs like Tapt Kund and Narad Kund"
+            ]
         },
         spots: [
-            { name: "Main Sanctum", lat: 30.7434, lng: 79.4931 },
-            { name: "Tapt Kund", lat: 30.7430, lng: 79.4928 }
+            { name: "Main Sanctum (Garbhagriha)", lat: 30.7434, lng: 79.4931 },
+            { name: "Tapt Kund (Hot Spring)", lat: 30.7430, lng: 79.4928 },
+            { name: "Narad Kund", lat: 30.7432, lng: 79.4929 }
         ]
-    },
+    }
+    ,
 
     // ===== Kamakhya Temple (Temple) =====
     {
         siteId: "kamakhya-temple",
         name: "Kamakhya Temple",
         category: "temple",
-        description: "A revered Shakti Peetha temple in Guwahati, Assam, dedicated to Goddess Kamakhya.",
+        description:
+            "Kamakhya Temple, perched atop the Nilachal Hills in Guwahati, Assam, is one of the most revered Shakti Peetha temples in India, dedicated to Goddess Kamakhya, the embodiment of feminine power and fertility. Believed to have been originally established in the 8th century and rebuilt in the 17th century by the Ahom dynasty, the temple holds immense religious significance for devotees of Shakti worship. The sanctum features a distinctive Nilachal-style architecture with a beehive-shaped shikhara (spire) that is uniquely Assamese, adorned with intricate carvings and vibrant motifs. Kamakhya Temple is especially famous for the Ambubachi Mela, an annual festival celebrating the goddess’ menstruation, attracting thousands of pilgrims from across the country and abroad. The temple complex also encompasses several smaller shrines and sacred tanks, integrated into the rocky hilltop landscape, symbolizing the union of spiritual power and nature. Its Tantric rituals and esoteric practices highlight the temple’s central role in Shakta tradition, emphasizing fertility, cosmic energy, and the divine feminine. Beyond its religious significance, Kamakhya Temple serves as a cultural and historical landmark, representing Assam’s Ahom-era craftsmanship, regional architectural style, and centuries of devotional continuity. The panoramic views from Nilachal Hills provide visitors with a serene and majestic perspective of the surrounding Brahmaputra Valley, further enhancing the spiritual experience. Kamakhya Temple, as both a pilgrimage site and cultural emblem, embodies devotion, tradition, and the harmonious integration of faith with the natural landscape, making it an enduring symbol of India’s sacred heritage.",
         era: "8th century (rebuilt in 17th century)",
         dynasty: "Ahom Kingdom",
         architectureStyle: "Nilachal type (Assamese)",
-        location: { state: "Assam", city: "Guwahati", coordinates: { lat: 26.1666, lng: 91.7066 } },
+        location: {
+            state: "Assam",
+            city: "Guwahati",
+            coordinates: { lat: 26.1666, lng: 91.7066 }
+        },
         imageUrl: "https://images.pexels.com/photos/30561769/pexels-photo-30561769.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
         model3DUrl: "/3d/kamakhya-temple.glb",
         filters: {
-            festivals: ["Ambubachi Mela"],
-            rituals: ["Daily puja"],
+            festivals: ["Ambubachi Mela", "Durga Puja"],
+            rituals: ["Daily puja", "Tantric rituals", "Offerings to Goddess Kamakhya"],
             timings: { open: "05:00", close: "20:00" },
-            culturalSignificance: "Important Shakti Peetha and pilgrimage site.",
-            historicalSignificance: "Rebuilt in 17th century by Ahom Kingdom.",
-            specialFacts: ["Tantric rituals observed", "Major festivals attract nationwide pilgrims"]
+            culturalSignificance:
+                "Kamakhya Temple is a central hub of Shakta worship and Assamese culture. It attracts pilgrims from across India, preserving centuries-old Tantric rituals and local traditions that celebrate feminine energy and fertility.",
+            historicalSignificance:
+                "Originally established in the 8th century and reconstructed by the Ahom dynasty in the 17th century, Kamakhya Temple is a testimony to Assam's historical and spiritual heritage, reflecting regional architecture and devotional continuity.",
+            specialFacts: [
+                "One of the 51 Shakti Peethas of India",
+                "Famous for Ambubachi Mela celebrating the goddess’ menstruation",
+                "Unique Nilachal beehive-shaped architecture",
+                "Observes Tantric rituals and esoteric practices",
+                "Provides panoramic views of the Brahmaputra valley",
+                "Hosts several smaller shrines within the complex"
+            ]
         },
         spots: [
             { name: "Main Sanctum", lat: 26.1667, lng: 91.7067 },
-            { name: "Nilachal Hills Viewpoint", lat: 26.1670, lng: 91.7070 }
+            { name: "Nilachal Hills Viewpoint", lat: 26.1670, lng: 91.7070 },
+            { name: "Kamakhya Tank", lat: 26.1665, lng: 91.7065 }
         ]
-    },
+    }
+    ,
 
     // ===== Qutub Minar (Monument) =====
     {
         siteId: "qutub-minar",
         name: "Qutub Minar",
         category: "monument",
-        description: "Delhi's iconic minaret and a UNESCO World Heritage Site, a masterpiece of Indo-Islamic architecture.",
+        description:
+            "Qutub Minar, located in Mehrauli, Delhi, is a towering example of Indo-Islamic architecture and a UNESCO World Heritage Site, standing as a symbol of the Delhi Sultanate's establishment in Northern India. Construction of the minaret began in 1192 by Qutb-ud-din Aibak and was later completed by his successor, Iltutmish, with subsequent restorations by Firuz Shah Tughlaq. The minaret, built primarily of red sandstone and marble, rises to a height of 73 meters, making it the tallest brick minaret in the world. Its five storeys decrease in diameter progressively, and each level is adorned with intricately carved fluted shafts, decorative balconies, and detailed inscriptions from the Quran. The Qutub complex also houses several historically significant structures, including the Iron Pillar, Quwwat-ul-Islam Mosque, and Alai Darwaza, reflecting the fusion of Islamic artistry with local Indian craftsmanship. The complex is an important cultural hub, hosting the annual Qutub Festival that celebrates classical music and dance, thereby linking historical heritage with contemporary arts. Architecturally, the minaret exemplifies precision, symmetry, and ornamental mastery, with motifs and calligraphy that narrate stories of power, devotion, and architectural innovation. Beyond its artistic brilliance, Qutub Minar serves as a testament to the political and religious transformations of 12th- to 14th-century Delhi, providing insight into the Sultanate era’s engineering capabilities and aesthetic sensibilities. Today, it attracts millions of visitors from across the globe, offering both a historical education and a visual spectacle against the backdrop of Delhi’s urban landscape, making it one of India’s most cherished monuments.",
         era: "12th century",
         dynasty: "Delhi Sultanate",
         architectureStyle: "Indo-Islamic",
-        location: { state: "Delhi", city: "Delhi", coordinates: { lat: 28.5245, lng: 77.1855 } },
+        location: {
+            state: "Delhi",
+            city: "Delhi",
+            coordinates: { lat: 28.5245, lng: 77.1855 }
+        },
         imageUrl: "https://images.pexels.com/photos/15877251/pexels-photo-15877251.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
         model3DUrl: "/3d/qutub-minar.glb",
         filters: {
-            historicalSignificance: "Symbol of Muslim rule in Northern India and a UNESCO World Heritage Site.",
-            architectureDetails: "Fluted cylindrical shafts, five storeys with decreasing diameters, balconies with stalactite ornamentation, intricate carvings and Quranic inscriptions.",
-            culturalSignificance: "Hosts Qutub Festival; reflects Delhi's heritage and architectural excellence.",
-            specialFacts: ["Tallest brick minaret in the world", "Construction started by Qutb-ud-din Aibak and completed by Firuz Shah Tughlaq"]
+            historicalSignificance:
+                "Qutub Minar marks the beginning of Muslim rule in Northern India, symbolizing the establishment of the Delhi Sultanate and serving as a political and religious statement of the era.",
+            architectureDetails:
+                "The minaret features five progressively narrower storeys with fluted cylindrical shafts, balconies adorned with stalactite brackets, intricate Quranic inscriptions, and geometric and floral motifs carved into red sandstone and marble.",
+            culturalSignificance:
+                "The Qutub Minar complex hosts the annual Qutub Festival, celebrating classical music and dance, and reflects Delhi’s rich cultural heritage, architectural excellence, and the synthesis of Islamic and Indian artistry.",
+            specialFacts: [
+                "Tallest brick minaret in the world",
+                "Construction started by Qutb-ud-din Aibak and completed by Iltutmish; restored by Firuz Shah Tughlaq",
+                "Part of the Qutub complex including Iron Pillar, Quwwat-ul-Islam Mosque, and Alai Darwaza",
+                "Design features a blend of Afghan, Persian, and Indian architectural influences",
+                "UNESCO World Heritage Site since 1993"
+            ]
         },
         spots: [
             { name: "Qutub Minar Main Tower", lat: 28.524504, lng: 77.185575 },
@@ -321,25 +454,40 @@ const monuments = [
             { name: "Quwwat-ul-Islam Mosque", lat: 28.524169, lng: 77.185833 },
             { name: "Alai Darwaza", lat: 28.525227, lng: 77.186554 }
         ]
-    },
+    }
+    ,
 
     // ===== Rani ki Vav (Monument) =====
     {
         siteId: "rani-ki-vav",
         name: "Rani ki Vav",
         category: "monument",
-        description: "A UNESCO World Heritage site in Patan, Gujarat, famous for its intricately carved stepwell built during the Solanki dynasty.",
+        description:
+            "Rani ki Vav, located in Patan, Gujarat, is a stunning example of ancient Indian stepwell architecture and a UNESCO World Heritage Site. Constructed in the 11th century by Queen Udayamati in memory of her husband, King Bhimdev I of the Solanki dynasty, this seven-story stepwell showcases the grandeur, artistic excellence, and engineering ingenuity of medieval Gujarat. Designed as an inverted temple, the stepwell not only served as a water reservoir but also as a place for spiritual reflection and social gatherings. The walls, pillars, and steps are adorned with intricately carved sculptures depicting Hindu deities, mythological scenes, celestial beings, and daily life, reflecting both religious devotion and the cultural ethos of the era. The architectural style, known as Maru-Gurjara, combines functional engineering with ornamental brilliance, creating a harmonious interplay of light, shadow, and depth. Rani ki Vav exemplifies advanced water management techniques of the time, demonstrating how aesthetics and utility were seamlessly integrated. Beyond its engineering marvel, the site holds immense cultural and historical significance, attracting scholars, architects, and tourists alike. The stepwell stands as a testament to the Solanki dynasty’s wealth, vision, and patronage of art, while its meticulous preservation allows visitors to appreciate the grandeur of 11th-century Indian craftsmanship. Today, Rani ki Vav not only continues to inspire admiration for its intricate sculptures and architectural mastery but also serves as a symbol of India’s rich heritage and ingenuity, offering a glimpse into the spiritual, social, and artistic life of the medieval period.",
         era: "11th century",
         dynasty: "Solanki",
         architectureStyle: "Stepwell architecture (Maru-Gurjara style)",
-        location: { state: "Gujarat", city: "Patan", coordinates: { lat: 23.8498, lng: 72.1260 } },
+        location: {
+            state: "Gujarat",
+            city: "Patan",
+            coordinates: { lat: 23.8498, lng: 72.1260 }
+        },
         imageUrl: "https://images.pexels.com/photos/28195147/pexels-photo-28195147.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
         model3DUrl: "/3d/rani-ki-vav.glb",
         filters: {
-            historicalSignificance: "Built by Queen Udayamati in memory of King Bhimdev I; showcases the grandeur of the Solanki dynasty.",
-            architectureDetails: "Seven-story stepwell with ornate sculptures of gods, goddesses, and mythological figures; intricate carvings on walls, pillars, and steps.",
-            culturalSignificance: "Reflects ancient water management systems and artistic excellence; attracts historians, architects, and tourists.",
-            specialFacts: ["Longest stepwell in India", "Restored and preserved as a UNESCO World Heritage Site"]
+            historicalSignificance:
+                "Built by Queen Udayamati in memory of King Bhimdev I, Rani ki Vav represents the grandeur and vision of the Solanki dynasty, highlighting medieval Gujarat’s social, cultural, and religious life.",
+            architectureDetails:
+                "A seven-story stepwell featuring Maru-Gurjara architecture, adorned with intricately carved sculptures of gods, goddesses, celestial beings, and scenes from Hindu mythology; walls, pillars, and steps display exceptional craftsmanship.",
+            culturalSignificance:
+                "Rani ki Vav reflects advanced water management techniques, religious devotion, and artistic excellence, attracting historians, architects, pilgrims, and tourists, and preserving India’s medieval heritage.",
+            specialFacts: [
+                "Longest stepwell in India",
+                "UNESCO World Heritage Site",
+                "Inverted temple design symbolizing sacred architecture",
+                "Seven subterranean levels with elaborately carved sculptures",
+                "Served as a water reservoir and a spiritual and social gathering space"
+            ]
         },
         spots: [
             { name: "Entrance Pavilion", lat: 23.85010, lng: 72.12585 },
@@ -347,25 +495,40 @@ const monuments = [
             { name: "Sculptural Panels", lat: 23.84960, lng: 72.12595 },
             { name: "Temple Area", lat: 23.84990, lng: 72.12620 }
         ]
-    },
+    }
+    ,
 
     // ===== Red Fort (Fort) =====
     {
         siteId: "red-fort",
         name: "Red Fort",
         category: "fort",
-        description: "A UNESCO World Heritage site in Delhi, iconic for its massive red sandstone walls and Mughal architecture.",
+        description:
+            "The Red Fort, located in the heart of Delhi, India, is an iconic symbol of Mughal power, architectural brilliance, and India’s rich historical heritage. Constructed in the mid-17th century by Emperor Shah Jahan, the fort served as the main residence of Mughal emperors for over 200 years and as the political center of the empire. Built primarily with red sandstone, its massive walls stretch over 2 kilometers and enclose a complex of elegant palaces, halls, mosques, gardens, and defensive structures. Notable structures within the fort include the Lahore Gate, the Diwan-i-Aam (Hall of Public Audience), and Diwan-i-Khas (Hall of Private Audience), each exemplifying the harmonious blend of Persian, Timurid, and Indian architectural styles. The Moti Masjid (Pearl Mosque) within the complex showcases exquisite white marble craftsmanship, highlighting the Mughal attention to aesthetic detail. The Red Fort also holds immense cultural significance, serving as the site for India’s Independence Day celebrations and as a repository of centuries of Mughal art, architecture, and statecraft. Its imposing fortifications, symmetrical layouts, and ornamental detailing symbolize both the grandeur and strategic acumen of the Mughal rulers. The fort’s UNESCO World Heritage status underscores its global historical importance, attracting millions of visitors annually who come to admire its monumental scale, intricate artistry, and historical narratives. Surrounded by bustling markets and the Yamuna River, the Red Fort remains a living testament to India’s imperial past, offering insight into the political, cultural, and social life of the Mughal era while continuing to inspire awe and reverence among historians, architects, and travelers from around the world.",
         era: "17th century",
         dynasty: "Mughal",
-        architectureStyle: "Mughal",
-        location: { state: "Delhi", city: "Delhi", coordinates: { lat: 28.6562, lng: 77.2410 } },
+        architectureStyle: "Mughal Architecture",
+        location: {
+            state: "Delhi",
+            city: "Delhi",
+            coordinates: { lat: 28.6562, lng: 77.2410 }
+        },
         imageUrl: "https://images.pexels.com/photos/6776755/pexels-photo-6776755.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
         model3DUrl: "/3d/red-fort.glb",
         filters: {
-            historicalSignificance: "Constructed by Emperor Shah Jahan; served as the main residence of the Mughal emperors for over 200 years.",
-            architectureDetails: "Massive red sandstone walls; Lahore Gate; Diwan-i-Aam and Diwan-i-Khas halls; blend of Persian, Timurid, and Indian architectural styles.",
-            culturalSignificance: "Venue for India's Independence Day celebrations; symbol of Mughal imperial power and Delhi’s rich history.",
-            specialFacts: ["Declared a UNESCO World Heritage Site in 2007", "Lahore Gate is the main ceremonial entrance"]
+            historicalSignificance:
+                "Constructed by Emperor Shah Jahan as the main residence of the Mughal emperors, the Red Fort served as the political and ceremonial center of the Mughal empire for over two centuries.",
+            architectureDetails:
+                "The fort features massive red sandstone walls, Lahore Gate, Diwan-i-Aam, Diwan-i-Khas, Moti Masjid, and a blend of Persian, Timurid, and Indian architectural elements, reflecting Mughal grandeur and aesthetic mastery.",
+            culturalSignificance:
+                "Red Fort is a symbol of India’s sovereignty, hosting Independence Day celebrations annually; it embodies Mughal cultural, artistic, and political heritage, attracting historians, tourists, and architects.",
+            specialFacts: [
+                "Declared a UNESCO World Heritage Site in 2007",
+                "Lahore Gate serves as the main ceremonial entrance",
+                "Includes palaces, mosques, gardens, and audience halls within its walls",
+                "Reflects the Mughal emphasis on symmetry, aesthetics, and strategic fortification",
+                "Located along the banks of the Yamuna River"
+            ]
         },
         spots: [
             { name: "Lahore Gate", lat: 28.65622, lng: 77.24105 },
@@ -373,57 +536,85 @@ const monuments = [
             { name: "Diwan-i-Khas", lat: 28.65660, lng: 77.24140 },
             { name: "Moti Masjid", lat: 28.65680, lng: 77.24110 }
         ]
-    },
+    }
+    ,
     {
         siteId: "thirunandikkara-cave-temple",
         name: "Thirunandikkara Cave Temple",
         category: "temple",
-        description: "An ancient rock-cut temple in Kerala dedicated to Lord Shiva, known for its 8th-century murals and Dravidian architecture.",
+        description:
+            "Thirunandikkara Cave Temple, located in Kanyakumari District, Kerala, is a remarkable example of early Dravidian rock-cut architecture and a significant cultural and religious site dedicated to Lord Shiva. Dating back to the 8th century during the Chera Dynasty, the temple is carved directly into a rocky hill, reflecting the ingenuity and craftsmanship of early South Indian artisans. The sanctum houses a Shiva lingam, while the walls and ceilings feature exquisite murals that depict mythological scenes, gods, and narratives from Hindu epics. These rare 8th-century murals are considered some of the finest examples of early Kerala mural art, showcasing vibrant colors, intricate detailing, and artistic precision. The temple not only serves as a place of worship but also as a repository of historical inscriptions and early artistic traditions, providing insight into the religious, cultural, and social practices of the period. Visitors can explore the small rock-cut cave, admire the artistry of the murals, and experience the serene ambiance that blends spirituality with architectural beauty. The temple is an important destination during festivals like Maha Shivaratri, when special rituals and abhishekams are performed. Its preservation offers a window into Kerala’s early architectural evolution, combining functional design, religious significance, and artistic excellence. Today, Thirunandikkara Cave Temple continues to attract devotees, historians, and art enthusiasts, offering both spiritual solace and a glimpse into the rich heritage of South Indian temple architecture.",
         era: "8th century",
         dynasty: "Chera Dynasty",
         architectureStyle: "Dravidian rock-cut",
-        location: { state: "Kerala", city: "Kanyakumari District", coordinates: { lat: 8.2300, lng: 77.1300 } },
+        location: {
+            state: "Kerala",
+            city: "Kanyakumari District",
+            coordinates: { lat: 8.2300, lng: 77.1300 }
+        },
         imageUrl: "/images/Thirunandikkara-Cave-Temple.jpg",
         model3DUrl: "/3d/thirunandikkara-cave-temple.glb",
         filters: {
             festivals: ["Maha Shivaratri"],
             rituals: ["Daily puja", "Special abhishekam during festivals"],
             timings: { open: "06:00", close: "18:00" },
-            culturalSignificance: "Important site for Kerala’s mural art and early rock-cut architecture.",
-            historicalSignificance: "Built during the Chera period, it preserves ancient inscriptions and murals.",
-            specialFacts: ["Famous for rare 8th-century murals", "Small rock-cut cave temple with Shiva lingam inside"]
+            culturalSignificance:
+                "The temple is a landmark of Kerala’s mural art and early rock-cut temple architecture, reflecting religious, artistic, and cultural heritage.",
+            historicalSignificance:
+                "Constructed during the Chera Dynasty, it preserves ancient rock-cut architecture, rare 8th-century murals, and historical inscriptions.",
+            specialFacts: [
+                "Famous for rare 8th-century murals",
+                "Small rock-cut cave temple with Shiva lingam inside",
+                "Reflects early Dravidian rock-cut architectural techniques",
+                "Important pilgrimage site in Kanyakumari District"
+            ]
         },
         spots: [
             { name: "Main Sanctum", lat: 8.2301, lng: 77.1301 },
             { name: "Murals Wall", lat: 8.2300, lng: 77.1302 },
             { name: "Rock-cut Entrance", lat: 8.2299, lng: 77.1299 }
         ]
-    },
+    }
+    ,
     {
         siteId: "baijnath-temple",
         name: "Baijnath Temple",
         category: "temple",
-        description: "12th-century temple in Bageshwar, Uttarakhand, dedicated to Lord Shiva, built by the Katyuri dynasty.",
+        description:
+            "Baijnath Temple, situated in Bageshwar, Uttarakhand, is a remarkable 12th-century temple dedicated to Lord Shiva and built by the Katyuri dynasty. This temple exemplifies the Himalayan variant of Nagara architectural style, characterized by a curvilinear shikhara, intricately carved stone walls, and a harmonious integration with the surrounding mountainous landscape. Constructed on the banks of the Gomti River, the temple not only serves as a significant religious site for devotees but also stands as a testament to the craftsmanship and architectural prowess of the Katyuri rulers. The sanctum houses the Shiva lingam, while the temple complex includes a prominent Nandi statue, courtyards, and intricately decorated pillars featuring mythological carvings, floral motifs, and sculpted panels depicting scenes from Hindu epics. Baijnath Temple plays a vital role in the cultural and religious life of Uttarakhand, drawing thousands of pilgrims especially during Mahashivratri and the month of Shravan when elaborate rituals and celebrations take place. The temple’s historical significance lies in its status as one of the few surviving structures from the Katyuri era, offering insights into 12th-century temple architecture, religious practices, and regional artistic traditions. Visitors can admire the meticulous stone carvings, experience the spiritual ambiance, and appreciate how the temple blends devotion, art, and landscape. Its enduring presence highlights the Katyuri dynasty’s devotion to Shiva, their architectural vision, and the continuity of cultural traditions in the Himalayan region, making Baijnath Temple a vital heritage site for both devotees and historians.",
         era: "12th century",
         dynasty: "Katyuri Dynasty",
         architectureStyle: "Nagara style (Himalayan variant)",
-        location: { state: "Uttarakhand", city: "Bageshwar", coordinates: { lat: 29.8869, lng: 79.7676 } },
+        location: {
+            state: "Uttarakhand",
+            city: "Bageshwar",
+            coordinates: { lat: 29.8869, lng: 79.7676 }
+        },
         imageUrl: "/images/baijnath.webp",
         model3DUrl: "/3d/baijnath-temple.glb",
         filters: {
             festivals: ["Mahashivratri", "Shravan Month Celebrations"],
             rituals: ["Daily Aarti", "Pradosh Puja"],
             timings: { open: "05:00", close: "20:00" },
-            culturalSignificance: "Major Shiva temple of Uttarakhand, attracts devotees from nearby regions.",
-            historicalSignificance: "Constructed by the Katyuri kings in the 12th century; exemplifies Himalayan Nagara architecture.",
-            specialFacts: ["Temple carved from stone with intricate sculptures", "Located on the banks of Gomti River", "One of the few surviving Katyuri-era temples in the region"]
+            culturalSignificance:
+                "Baijnath Temple is a major Shiva pilgrimage site in Uttarakhand, hosting religious celebrations, attracting devotees from nearby regions, and preserving local spiritual traditions.",
+            historicalSignificance:
+                "Constructed by the Katyuri kings in the 12th century, it exemplifies Himalayan Nagara architecture and stands as one of the few surviving Katyuri-era temples in the region.",
+            specialFacts: [
+                "Temple carved from stone with intricate sculptures",
+                "Located on the banks of Gomti River",
+                "Prominent Nandi statue in front of the sanctum",
+                "Houses detailed carvings depicting Hindu mythology",
+                "One of the few surviving Katyuri-era temples in Uttarakhand"
+            ]
         },
         spots: [
             { name: "Main Sanctum", lat: 29.8870, lng: 79.7677 },
             { name: "Nandi Statue Area", lat: 29.8868, lng: 79.7675 },
             { name: "Temple Courtyard", lat: 29.8869, lng: 79.7676 }
         ]
-    },
+    }
+    ,
     {
         siteId: "assam-state-museum",
         name: "Assam State Museum",
@@ -504,18 +695,30 @@ const monuments = [
         siteId: "national-museum-delhi",
         name: "National Museum, Delhi",
         category: "museum",
-        description: "One of India’s largest museums, showcasing artifacts spanning over 5,000 years of Indian history and culture.",
+        description:
+            "The National Museum in New Delhi is one of India’s largest and most comprehensive museums, showcasing the country’s rich cultural and historical legacy spanning over 5,000 years. Established in 1949, the museum houses an extensive collection of artifacts ranging from pre-historic relics, Indus Valley Civilization items, and Mauryan and Mughal-era art, to colonial period exhibits and contemporary Indian artworks. The sprawling complex features multiple galleries, including sculpture, textile, miniature painting, decorative arts, and manuscripts, allowing visitors to explore the evolution of Indian art, craftsmanship, and heritage. The museum building itself is a blend of colonial and modern architectural styles, with spacious halls, high ceilings, and carefully curated displays that enhance the visitor experience. Each gallery narrates a unique story, from intricately carved sculptures to delicate textiles and rare manuscripts, providing insight into the religious, social, and artistic traditions of India across centuries. The National Museum serves as a vital educational and cultural center, hosting special exhibitions, workshops, and research programs, and attracting students, scholars, historians, and tourists from around the world. It preserves India’s tangible and intangible heritage while fostering appreciation for its diverse cultural roots. Visitors can explore galleries at their own pace, engage with thematic exhibits, and immerse themselves in India’s historical tapestry, making the National Museum a cornerstone of heritage preservation and a window into the country’s artistic and cultural excellence.",
         era: "20th century",
         dynasty: "Modern",
         architectureStyle: "Colonial and Modern",
-        location: { state: "Delhi", city: "New Delhi", coordinates: { lat: 28.6126, lng: 77.2197 } },
+        location: {
+            state: "Delhi",
+            city: "New Delhi",
+            coordinates: { lat: 28.6126, lng: 77.2197 }
+        },
         imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/4d/India_national_museum_01.jpg?download",
         model3DUrl: "/3d/national-museum-delhi.glb",
         filters: {
-            historicalSignificance: "Houses rare artifacts from pre-historic era, Indus Valley Civilization, Mughal and colonial periods.",
-            architectureDetails: "Large, sprawling museum complex with multiple galleries; blend of modern and colonial design.",
-            culturalSignificance: "Preserves India’s rich heritage and serves as an important educational and tourist destination.",
-            specialFacts: ["Founded in 1949", "Contains over 200,000 works of art, including sculptures, manuscripts, and textiles"]
+            historicalSignificance:
+                "Houses rare artifacts from pre-historic era, Indus Valley Civilization, Mughal and colonial periods, offering a comprehensive overview of Indian history.",
+            architectureDetails:
+                "Large, sprawling museum complex with multiple galleries, combining modern and colonial design for an organized and immersive visitor experience.",
+            culturalSignificance:
+                "Preserves India’s rich heritage and serves as an important educational, research, and tourist destination, fostering cultural awareness and appreciation.",
+            specialFacts: [
+                "Founded in 1949",
+                "Contains over 200,000 works of art, including sculptures, manuscripts, and textiles",
+                "Hosts temporary and permanent exhibitions on Indian art and culture"
+            ]
         },
         spots: [
             { name: "Prehistoric Gallery", lat: 28.61265, lng: 77.21970 },
@@ -524,6 +727,7 @@ const monuments = [
             { name: "Museum Entrance", lat: 28.61255, lng: 77.21965 }
         ]
     }
+
 ];
 
 

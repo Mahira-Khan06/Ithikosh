@@ -109,9 +109,9 @@ export default function DiscoverCategoriesPage() {
                             <p>{cat.description}</p>
                             <span className="dc-count">{heritageCounts[cat.type] || 0} Sites</span>
                             {/* Category-wise routing */}
-<Link to={getCategoryRoute(cat.type)}>
-    <button className="discover-btn">Discover More</button>
-</Link>
+                            <Link to={getCategoryRoute(cat.type)}>
+                                <button className="discover-btn">Discover More</button>
+                            </Link>
 
                         </div>
                     </div>

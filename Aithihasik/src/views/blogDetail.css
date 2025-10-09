@@ -5,7 +5,8 @@
     padding: 0;
 }
 
-body, html {
+body,
+html {
     font-family: 'Merriweather', serif;
     background-color: #fefcf9;
     color: #3f3f3f;
@@ -22,7 +23,7 @@ a {
     position: sticky;
     top: 0;
     z-index: 50;
-    background-color: rgba(255,255,255,0.6);
+    background-color: rgba(255, 255, 255, 0.6);
     backdrop-filter: blur(6px);
     border-bottom: 1px solid #d1d1d1;
 }
@@ -93,8 +94,11 @@ a {
 
 .blog-hero-gradient {
     position: absolute;
-    top: 0; left: 0; right: 0; bottom: 0;
-    background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.2), transparent);
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.2), transparent);
 }
 
 .blog-hero-text {
@@ -113,23 +117,23 @@ a {
 }
 
 .blog-badge {
-    background-color: rgba(245,222,179,0.8);
+    background-color: rgba(245, 222, 179, 0.8);
     color: #7a4b2b;
-    border: 1px solid rgba(122,75,43,0.6);
+    border: 1px solid rgba(122, 75, 43, 0.6);
     border-radius: 9999px;
     font-size: 14px;
     font-weight: 600;
     padding: 4px 12px;
     font-family: 'Lora', serif;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease;
 }
 
 .blog-badge:hover {
-    background-color: rgba(245,222,179,1);
+    background-color: rgba(245, 222, 179, 1);
     color: #5a361f;
     transform: translateY(-1px);
-    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
     cursor: default;
 }
 
@@ -139,14 +143,14 @@ a {
     font-size: 42px;
     line-height: 1.2;
     margin-bottom: 20px;
-    text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
 }
 
 .blog-hero-summary {
     font-size: 18px;
     line-height: 1.6;
     margin-bottom: 24px;
-    background-color: rgba(0,0,0,0.4);
+    background-color: rgba(0, 0, 0, 0.4);
     padding: 12px 16px;
     border-radius: 8px;
     max-width: 90%;
@@ -157,7 +161,7 @@ a {
     flex-wrap: wrap;
     gap: 24px;
     font-size: 14px;
-    color: rgba(255,255,255,0.8);
+    color: rgba(255, 255, 255, 0.8);
 }
 
 .blog-hero-meta span {
@@ -194,7 +198,7 @@ a {
     height: 250px;
     object-fit: cover;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease;
 }
 
@@ -221,7 +225,7 @@ a {
 
 /* ===================== Quotes ===================== */
 .blog-quote {
-    background-color: rgba(245,245,245,0.6);
+    background-color: rgba(245, 245, 245, 0.6);
     border-left: 5px solid #f59e0b;
     padding: 24px;
     margin: 48px 0;
@@ -255,7 +259,7 @@ a {
     overflow: hidden;
     border-radius: 12px;
     background-color: #fff;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -270,7 +274,7 @@ a {
 
 .blog-gallery-item:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
 }
 
 .blog-gallery-item:hover img {
@@ -320,7 +324,9 @@ a {
 }
 
 /* ===================== Buttons / CTA ===================== */
-button, .blog-newsletter button, .blog-cta-buttons button {
+button,
+.blog-newsletter button,
+.blog-cta-buttons button {
     font-family: 'Lora', serif;
     font-size: 14px;
     padding: 8px 16px;
@@ -332,7 +338,9 @@ button, .blog-newsletter button, .blog-cta-buttons button {
     transition: all 0.3s ease;
 }
 
-button:hover, .blog-newsletter button:hover, .blog-cta-buttons button:hover {
+button:hover,
+.blog-newsletter button:hover,
+.blog-cta-buttons button:hover {
     opacity: 0.95;
     transform: translateY(-2px);
 }
@@ -342,9 +350,11 @@ button:hover, .blog-newsletter button:hover, .blog-cta-buttons button:hover {
     .blog-article {
         flex-direction: column !important;
     }
+
     .blog-hero-text {
         max-width: 90%;
     }
+
     .blog-gallery-item img {
         height: 140px;
     }
@@ -354,16 +364,20 @@ button:hover, .blog-newsletter button:hover, .blog-cta-buttons button:hover {
     .blog-nav-links {
         display: none;
     }
+
     .blog-hero-title {
         font-size: 32px;
     }
+
     .blog-hero-summary {
         font-size: 16px;
     }
+
     .blog-gallery-item img {
         height: 120px;
     }
 }
+
 /* ===================== Related Stories ===================== */
 .blog-related {
     display: flex;
@@ -386,14 +400,14 @@ button:hover, .blog-newsletter button:hover, .blog-cta-buttons button:hover {
     background-color: #fff;
     padding: 12px 16px;
     border-radius: 12px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
 }
 
 .blog-related-item:hover {
     transform: translateY(-4px);
-    box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
 }
 
 .blog-related-item img {
@@ -433,7 +447,7 @@ button:hover, .blog-newsletter button:hover, .blog-cta-buttons button:hover {
     border-radius: 12px;
     text-align: center;
     margin-top: 48px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
 .blog-newsletter h3 {

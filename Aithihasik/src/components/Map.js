@@ -26,7 +26,7 @@ const createClusterCustomIcon = function (cluster) {
       box-shadow: 0 0 3px rgba(0,0,0,0.3); /* subtle shadow for visibility */
     "></div>`,
     className: "custom-cluster-icon",
-    iconSize: L.point(14, 14, true),  // matches dot size
+    iconSize: L.point(14, 14, true),  
   });
 };
 

@@ -36,11 +36,11 @@ const HeritageSection = () => {
           Explore handpicked blogs that unveil the art, culture, and history shaping India’s heritage.
         </p>
         <button
-  className="heritage-section-discover-btn"
-  onClick={() => navigate("/discover")}
->
-  Discover More
-</button>
+          className="heritage-section-discover-btn"
+          onClick={() => navigate("/discover")}
+        >
+          Discover More
+        </button>
 
       </div>
 
@@ -51,15 +51,15 @@ const HeritageSection = () => {
           <div key={site._id} className="heritage-card">
             <img
               src={site.heroImage || "https://via.placeholder.com/300x450"}
-              alt={site.title}  
+              alt={site.title}
               className="heritage-card-image"
             />
-            <h3 className="heritage-card-title">{site.title}</h3> 
+            <h3 className="heritage-card-title">{site.title}</h3>
             <button
               className="heritage-card-btn"
               onClick={() => navigate(getRoute(site))}
             >
-              Read More &rarr; 
+              Read More &rarr;
             </button>
           </div>
         ))}
