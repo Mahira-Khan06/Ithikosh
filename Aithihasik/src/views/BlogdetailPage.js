@@ -19,7 +19,7 @@ const BlogDetailPage = () => {
   const API_BASE_URL =
     process.env.NODE_ENV === "development"
       ? "http://localhost:5001/api"
-      : "https://ithikosh-production.up.railway.app/api"; 
+      : "https://ithikosh.onrender.com/api";
 
   useEffect(() => {
     if (!id) return;

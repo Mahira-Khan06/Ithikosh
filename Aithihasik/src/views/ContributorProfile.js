@@ -41,21 +41,21 @@ export default function ContributorProfile() {
         });
         return () => unsubscribe();
     }, [navigate]);
-const [skillInput, setSkillInput] = useState("");
+    const [skillInput, setSkillInput] = useState("");
 
-const handleAddSkill = () => {
-    const trimmed = skillInput.trim();
-    if (trimmed && !skills.includes(trimmed)) {
-        setSkills([...skills, trimmed]);
-        setSkillInput("");
-    }
-};
+    const handleAddSkill = () => {
+        const trimmed = skillInput.trim();
+        if (trimmed && !skills.includes(trimmed)) {
+            setSkills([...skills, trimmed]);
+            setSkillInput("");
+        }
+    };
 
-const handleRemoveSkill = (index) => {
-    const updated = [...skills];
-    updated.splice(index, 1);
-    setSkills(updated);
-};
+    const handleRemoveSkill = (index) => {
+        const updated = [...skills];
+        updated.splice(index, 1);
+        setSkills(updated);
+    };
 
     const handleAvatarUpload = async (e) => {
         const file = e.target.files[0];

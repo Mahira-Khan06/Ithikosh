@@ -6,7 +6,7 @@ const PROXIMITY_THRESHOLD = 0.0005;
 const API_BASE_URL =
   process.env.NODE_ENV === "development"
     ? "http://localhost:5001/api"
-    : "https://ithikosh-production.up.railway.app/api";
+    : "https://ithikosh.onrender.com/api";
 
 const FortDetailPage = () => {
   const { siteId } = useParams();

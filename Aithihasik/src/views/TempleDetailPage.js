@@ -6,7 +6,7 @@ import "./templeDetailPage.css";
 const API_BASE_URL =
   process.env.NODE_ENV === "development"
     ? "http://localhost:5001/api"
-    : "https://ithikosh-production.up.railway.app/api";
+    : "https://ithikosh.onrender.com/api";
 
 export default function TempleDetailPage() {
   const { siteId } = useParams();
@@ -113,7 +113,7 @@ export default function TempleDetailPage() {
               <div className="temple-blogs-grid">
                 {relatedBlogs.map(blog => (
                   <div key={blog._id} className="temple-blog-card">
-                    {blog.heroImage && <img src={blog.heroImage} alt={blog.title} className="temple-blog-img"/>}
+                    {blog.heroImage && <img src={blog.heroImage} alt={blog.title} className="temple-blog-img" />}
                     <h3>{blog.title}</h3>
                     <p>{blog.summary}</p>
                     <a href={`/blog/${blog._id}`} className="temple-blog-readmore">Read More →</a>
